@@ -1,0 +1,22 @@
+{
+  "name": "NeoMaths — Comprendre, apprendre et réussir.",
+  "short_name": "NeoMaths",
+  "description": "Cours, exercices corrigés et examens de mathématiques et physique-chimie pour le collège marocain (1APIC, 2APIC, 3APIC).",
+  "lang": "fr-MA",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FBF7EF",
+  "theme_color": "#0B2347",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "/assets/img/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/assets/img/apple-touch-icon.png", "sizes": "180x180", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Bibliothèque d'exercices", "url": "/exercices.html" },
+    { "name": "Tarifs", "url": "/tarifs.html" },
+    { "name": "Contact", "url": "/contact.html" }
+  ]
+}

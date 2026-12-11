@@ -1,0 +1,18 @@
+# NeoMaths — https://neomaths.ma
+# Objectif : tout le contenu pédagogique est explorable, y compris les PDF.
+# Aucune ressource éducative n'est bloquée : un PDF bloqué ne peut pas être
+# indexé, et c'est précisément le contenu que les élèves recherchent.
+
+User-agent: *
+Allow: /
+
+# Dossiers techniques : jamais de contenu pédagogique dedans.
+Disallow: /tools/
+Disallow: /build/
+Disallow: /node_modules/
+Disallow: /uploads/
+
+# Les paramètres de filtre de la bibliothèque (?subject=&level=) pointent déjà
+# vers une URL canonique propre dans la balise <link rel="canonical">.
+
+Sitemap: https://neomaths.ma/sitemap.xml

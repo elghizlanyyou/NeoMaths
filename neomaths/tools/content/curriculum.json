@@ -1,0 +1,123 @@
+{
+  "levels": {
+    "1APIC": {
+      "label": "1ʳᵉ année collège",
+      "short": "1APIC",
+      "focus": "Consolider les bases numériques et installer une vraie méthode de travail.",
+      "chapters": {
+        "maths": [
+          { "n": "01", "title": "Les opérations sur les nombres", "sub": "Entiers naturels, décimaux, priorités" },
+          { "n": "02", "title": "Les nombres en écriture fractionnaire", "sub": "Comparer, additionner, multiplier" },
+          { "n": "03", "title": "Les nombres relatifs", "sub": "Repérage et opérations" },
+          { "n": "04", "title": "La proportionnalité", "sub": "Pourcentages et échelles" },
+          { "n": "05", "title": "Droites, segments et cercles", "sub": "Constructions et vocabulaire" },
+          { "n": "06", "title": "Angles et symétrie axiale", "sub": "Mesures, bissectrice, axe" },
+          { "n": "07", "title": "Développement et factorisation", "sub": "Du calcul littéral aux expressions" },
+          { "n": "08", "title": "Les équations", "sub": "Résoudre pas à pas" },
+          { "n": "09", "title": "Aires, périmètres et volumes", "sub": "Figures usuelles et solides" },
+          { "n": "10", "title": "Statistiques", "sub": "Lire, organiser, interpréter" }
+        ],
+        "physique": [
+          { "n": "01", "title": "L’eau dans notre environnement", "sub": "Ressource et enjeux" },
+          { "n": "02", "title": "Les états physiques de la matière", "sub": "Solide, liquide, gaz" },
+          { "n": "03", "title": "Masse et volume", "sub": "Mesurer avec précision" },
+          { "n": "04", "title": "La masse volumique", "sub": "Identifier les matières" },
+          { "n": "05", "title": "La pression atmosphérique", "sub": "Pression et mesure" },
+          { "n": "06", "title": "La chaleur et les changements d’état", "sub": "Modèle particulaire" },
+          { "n": "07", "title": "Les mélanges et la dissolution", "sub": "Séparer, purifier" },
+          { "n": "08", "title": "Le circuit électrique", "sub": "Conducteurs et montages" },
+          { "n": "09", "title": "Loi des nœuds et tensions", "sub": "Mesurer et vérifier" },
+          { "n": "10", "title": "La résistance et la sécurité", "sub": "Loi d’Ohm et dangers" }
+        ]
+      },
+      "resources": {
+        "maths": 8,
+        "physique": 6
+      }
+    },
+    "2APIC": {
+      "label": "2ᵉ année collège",
+      "short": "2APIC",
+      "focus": "Structurer le raisonnement : littéral, Pythagore, équations, repérage.",
+      "chapters": {
+        "maths": [
+          { "n": "01", "title": "Calcul littéral", "sub": "Simplifier et démontrer" },
+          { "n": "02", "title": "Théorème de Pythagore", "sub": "Direct et réciproque" },
+          { "n": "03", "title": "Triangle rectangle et cosinus", "sub": "Trigonométrie du collège" },
+          { "n": "04", "title": "Les équations", "sub": "Modéliser une situation" },
+          { "n": "05", "title": "Vecteurs et translation", "sub": "Géométrie du mouvement" },
+          { "n": "06", "title": "Ordre et opérations", "sub": "Comparer sans se tromper" },
+          { "n": "07", "title": "Proportionnalité", "sub": "Tableaux, graphes, vitesse" },
+          { "n": "08", "title": "Statistiques", "sub": "Moyenne, médiane, séries" },
+          { "n": "09", "title": "Prisme, pyramide et cône", "sub": "Patrons et volumes" },
+          { "n": "10", "title": "Théorème de Thalès", "sub": "Droites parallèles" }
+        ],
+        "physique": [
+          { "n": "01", "title": "L’air qui nous entoure", "sub": "Constituants et propriétés" },
+          { "n": "02", "title": "Atomes, molécules et ions", "sub": "Modèles et formules" },
+          { "n": "03", "title": "Les combustions", "sub": "Réactions et dangers" },
+          { "n": "04", "title": "La réaction chimique", "sub": "Réactifs et produits" },
+          { "n": "05", "title": "La lumière : sources et récepteurs", "sub": "Propagation rectiligne" },
+          { "n": "06", "title": "Dispersion et couleurs", "sub": "Composition de la lumière" },
+          { "n": "07", "title": "Les lentilles minces", "sub": "Images et foyers" },
+          { "n": "08", "title": "Tension et courant alternatifs", "sub": "Le secteur domestique" },
+          { "n": "09", "title": "Le montage électrique domestique", "sub": "Sécurité et puissance" },
+          { "n": "10", "title": "Matériaux et recyclage", "sub": "Choix et impact" }
+        ]
+      },
+      "resources": {
+        "maths": 9,
+        "physique": 7
+      }
+    },
+    "3APIC": {
+      "label": "3ᵉ année collège",
+      "short": "3APIC",
+      "focus": "Année d’examen : tout le programme régional, méthode et gestion du temps.",
+      "chapters": {
+        "maths": [
+          { "n": "01", "title": "Racines carrées", "sub": "Calcul et encadrement" },
+          { "n": "02", "title": "Identités remarquables et puissances", "sub": "Calcul numérique" },
+          { "n": "03", "title": "Ordre et opérations", "sub": "Inégalités et intervalles" },
+          { "n": "04", "title": "Théorème de Thalès", "sub": "Configuration d’examen" },
+          { "n": "05", "title": "Triangle rectangle et trigonométrie", "sub": "cos, sin, tan" },
+          { "n": "06", "title": "Angles inscrits et angles au centre", "sub": "Le cercle démontré" },
+          { "n": "07", "title": "Triangles isométriques et semblables", "sub": "Démonstrations" },
+          { "n": "08", "title": "Équations et inéquations", "sub": "Premier degré" },
+          { "n": "09", "title": "Vecteurs : translation et produit", "sub": "Calcul vectoriel" },
+          { "n": "10", "title": "Géométrie analytique", "sub": "Repères et distances" },
+          { "n": "11", "title": "Systèmes d’équations", "sub": "Deux inconnues" },
+          { "n": "12", "title": "Fonctions linéaires et affines", "sub": "Graphiques et coefficients" },
+          { "n": "13", "title": "Statistiques et probabilités", "sub": "Analyser une série" },
+          { "n": "14", "title": "Géométrie dans l’espace", "sub": "Volumes et sections" }
+        ],
+        "physique": [
+          { "n": "01", "title": "Matériaux et électricité", "sub": "Atomes, ions, conductivité" },
+          { "n": "02", "title": "Oxydation et réactions avec l’air", "sub": "Corrosion et protection" },
+          { "n": "03", "title": "Réactions avec les solutions", "sub": "pH et transformations" },
+          { "n": "04", "title": "La loi d’Ohm", "sub": "U, R, I et mesures" },
+          { "n": "05", "title": "La puissance électrique", "sub": "Énergie et appareils" },
+          { "n": "06", "title": "Dangers du courant et sécurité", "sub": "Prévention domestique" },
+          { "n": "07", "title": "Mouvement et vitesse", "sub": "Relativité du mouvement" },
+          { "n": "08", "title": "Forces et équilibre", "sub": "Modéliser une action" },
+          { "n": "09", "title": "Travail et énergie", "sub": "Transformations" },
+          { "n": "10", "title": "Dangers des matériaux", "sub": "Santé et environnement" }
+        ]
+      },
+      "resources": {
+        "maths": 12,
+        "physique": 9
+      }
+    }
+  },
+  "resourceTypes": [
+    { "key": "cours", "label": "Cours détaillé", "short": "Cours" },
+    { "key": "resume", "label": "Résumé de leçon", "short": "Résumé" },
+    { "key": "exercices", "label": "Exercices d’application", "short": "Exercices" },
+    { "key": "corriges", "label": "Exercices corrigés", "short": "Corrigés" },
+    { "key": "devoir", "label": "Devoir surveillé", "short": "Devoirs" },
+    { "key": "examen-local", "label": "Examen local", "short": "Examens locaux" },
+    { "key": "examen-regional", "label": "Examen régional", "short": "Examens régionaux" },
+    { "key": "methodes", "label": "Méthodes et astuces", "short": "Méthodes" }
+  ]
+}

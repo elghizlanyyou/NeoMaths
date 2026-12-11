@@ -1,0 +1,174 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="page-hero__bg bg-dots" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Fil d'Ariane">
+        <a href="/">Accueil</a><span class="sep">◆</span><span aria-current="page">Mathématiques</span>
+      </nav>
+      <div class="page-hero__grid">
+        <div>
+          <span class="eyebrow">Matière · Programme marocain</span>
+          <h1 style="margin-top:1.1rem">Mathématiques<br><span class="accent">du collège</span>.</h1>
+        </div>
+        <p class="lead">
+          Du calcul numérique à la géométrie analytique : le programme de mathématiques du collège,
+          chapitre par chapitre, avec des cours clairs, des exercices corrigés et des annales.
+        </p>
+      </div>
+      <div class="hero__levels" style="margin-top:2rem">
+        <% levels.forEach(function(l){ %>
+          <a class="level-chip" href="#niveau-<%= l.key.toLowerCase() %>" style="text-transform:none;letter-spacing:.02em"><%= l.key %></a>
+        <% }); %>
+        <a class="level-chip" href="/exercices.html?subject=maths" style="text-transform:none;letter-spacing:.02em">Toutes les fiches</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+
+      <% levels.slice().reverse().forEach(function(l, li){ %>
+        <% var mathsRes = resources.filter(function(r){ return r.subject==='maths' && r.level===l.key; }); %>
+        <section class="level-band" id="niveau-<%= l.key.toLowerCase() %>" aria-labelledby="band-<%= l.key %>">
+          <div class="level-band__head reveal">
+            <div class="level-band__id">
+              <span class="level-band__num"><%= l.short.replace('APIC','') %></span>
+              <div class="level-band__t">
+                <span><%= l.label %></span>
+                <h2 id="band-<%= l.key %>">Mathématiques · <%= l.short %></h2>
+              </div>
+            </div>
+            <div class="level-band__meta">
+              <span><b><%= l.maths.length %></b> chapitres</span>
+              <span><b><%= mathsRes.length %></b> fiches disponibles</span>
+              <span class="level-band__acts">
+                <a class="link-arrow" href="/exercices.html?subject=maths&level=<%= l.key %>">Filtrer <%- icon('arrow-right') %></a>
+                <a class="link-arrow" href="/quiz.html?subject=maths&level=<%= l.key %>&count=5&start=1">Se tester <%- icon('target') %></a>
+              </span>
+            </div>
+          </div>
+
+          <div class="chapter-grid">
+            <% l.maths.forEach(function(ch, i){ %>
+              <a class="chapter-card reveal" data-delay="<%= (i%4)+1 %>" href="/exercices.html?subject=maths&level=<%= l.key %>&q=<%= encodeURIComponent(ch.title) %>">
+                <em>Chapitre <%= ch.n %></em>
+                <b><%= ch.title %></b>
+                <span><%= ch.sub %></span>
+              </a>
+            <% }); %>
+          </div>
+
+          <% if (mathsRes.length) { %>
+            <div class="panel-soft reveal" style="margin-top:1.2rem;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.2rem;align-items:center">
+              <div>
+                <h3 style="font-family:var(--font-serif);font-weight:460;font-size:1.15rem;margin-bottom:.3rem">Fiches <%= l.key %> disponibles</h3>
+                <div style="display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.55rem">
+                  <% mathsRes.forEach(function(r){ %>
+                    <a class="mini-btn mini-btn--gold" href="<%= r.pdf %>" download><%- icon('download') %> <%= r.typeShort %> · <%= r.pages %> p.</a>
+                  <% }); %>
+                </div>
+              </div>
+              <a class="btn btn--navy btn--sm" href="/exercices.html?subject=maths&level=<%= l.key %>">Voir les fiches <%- icon('arrow-right') %></a>
+            </div>
+          <% } %>
+        </section>
+        <% if (li < levels.length-1) { %><hr class="rule rule--ornament" style="margin-top:2.4rem"><% } %>
+      <% }); %>
+
+    </div>
+  </section>
+
+  <!-- how we teach maths -->
+  <section class="section band-sand">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <span class="eyebrow">Notre approche</span>
+          <h2 class="reveal">Les maths ne se<br>devinent pas : <span class="accent">elles se comprennent</span>.</h2>
+        </div>
+        <p class="lead reveal" data-delay="1">
+          Trois promesses que nous tenons dans chaque fiche de mathématiques, du premier
+          calcul de 1APIC à la démonstration de géométrie de 3APIC.
+        </p>
+      </div>
+      <div class="grid-3">
+        <% [
+          { ic:'target', t:'Un objectif par chapitre', d:'Chaque fiche commence par « à la fin, tu sauras faire… ». L’élève sait toujours où il va.' },
+          { ic:'ruler', t:'La rédaction notée', d:'Au collège, une démonstration sans justification ne vaut presque rien. Nous montrons la rédaction attendue, ligne par ligne.' },
+          { ic:'refresh', t:'La vérification systématique', d:'Remplacer x, vérifier une égalité, contrôler une unité : le réflexe qui transforme une copie moyenne en copie sûre.' }
+        ].forEach(function(x, i){ %>
+          <article class="pillar reveal" data-delay="<%= i+1 %>">
+            <div class="pillar__top">
+              <span class="pillar__ic"><%- icon(x.ic) %></span>
+              <span class="pillar__num">0<%= i+1 %></span>
+            </div>
+            <h3><%= x.t %></h3>
+            <p><%= x.d %></p>
+          </article>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <!-- resources -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <span class="eyebrow">Fiches de mathématiques</span>
+          <h2 class="reveal">Cours, corrigés <span class="accent">&amp; annales</span>.</h2>
+        </div>
+        <div class="reveal" data-delay="1">
+          <a class="btn btn--ghost" href="/exercices.html?subject=maths">Toute la bibliothèque maths <%- icon('arrow-right', 'arrow') %></a>
+        </div>
+      </div>
+      <div class="res-grid">
+        <% resources.filter(function(r){ return r.subject==='maths'; }).forEach(function(r, i){ %>
+          <article class="res-card res-card--maths reveal" data-delay="<%= (i%3)+1 %>">
+            <div class="res-card__top">
+              <span class="badge badge--level"><%= r.level %></span>
+              <span class="badge badge--type"><%= r.typeShort %></span>
+              <span class="res-card__type"><%= r.pages %> p.</span>
+            </div>
+            <h3 class="res-card__title"><a href="<%= r.pdf %>" download><%= r.title %></a></h3>
+            <p class="res-card__desc"><%= r.desc %></p>
+            <div class="res-card__meta">
+              <span><%- icon('book') %> <%= r.chapter %></span>
+            </div>
+            <div class="res-card__foot">
+              <div class="res-card__actions">
+                <a class="mini-btn mini-btn--gold" href="<%= r.pdf %>" download><%- icon('download') %> PDF</a>
+                <a class="mini-btn mini-btn--view" href="<%= r.pdf %>" target="_blank" rel="noopener">Aperçu</a>
+              </div>
+            </div>
+          </article>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="cta-band">
+        <div class="cta-band__laurel" aria-hidden="true"><img src="/assets/img/logo-emblem-line.svg" alt="" width="420" height="420" style="width:100%;height:auto"></div>
+        <div>
+          <span class="eyebrow">Un doute sur un chapitre ?</span>
+          <h2 style="margin-top:1rem">On reprend tout <em>depuis la base</em>.</h2>
+          <p>Séance individuelle avec un professeur de mathématiques, en ligne partout au Maroc ou en présentiel à <%= site.city %>.</p>
+        </div>
+        <div class="cta-band__stick">
+          <div class="cta-band__actions">
+            <a class="btn btn--gold btn--lg" href="/contact.html#reserver">Réserver une séance <%- icon('arrow-right', 'arrow') %></a>
+          </div>
+          <span>Carnet 5 séances : 330 MAD / séance</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<%- include('../partials/footer') %>

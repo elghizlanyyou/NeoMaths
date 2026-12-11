@@ -1,0 +1,544 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+
+<main id="main">
+
+  <!-- ============================================================ HERO -->
+  <section class="hero bg-dots" aria-labelledby="hero-title">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__glow"></div>
+      <div class="hero__ring"></div>
+    </div>
+    <div class="container">
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <span class="eyebrow eyebrow--plain">Collège · Mathématiques &amp; Physique-Chimie</span>
+          <h1 class="hero__title" id="hero-title">
+            <span class="line"><span>Comprendre,</span></span>
+            <span class="line"><span>apprendre et</span></span>
+            <span class="line"><span class="accent">réussir.</span></span>
+          </h1>
+          <p class="hero__sub">
+            Des cours <strong>clairs</strong>, des exercices <strong>corrigés</strong> pas à pas
+            et les examens régionaux décortiqués — du <strong>1APIC au 3APIC</strong>.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--gold btn--lg" href="/contact.html#reserver">Commencer maintenant <%- icon('arrow-right', 'arrow') %></a>
+            <a class="btn btn--ghost btn--lg" href="#cours">Découvrir les cours <%- icon('arrow-down') %></a>
+          </div>
+
+          <div class="hero__proof">
+            <div class="hero__levels" aria-label="Niveaux couverts">
+              <span class="level-chip"><b>1</b>APIC</span>
+              <span class="level-chip"><b>2</b>APIC</span>
+              <span class="level-chip"><b>3</b>APIC</span>
+            </div>
+            <p class="hero__proof-note">
+              <%- icon('seal') %>
+              <span><b>Programme officiel marocain</b> · relu par des enseignants en exercice</span>
+            </p>
+          </div>
+        </div>
+
+        <div class="hero__visual" aria-hidden="true">
+          <span class="formula-chip formula-chip--1">Δ = b² − 4ac</span>
+          <span class="formula-chip formula-chip--2">U = R × I</span>
+          <span class="formula-chip formula-chip--3">Thalès</span>
+
+          <div class="float-card float-card--pdf">
+            <span class="ic"><%- icon('file-pdf') %></span>
+            <span><small>Bibliothèque</small><b><%= counts.total %> fiches PDF</b></span>
+          </div>
+          <div class="float-card float-card--levels">
+            <span class="ic"><%- icon('graduation') %></span>
+            <span><small>Trois niveaux</small><b>1APIC → 3APIC</b></span>
+          </div>
+
+          <div class="booklet-wrap">
+            <article class="booklet">
+              <span class="booklet__stripe"></span>
+              <div class="booklet__head">
+                <div>
+                  <div class="booklet__eyebrow">Fiche de cours · 3APIC</div>
+                  <div class="booklet__title">Racines carrées<br><em>&amp; encadrements</em></div>
+                </div>
+                <span class="booklet__chip">Maths</span>
+              </div>
+              <figure class="booklet__fig">
+                <svg viewBox="0 0 340 132" role="presentation">
+                  <rect width="340" height="132" fill="#FBF7EF"/>
+                  <path d="M34 104 H306" stroke="#D9CFB8" stroke-width="1"/>
+                  <text x="34" y="36" font-family="Georgia,serif" font-style="italic" font-size="30" fill="#0A1F3C">√50 = 5√2</text>
+                  <text x="34" y="64" font-family="Georgia,serif" font-style="italic" font-size="17" fill="#8A5F14">= √(25 × 2)</text>
+                  <text x="34" y="90" font-family="Georgia,serif" font-style="italic" font-size="17" fill="#4B5B76">25 &lt; 30 &lt; 36</text>
+                  <g stroke="#0E7466" stroke-width="1.6" fill="none">
+                    <circle cx="288" cy="44" r="20"/><path d="M270 44h36M288 26v36"/>
+                  </g>
+                  <text x="268" y="88" font-family="Georgia,serif" font-size="10" fill="#4B5B76">3APIC</text>
+                </svg>
+              </figure>
+              <ul class="booklet__list" role="list">
+                <li><span class="tick"><%- icon('check') %></span> Cours détaillé <b>6 pages</b></li>
+                <li><span class="tick"><%- icon('check') %></span> Exercices corrigés <b>Inclus</b></li>
+                <li><span class="tick"><%- icon('check') %></span> Méthodes d'examen <b>+ Astuces</b></li>
+              </ul>
+              <div class="booklet__foot">
+                <div class="booklet__meta">
+                  <span>Compris dans</span>
+                  <b>Carnet 5 séances</b>
+                </div>
+                <div class="booklet__stamp"><%- icon('seal') %><span>NeoMaths</span><span>2026</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- marquee -->
+  <div class="ribbon" aria-hidden="true">
+    <div class="ribbon__track">
+      <% var topics = ['Théorème de Pythagore','Identités remarquables','Loi d’Ohm','Théorème de Thalès','Masse volumique','Fonctions affines','Racines carrées','Combustions','Trigonométrie','Circuits électriques','Systèmes d’équations','Dispersion de la lumière','Équations','Mécanique','Statistiques','Optique']; %>
+      <% topics.concat(topics).forEach(function(t){ %>
+        <span class="ribbon__item"><%= t %></span>
+      <% }); %>
+    </div>
+  </div>
+
+  <!-- ============================================================ SUBJECTS -->
+  <section class="section" id="cours" aria-labelledby="subjects-title">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <span class="eyebrow">Les matières</span>
+          <h2 id="subjects-title" class="reveal">Deux matières,<br>une même <span class="accent">exigence</span>.</h2>
+        </div>
+        <p class="lead reveal" data-delay="1">
+          Chaque chapitre du programme marocain est traité de A à Z : le cours qui explique le
+          <em>pourquoi</em>, les exercices qui installent les automatismes, et les annales qui préparent l'examen.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <article class="subject-card reveal">
+          <div class="subject-card__art" aria-hidden="true">
+            <span class="art-label">Mathématiques</span>
+            <svg viewBox="0 0 520 260" role="presentation">
+              <defs>
+                <pattern id="hdots" width="18" height="18" patternUnits="userSpaceOnUse">
+                  <circle cx="1.4" cy="1.4" r="1.1" fill="#0A1F3C" opacity=".16"/>
+                </pattern>
+              </defs>
+              <rect width="520" height="260" fill="#F2E9D8"/>
+              <rect width="520" height="260" fill="url(#hdots)"/>
+              <g transform="translate(84,52)">
+                <path d="M0 150 H190 L190 0" fill="none" stroke="#0A1F3C" stroke-width="2.6"/>
+                <path d="M0 150 L190 0" fill="none" stroke="#C0902A" stroke-width="3"/>
+                <path d="M168 150 A22 22 0 0 0 190 128" fill="none" stroke="#4B5B76" stroke-width="1.6"/>
+                <text x="86" y="176" font-family="Georgia,serif" font-style="italic" font-size="17" fill="#0A1F3C">6 cm</text>
+                <text x="204" y="84" font-family="Georgia,serif" font-style="italic" font-size="17" fill="#0A1F3C">8 cm</text>
+                <text x="76" y="64" font-family="Georgia,serif" font-style="italic" font-size="19" fill="#8A5F14">h</text>
+              </g>
+              <text x="330" y="92" font-family="Georgia,serif" font-style="italic" font-size="25" fill="#0A1F3C">h² = a² + b²</text>
+              <text x="330" y="126" font-family="Georgia,serif" font-style="italic" font-size="16" fill="#7C8AA3">AC² = AB² + BC²</text>
+              <circle cx="446" cy="186" r="34" fill="none" stroke="#C0902A" stroke-width="1.4" stroke-dasharray="4 4"/>
+              <text x="426" y="194" font-family="Georgia,serif" font-style="italic" font-size="22" fill="#8A5F14">√</text>
+              <path d="M66 224 h34 M83 207 v34" stroke="#0A1F3C" stroke-width="1.2" opacity=".26"/>
+              <path d="M452 226 h30" stroke="#0A1F3C" stroke-width="1.2" opacity=".26"/>
+            </svg>
+          </div>
+          <div class="subject-card__body">
+            <div class="subject-card__head">
+              <h3 class="subject-card__title">Mathé<em>matiques</em></h3>
+              <span class="badge badge--maths">Programme complet</span>
+            </div>
+            <p class="subject-card__desc">
+              Nombres, calcul littéral, géométrie, fonctions et statistiques : les
+              <strong><%= curriculum.levels['3APIC'].chapters.maths.length %> chapitres de 3APIC</strong> et
+              <strong><%= curriculum.levels['1APIC'].chapters.maths.length + curriculum.levels['2APIC'].chapters.maths.length %> autres en 1APIC et 2APIC</strong>,
+              chacun avec cours, exercices et corrigés.
+            </p>
+            <div class="subject-card__tags">
+              <span class="tag">Cours détaillés</span><span class="tag">Résumés</span><span class="tag">Devoirs surveillés</span><span class="tag">Examens régionaux</span>
+            </div>
+            <div class="subject-card__foot">
+              <div class="subject-card__count"><b><%= counts.maths %></b><span>fiches publiées</span></div>
+              <a class="link-arrow" href="/mathematiques.html">Explorer <%- icon('arrow-right') %></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="subject-card subject-card--physique reveal" data-delay="1">
+          <div class="subject-card__art" aria-hidden="true">
+            <span class="art-label">Physique-Chimie</span>
+            <svg viewBox="0 0 520 260" role="presentation">
+              <defs>
+                <pattern id="hdots2" width="18" height="18" patternUnits="userSpaceOnUse">
+                  <circle cx="1.4" cy="1.4" r="1.1" fill="#0E7466" opacity=".2"/>
+                </pattern>
+              </defs>
+              <rect width="520" height="260" fill="#E7F3EF"/>
+              <rect width="520" height="260" fill="url(#hdots2)"/>
+              <g stroke="#0A1F3C" stroke-width="2" fill="none">
+                <path d="M70 74 H330 M330 74 V200 M330 200 H70 M70 200 V74"/>
+              </g>
+              <rect x="176" y="56" width="52" height="36" rx="5" fill="#E7F3EF" stroke="#0A1F3C" stroke-width="2"/>
+              <path d="M190 74 h24 M202 62 v24" stroke="#0A1F3C" stroke-width="2"/>
+              <circle cx="250" cy="74" r="14" fill="#E7F3EF" stroke="#C0902A" stroke-width="2.4"/>
+              <text x="244" y="79" font-family="Georgia,serif" font-size="14" fill="#8A5F14">A</text>
+              <circle cx="70" cy="140" r="16" fill="#E7F3EF" stroke="#0E7466" stroke-width="2.4"/>
+              <path d="M60 140 h20 M70 130 v20" stroke="#0E7466" stroke-width="1.8"/>
+              <rect x="308" y="112" width="44" height="46" rx="5" fill="#E7F3EF" stroke="#0A1F3C" stroke-width="2"/>
+              <path d="M316 124 h28 M316 136 h28 M316 148 h28" stroke="#0A1F3C" stroke-width="1.4"/>
+              <text x="392" y="80" font-family="Georgia,serif" font-style="italic" font-size="26" fill="#0A1F3C">U = R × I</text>
+              <text x="392" y="112" font-family="Georgia,serif" font-style="italic" font-size="16" fill="#7C8AA3">ρ = m / V</text>
+              <text x="392" y="144" font-family="Georgia,serif" font-style="italic" font-size="16" fill="#7C8AA3">pH · lumière</text>
+              <circle cx="440" cy="196" r="30" fill="none" stroke="#0E7466" stroke-width="1.4" stroke-dasharray="4 4"/>
+              <path d="M440 174 v44 M418 196 h44 M424 180 l32 32 M456 180 l-32 32" stroke="#0E7466" stroke-width="1" opacity=".5"/>
+            </svg>
+          </div>
+          <div class="subject-card__body">
+            <div class="subject-card__head">
+              <h3 class="subject-card__title">Physique-<em>Chimie</em></h3>
+              <span class="badge badge--physique">Matière &amp; électricité</span>
+            </div>
+            <p class="subject-card__desc">
+              De la masse volumique à la loi d'Ohm, du modèle particulaire aux lentilles : des explications
+              <strong>rigoureuses</strong>, des expériences décrites pas à pas et des exercices de
+              <strong>type contrôle</strong>.
+            </p>
+            <div class="subject-card__tags">
+              <span class="tag">Leçons</span><span class="tag">Applications</span><span class="tag">Contrôles</span><span class="tag">Méthodes</span>
+            </div>
+            <div class="subject-card__foot">
+              <div class="subject-card__count"><b><%= counts.physique %></b><span>fiches publiées</span></div>
+              <a class="link-arrow" href="/physique.html">Explorer <%- icon('arrow-right') %></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ PILLARS -->
+  <section class="section band-sand" aria-labelledby="why-title">
+    <div class="container">
+      <div class="section-head section-head--center">
+        <span class="eyebrow eyebrow--center">Pourquoi NeoMaths</span>
+        <h2 id="why-title" class="reveal">Une méthode qui fait <span class="accent">la différence</span>.</h2>
+        <p class="reveal" data-delay="1">
+          Nous ne vendons pas des vidéos à regarder. Nous construisons des gestes de mathématicien :
+          lire un énoncé, choisir la bonne propriété, rédiger une démonstration, vérifier son résultat.
+        </p>
+      </div>
+      <div class="grid-4">
+        <% [
+          { ic:'compass', t:'Cours structurés', d:'Chaque chapitre suit la même architecture : situation de départ, propriété, exemples rédigés, exercices gradués.', n:'01' },
+          { ic:'file-check', t:'Corrigés pas à pas', d:'Pas de réponse magique. Chaque étape est justifiée, chaque erreur fréquente signalée avant qu’elle ne coûte des points.', n:'02' },
+          { ic:'target', t:'Préparation d’examen', d:'Devoirs surveillés et examens régionaux au format réel : même durée, même barème, mêmes exigences de rédaction.', n:'03' },
+          { ic:'users', t:'Accompagnement humain', d:'Un professeur dédié qui connaît l’élève, son rythme et ses points faibles — en ligne, partout au Maroc.', n:'04' }
+        ].forEach(function(p, i){ %>
+          <article class="pillar reveal" data-delay="<%= i+1 %>">
+            <div class="pillar__top">
+              <span class="pillar__ic"><%- icon(p.ic) %></span>
+              <span class="pillar__num"><%= p.n %></span>
+            </div>
+            <h3><%= p.t %></h3>
+            <p><%= p.d %></p>
+          </article>
+        <% }); %>
+      </div>
+
+      <div class="stats reveal" style="margin-top:clamp(2rem,4vw,3.2rem)">
+        <div class="stat">
+          <div class="stat__num"><span data-count="<%= counts.chapters %>"><%= counts.chapters %></span></div>
+          <span class="stat__label">chapitres couverts</span>
+          <span class="stat__note">Maths &amp; Physique · 1APIC → 3APIC</span>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span data-count="<%= counts.total %>"><%= counts.total %></span></div>
+          <span class="stat__label">fiches pédagogiques</span>
+          <span class="stat__note">Cours, résumés, corrigés, annales</span>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span data-count="1500" data-suffix="+">1 500+</span></div>
+          <span class="stat__label">élèves accompagnés</span>
+          <span class="stat__note"><%= site.city %> &amp; en ligne au Maroc</span>
+        </div>
+        <div class="stat">
+          <div class="stat__num"><span data-count="94" data-suffix="%">94%</span></div>
+          <span class="stat__label">progressent dès le 1ᵉʳ mois</span>
+          <span class="stat__note">Mesuré sur un trimestre</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ METHOD -->
+  <section class="section method on-dark" aria-labelledby="method-title">
+    <div class="method__laurel" aria-hidden="true">
+      <img src="/assets/img/logo-emblem-line.svg" alt="" width="560" height="560" style="width:100%;height:auto">
+    </div>
+    <div class="container">
+      <div class="method__grid">
+        <div class="method__intro">
+          <span class="eyebrow">La méthode NeoMaths</span>
+          <h2 id="method-title" class="reveal">Comprendre.<br>Apprendre.<br><span class="accent">Réussir.</span></h2>
+          <p class="lead reveal" data-delay="1">
+            Trois temps, un même objectif : rendre l'élève autonome. La compréhension précède
+            la mémorisation, l'entraînement transforme le savoir en réflexe, et le résultat suit.
+          </p>
+          <div class="method__badge reveal" data-delay="2">
+            <%- icon('shield') %>
+            <span>Méthode construite avec des enseignants du collège marocain et éprouvée sur plus de 1 500 élèves accompagnés.</span>
+          </div>
+        </div>
+        <div class="steps">
+          <% [
+            { n:'01', t:'Comprendre — le sens avant la formule', d:'Chaque chapitre commence par une situation concrète : pourquoi a-t-on besoin de cette notion ? L’élève comprend avant de mémoriser.', tag:'Cours & situation-problème' },
+            { n:'02', t:'Apprendre — l’entraînement progressif', d:'Exercices d’application, puis approfondissement, puis annales. Une seule difficulté ajoutée à chaque étape.', tag:'Séries graduées & corrigés' },
+            { n:'03', t:'Réussir — la préparation d’examen', d:'Devoirs chronométrés au format réel, rédaction notée, barèmes expliqués. L’élève entre en examen en terrain connu.', tag:'Devoirs & examens régionaux' }
+          ].forEach(function(s, i){ %>
+            <div class="step reveal" data-delay="<%= i+1 %>">
+              <span class="step__num"><%= s.n %></span>
+              <div>
+                <h3><%= s.t %></h3>
+                <p><%= s.d %></p>
+                <span class="step__tag"><%= s.tag %></span>
+              </div>
+            </div>
+          <% }); %>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ CURRICULUM -->
+  <section class="section levels" id="programmes" aria-labelledby="levels-title">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <span class="eyebrow">Les programmes</span>
+          <h2 id="levels-title" class="reveal">Ton niveau, <span class="accent">chapitre par chapitre</span>.</h2>
+        </div>
+        <p class="lead reveal" data-delay="1">
+          Le programme officiel du collège marocain, organisé pour être compris — pas seulement récité.
+          Sélectionne ta classe pour parcourir les chapitres.
+        </p>
+      </div>
+
+      <div class="levels__tabs" role="tablist" aria-label="Niveaux scolaires">
+        <% levels.forEach(function(l, i){ %>
+          <button class="levels__tab" role="tab" data-tab="<%= l.key %>" id="tab-<%= l.key %>" aria-selected="<%= i===2 %>" aria-controls="panel-<%= l.key %>" tabindex="<%= i===2 ? 0 : -1 %>">
+            <%= l.short %><span><%= l.label.replace(' année collège','') %></span>
+          </button>
+        <% }); %>
+      </div>
+
+      <% levels.forEach(function(l, i){ %>
+        <div class="levels__panel <%= i===2 ? 'is-active':'' %>" id="panel-<%= l.key %>" data-panel="<%= l.key %>" role="tabpanel" aria-labelledby="tab-<%= l.key %>" <%= i!==2 ? 'hidden' : '' %>>
+          <div class="levels__layout">
+            <div class="levels__intro">
+              <h3><em><%= l.short %></em> — <%= l.focus.split(' : ')[0] %></h3>
+              <p><%= l.focus.split(' : ')[1] || '' %></p>
+
+              <div class="level-note">
+                <b>Volume du programme</b>
+                <div class="level-progress">
+                  <span>Mathématiques · <%= l.maths.length %> chapitres</span>
+                  <div class="meter" style="--w:<%= Math.min(100, l.maths.length*7) %>%"><i></i></div>
+                  <span>Physique-Chimie · <%= l.physique.length %> chapitres</span>
+                  <div class="meter" style="--w:<%= Math.min(100, l.physique.length*7) %>%"><i></i></div>
+                </div>
+              </div>
+
+              <div class="levels__facts">
+                <div class="levels__fact"><b><%= l.maths.length + l.physique.length %></b><span>chapitres traités</span></div>
+                <div class="levels__fact"><b>2</b><span>matières</span></div>
+              </div>
+
+              <a class="btn btn--navy" href="/mathematiques.html#niveau-<%= l.key.toLowerCase() %>">Voir les cours <%= l.short %> <%- icon('arrow-right', 'arrow') %></a>
+            </div>
+
+            <div class="levels__cols">
+              <div class="chapter-list">
+                <div class="chapter-list__label"><b>Mathématiques</b><span><%= l.maths.length %> chapitres</span></div>
+                <% l.maths.slice(0, 6).forEach(function(ch){ %>
+                  <a class="chapter-row" href="/exercices.html?level=<%= l.key %>&q=<%= encodeURIComponent(ch.title) %>">
+                    <span class="ch-idx"><%= ch.n %></span>
+                    <span><span class="ch-name"><%= ch.title %></span><br><span class="ch-sub"><%= ch.sub %></span></span>
+                    <span class="ch-arrow"><%- icon('arrow-right') %></span>
+                  </a>
+                <% }); %>
+              </div>
+
+              <div class="chapter-list chapter-list--physique">
+                <div class="chapter-list__label chapter-list__label--physique"><b>Physique-Chimie</b><span><%= l.physique.length %> chapitres</span></div>
+                <% l.physique.slice(0, 6).forEach(function(ch){ %>
+                  <a class="chapter-row" href="/exercices.html?subject=physique&level=<%= l.key %>&q=<%= encodeURIComponent(ch.title) %>">
+                    <span class="ch-idx"><%= ch.n %></span>
+                    <span><span class="ch-name"><%= ch.title %></span><br><span class="ch-sub"><%= ch.sub %></span></span>
+                    <span class="ch-arrow"><%- icon('arrow-right') %></span>
+                  </a>
+                <% }); %>
+              </div>
+            </div>
+          </div>
+        </div>
+      <% }); %>
+    </div>
+  </section>
+
+  <!-- ============================================================ LIBRARY -->
+  <section class="section band-sand" aria-labelledby="lib-title">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <span class="eyebrow">La bibliothèque</span>
+          <h2 id="lib-title" class="reveal">Des ressources <span class="accent">prêtes à imprimer</span>.</h2>
+        </div>
+        <div class="reveal" data-delay="1" style="display:grid;gap:1rem;justify-items:start">
+          <p class="lead">
+            Fiches de cours, séries corrigées, devoirs surveillés et examens régionaux : chaque PDF est
+            rédigé, relu et mis en page pour être lu sur écran comme sur papier.
+          </p>
+          <a class="btn btn--navy" href="/exercices.html">Ouvrir la bibliothèque <%- icon('arrow-right', 'arrow') %></a>
+        </div>
+      </div>
+
+      <div class="res-grid">
+        <% resources.filter(function(r){ return ['3apic-examen-regional-blanche','3apic-racines-carrees','3apic-loi-ohm','1apic-fractions-corrige','2apic-pythagore-cours','3apic-devoir-surveille-electricite'].indexOf(r.slug)>=0; }).slice(0,6).forEach(function(r, i){ %>
+          <article class="res-card res-card--<%= r.subject %> reveal" data-delay="<%= (i%3)+1 %>">
+            <div class="res-card__top">
+              <span class="badge badge--<%= r.subject %>"><%= r.subject === 'maths' ? 'Maths' : 'Physique' %></span>
+              <span class="badge badge--level"><%= r.level %></span>
+              <span class="res-card__type"><%= r.typeShort %></span>
+            </div>
+            <h3 class="res-card__title"><a href="<%= r.pdf %>" download><%= r.title %></a></h3>
+            <p class="res-card__desc"><%= r.desc %></p>
+            <div class="res-card__meta">
+              <span><%- icon('file-text') %> <%= r.pages %> pages · PDF</span>
+              <span><%- icon('clock') %> <%= r.minutes %> min</span>
+            </div>
+            <div class="res-card__foot">
+              <div class="res-card__actions">
+                <a class="mini-btn mini-btn--gold" href="<%= r.pdf %>" download><%- icon('download') %> Télécharger</a>
+                <a class="mini-btn mini-btn--view" href="<%= r.pdf %>" target="_blank" rel="noopener">Aperçu</a>
+              </div>
+            </div>
+          </article>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="section section--tight" aria-labelledby="quiz-title">
+    <div class="container">
+      <div class="grid-2" style="align-items:center;gap:clamp(2rem,5vw,4.5rem)">
+        <div>
+          <span class="eyebrow">Le test express</span>
+          <h2 id="quiz-title" class="reveal">Trois questions.<br><span class="accent">Zéro pression.</span></h2>
+          <p class="lead reveal" data-delay="1" style="margin-top:1.2rem">
+            Un aperçu du niveau attendu au collège. Réponds, compare avec l'explication :
+            chaque réponse est une occasion d'apprendre, même quand elle est fausse.
+          </p>
+          <div class="reveal" data-delay="2" style="margin-top:1.8rem;display:flex;gap:.8rem;flex-wrap:wrap">
+            <a class="btn btn--ghost" href="/exercices.html">Voir tous les exercices <%- icon('arrow-right', 'arrow') %></a>
+          </div>
+        </div>
+        <div class="quiz-card reveal" data-delay="1" data-quiz='<%- JSON.stringify(quiz.slice(0,3).map(function(q){ return { q:q.q, options:q.options, answer:q.answer, explain:q.explain }; })) %>'>
+          <div class="quiz-card__top">
+            <span class="eyebrow">Quiz NeoMaths</span>
+            <div class="quiz-progress" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+          </div>
+          <p class="quiz-q" data-quiz-question></p>
+          <div class="quiz-opts" data-quiz-options role="group" aria-label="Réponses possibles"></div>
+          <p class="quiz-feedback" data-quiz-feedback aria-live="polite"></p>
+          <div class="quiz-foot">
+            <span class="quiz-score" data-quiz-score></span>
+            <div style="display:flex;gap:.5rem;flex-wrap:wrap">
+              <button class="btn btn--ghost btn--sm" type="button" data-quiz-restart hidden style="color:#fff;border-color:rgba(255,255,255,.3)">Recommencer</button>
+              <button class="btn btn--gold btn--sm" type="button" data-quiz-next hidden>Suivant <%- icon('arrow-right') %></button>
+            </div>
+          </div>
+          <a class="quiz-card__more" href="/quiz.html">
+            <span><b><%= quizTotal %> questions</b> · filtrez par matière, niveau et difficulté</span>
+            <span class="go"><%- icon('arrow-right') %></span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ TESTIMONIALS -->
+  <section class="section band-sand" aria-labelledby="avis-title">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <span class="eyebrow">Ils progressent</span>
+          <h2 id="avis-title" class="reveal">Des réussites <span class="accent">concrètes</span>.</h2>
+        </div>
+        <p class="lead reveal" data-delay="1">
+          Élèves et parents racontent ce qui a changé : la confiance, la méthode, et des notes qui suivent.
+        </p>
+      </div>
+      <div class="quotes-grid">
+        <% var testimonials = [
+          { q:'Ma fille est passée de 8 à 15 en maths en un trimestre. Ce qui a tout changé, c’est la rédaction : elle justifie maintenant chaque étape.', name:'Samira B.', role:'maman de Yasmine, 3APIC · Marrakech', init:'S', result:'8 → 15 / 20 en maths', feature:true },
+          { q:'J’ai eu 17 au régional de maths. Les examens blancs de NeoMaths sont exactement le même format. Le jour J, je n’ai eu aucune surprise.', name:'Amine E.', role:'élève en 3APIC · Marrakech', init:'A', result:'17/20 au régional' },
+          { q:'La physique ne me parlait pas. Les schémas et les expériences expliqués pas à pas m’ont réconcilié avec la matière.', name:'Salma K.', role:'élève en 2APIC · Rabat', init:'S', result:'+4 pts en un trimestre' }
+        ]; %>
+        <% testimonials.forEach(function(t, i){ %>
+          <article class="quote-card reveal <%= t.feature ? 'quote-card--feature' : '' %>" data-delay="<%= i+1 %>">
+            <div>
+              <div class="stars" aria-label="Note de 5 sur 5">
+                <% for (var s=0;s<5;s++) { %><%- icon('star-fill') %><% } %>
+              </div>
+              <blockquote style="margin-top:.9rem">«&nbsp;<%= t.q %>&nbsp;»</blockquote>
+            </div>
+            <% if (t.feature) { %>
+              <div class="quote-card__proof">
+                <div><b>8 → 15</b><span>en mathématiques, en un trimestre</span></div>
+                <div><b>+11</b><span>moyenne de progression constatée</span></div>
+                <div><b>94%</b><span>des familles recommandent NeoMaths</span></div>
+              </div>
+            <% } %>
+            <div style="display:flex;align-items:center;gap:.8rem;flex-wrap:wrap">
+              <span class="quote-result"><%- icon('trending-up') %> <%= t.result %></span>
+              <div class="quote-card__who">
+                <span class="avatar" aria-hidden="true"><%= t.init %></span>
+                <span><b><%= t.name %></b><small><%= t.role %></small></span>
+              </div>
+            </div>
+          </article>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ CTA -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="cta-band">
+        <div class="cta-band__laurel" aria-hidden="true"><img src="/assets/img/logo-emblem-line.svg" alt="" width="420" height="420" style="width:100%;height:auto"></div>
+        <div>
+          <span class="eyebrow">Prochaine étape</span>
+          <h2 style="margin-top:1rem">Prêt à <em>réussir</em> ?<br>On commence quand tu veux.</h2>
+          <p>Réserve une séance découverte de 30 minutes, sans engagement. On évalue le niveau, on fixe un objectif, on travaille.</p>
+        </div>
+        <div class="cta-band__stick">
+          <div class="cta-band__actions">
+            <a class="btn btn--gold btn--lg" href="/contact.html#reserver">Réserver une séance <%- icon('arrow-right', 'arrow') %></a>
+            <a class="btn btn--ghost btn--lg" href="https://wa.me/<%= site.phoneE164 %>?text=<%= encodeURIComponent('Bonjour NeoMaths, je souhaite une séance découverte.') %>" target="_blank" rel="noopener"><%- icon('whatsapp') %> WhatsApp</a>
+          </div>
+          <span>Réponse sous 24 h ouvrées · Lun–Sam, 9h–20h</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<%- include('../partials/footer') %>

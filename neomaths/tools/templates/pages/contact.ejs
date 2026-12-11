@@ -1,0 +1,163 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+
+<main id="main">
+
+  <section class="page-hero" style="padding-bottom:clamp(1.6rem,3vw,2.4rem)">
+    <div class="page-hero__bg bg-dots" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Fil d'Ariane">
+        <a href="/">Accueil</a><span class="sep">◆</span><span aria-current="page">Contact</span>
+      </nav>
+      <div class="page-hero__grid">
+        <div>
+          <span class="eyebrow">Parlons de votre enfant</span>
+          <h1 style="margin-top:1.1rem">Prenons <span class="accent">contact</span>.</h1>
+        </div>
+        <p class="lead">
+          Une question, un doute, une envie de progresser : écrivez-nous. Nous répondons
+          personnellement, sous 24 h ouvrées — et souvent bien plus vite.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- left: channels -->
+        <div>
+          <div class="contact-cards">
+            <a class="contact-card contact-card--wa" href="https://wa.me/<%= site.whatsappE164 %>?text=<%= encodeURIComponent('Bonjour NeoMaths, je souhaite des informations sur les cours.') %>" target="_blank" rel="noopener">
+              <span class="contact-card__ic"><%- icon('whatsapp') %></span>
+              <span><small>WhatsApp — le plus rapide</small><b><%= site.whatsappDisplay %></b></span>
+              <span class="go"><%- icon('arrow-up-right') %></span>
+            </a>
+            <a class="contact-card" href="mailto:<%= site.email %>">
+              <span class="contact-card__ic"><%- icon('mail') %></span>
+              <span><small>E-mail</small><b><%= site.email %></b></span>
+              <span class="go"><%- icon('arrow-up-right') %></span>
+            </a>
+            <a class="contact-card" href="tel:+<%= site.phoneE164 %>">
+              <span class="contact-card__ic"><%- icon('phone') %></span>
+              <span><small>Téléphone</small><b><%= site.phoneDisplay %></b></span>
+              <span class="go"><%- icon('arrow-up-right') %></span>
+            </a>
+            <div class="contact-card" style="cursor:default">
+              <span class="contact-card__ic"><%- icon('map-pin') %></span>
+              <span><small>Présentiel</small><b><%= site.locationDisplay %><br>En ligne, partout au Maroc</b></span>
+            </div>
+          </div>
+
+          <div class="map-card" aria-hidden="true">
+            <svg viewBox="0 0 600 220" preserveAspectRatio="xMidYMid slice" role="presentation">
+              <rect width="600" height="220" fill="#EFE5D2"/>
+              <g stroke="#D9CFB8" stroke-width="1.4" fill="none">
+                <path d="M0 60 H600 M0 132 H600 M0 188 H600 M90 0 V220 M210 0 V220 M340 0 V220 M470 0 V220"/>
+              </g>
+              <g stroke="#C8BFA9" stroke-width="3" fill="none">
+                <path d="M-20 100 C120 80 200 150 330 120 S520 60 640 90"/>
+                <path d="M160 -20 C180 60 150 140 200 240"/>
+              </g>
+              <circle cx="330" cy="118" r="26" fill="rgba(192,144,42,.16)"/>
+              <circle cx="330" cy="118" r="9" fill="#0B2347"/>
+              <circle cx="330" cy="118" r="4" fill="#E5B24C"/>
+              <circle cx="180" cy="70" r="4" fill="#0E7466" opacity=".55"/>
+              <circle cx="470" cy="160" r="4" fill="#0E7466" opacity=".55"/>
+            </svg>
+            <span class="map-card__label"><%- icon('map-pin') %> <%= site.city %> · En ligne au Maroc</span>
+          </div>
+
+          <div style="margin-top:1.4rem;display:grid;gap:.8rem">
+            <span class="eyebrow">Suivez-nous</span>
+            <div class="social-row">
+              <a class="social-btn" href="https://www.facebook.com/neomaths" target="_blank" rel="noopener"><%- icon('facebook') %> Facebook</a>
+              <a class="social-btn" href="https://www.instagram.com/neomaths" target="_blank" rel="noopener"><%- icon('instagram') %> Instagram</a>
+              <a class="social-btn" href="https://www.youtube.com/@neomaths" target="_blank" rel="noopener"><%- icon('youtube') %> YouTube</a>
+              <a class="social-btn" href="https://www.linkedin.com/company/neomaths" target="_blank" rel="noopener"><%- icon('linkedin') %> LinkedIn</a>
+            </div>
+            <p style="font-size:.8rem;color:var(--ink-3);line-height:1.6;margin-top:.3rem">
+              Horaires : lun–sam, 9h00 – 20h00 (GMT+1). Les messages reçus le soir sont traités le lendemain matin.
+            </p>
+          </div>
+        </div>
+
+        <!-- right: form + booking -->
+        <div id="reserver" style="scroll-margin-top:110px">
+          <div class="form-panel">
+            <span class="eyebrow">Réserver un cours</span>
+            <h2 style="margin-top:.8rem;font-size:clamp(1.7rem,2.6vw,2.1rem)">Réponse sous 24 h.<br><span class="accent">Sans engagement</span>.</h2>
+            <p style="font-size:.92rem;margin:1rem 0 1.4rem;max-width:38em">
+              Remplissez ce formulaire : nous revenons vers vous avec un créneau et un professeur
+              adaptés. Le premier échange de 30 minutes est offert.
+            </p>
+
+            <form class="form-grid" data-contact-form data-mailto="<%= site.email %>" action="#" method="post" novalidate>
+              <div class="field">
+                <label for="f-name">Nom de l'élève <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" name="name" type="text" autocomplete="name" required placeholder="Prénom et nom">
+              </div>
+              <div class="field">
+                <label for="f-email">E-mail <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" name="email" type="email" autocomplete="email" required placeholder="vous@exemple.com">
+              </div>
+              <div class="field">
+                <label for="f-phone">Téléphone / WhatsApp</label>
+                <input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="06 00 00 00 00">
+              </div>
+              <div class="field">
+                <label for="f-level">Niveau</label>
+                <select id="f-level" name="level">
+                  <option value="">Sélectionner…</option>
+                  <option value="1APIC">1APIC — 1ʳᵉ année collège</option>
+                  <option value="2APIC">2APIC — 2ᵉ année collège</option>
+                  <option value="3APIC">3APIC — 3ᵉ année collège</option>
+                  <option value="autre">Autre / à définir</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label for="f-subject">Objet de la demande</label>
+                <select id="f-subject" name="subject">
+                  <option value="Séance découverte gratuite">Séance découverte gratuite (30 min)</option>
+                  <option value="Séance ponctuelle">Séance ponctuelle — 350 MAD</option>
+                  <option value="Carnet 5 séances">Carnet 5 séances — 1 650 MAD</option>
+                  <option value="Carnet 10 séances">Carnet 10 séances — 3 000 MAD</option>
+                  <option value="Question sur les cours">Question sur les cours ou les fiches</option>
+                  <option value="Autre demande">Autre demande</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label for="f-message">Votre message <span class="req" aria-hidden="true">*</span></label>
+                <textarea id="f-message" name="message" required placeholder="Décrivez en quelques lignes la situation, la matière et les difficultés rencontrées…"></textarea>
+              </div>
+              <div class="field--full form-foot">
+                <span class="form-note">En envoyant ce formulaire, vous acceptez d'être recontacté au sujet de votre demande. Aucune donnée n'est partagée avec des tiers.</span>
+                <button class="btn btn--gold btn--lg" type="submit">Envoyer ma demande <%- icon('arrow-right', 'arrow') %></button>
+              </div>
+            </form>
+
+            <div class="form-status" data-form-status role="status" aria-live="polite"></div>
+
+            <div class="config-note">
+              <b>Note technique &amp; transparence.</b> Ce site est statique : le formulaire fonctionne
+              immédiatement en ouvrant votre logiciel de messagerie avec un e-mail pré-rempli
+              (destinataire : <%= site.email %>). Pour recevoir les demandes directement par e-mail,
+              connectez un service comme Formspree et renseignez son URL dans l'attribut
+              <code style="font-family:ui-monospace,monospace;font-size:.72rem">data-endpoint</code> du formulaire
+              — aucune autre modification n'est nécessaire.
+            </div>
+
+            <div style="display:flex;gap:.7rem;align-items:center;margin-top:1.3rem;padding-top:1.2rem;border-top:1px solid var(--line);flex-wrap:wrap">
+              <span style="font-size:.8rem;color:var(--ink-3)">Vous préférez discuter ?</span>
+              <a class="btn btn--jade btn--sm" href="https://wa.me/<%= site.whatsappE164 %>?text=<%= encodeURIComponent("Bonjour NeoMaths, je souhaite discuter d'un cours.") %>" target="_blank" rel="noopener"><%- icon('whatsapp') %> Écrire sur WhatsApp</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+<%- include('../partials/footer') %>

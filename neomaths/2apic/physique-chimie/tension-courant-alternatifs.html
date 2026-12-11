@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cours de physique 2APIC — Tension et courant alternatifs</title>
+<meta name="description" content="Tension et courant alternatifs en 2APIC : Le secteur ne fournit pas un courant continu mais alternatif. Le chapitre explique cette différence et ses…">
+<link rel="canonical" href="https://neomaths.ma/2apic/physique-chimie/tension-courant-alternatifs.html">
+
+<!-- Signaux linguistiques. Chaque page se déclare auto-référente en fr-MA,
+     et x-default désigne la version française.
+     Seule l'accueil a un équivalent arabe réel (/ar.html) : annoncer un
+     hreflang ar-MA depuis les 82 autres pages serait faux et enverrait
+     Google vers une page qui ne correspond pas. -->
+<link rel="alternate" hreflang="fr-MA" href="https://neomaths.ma/2apic/physique-chimie/tension-courant-alternatifs.html">
+
+<link rel="alternate" hreflang="x-default" href="https://neomaths.ma/2apic/physique-chimie/tension-courant-alternatifs.html">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
+<meta name="theme-color" content="#0B2347">
+<meta name="author" content="NeoMaths">
+<meta name="keywords" content="Tension et courant alternatifs, 2APIC, physique-chimie collège Maroc, cours 2APIC, exercices corrigés 2APIC">
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_MA">
+<meta property="og:site_name" content="NeoMaths">
+<meta property="og:title" content="Tension et courant alternatifs — 2APIC | NeoMaths">
+<meta property="og:description" content="Tension et courant alternatifs en 2APIC : Le secteur ne fournit pas un courant continu mais alternatif. Le chapitre explique cette différence et ses…">
+<meta property="og:url" content="https://neomaths.ma/2apic/physique-chimie/tension-courant-alternatifs.html">
+<meta property="og:image" content="https://neomaths.ma/assets/img/og-neomaths.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NeoMaths — Comprendre, apprendre et réussir.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Cours de physique 2APIC — Tension et courant alternatifs">
+<meta name="twitter:description" content="Tension et courant alternatifs en 2APIC : Le secteur ne fournit pas un courant continu mais alternatif. Le chapitre explique cette différence et ses…">
+<meta name="twitter:image" content="https://neomaths.ma/assets/img/og-neomaths.png">
+
+<!-- Icons -->
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<!-- Fonts (self-hosted, variable) -->
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin>
+
+<!-- Styles -->
+<link rel="stylesheet" href="/assets/css/main.css">
+
+
+<!-- Structured data -->
+
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "LearningResource",
+ "name": "Tension et courant alternatifs — 2APIC Physique-Chimie",
+ "description": "Tension et courant alternatifs en 2APIC : Le secteur ne fournit pas un courant continu mais alternatif. Le chapitre explique cette différence et ses…",
+ "url": "https://neomaths.ma/2apic/physique-chimie/tension-courant-alternatifs.html",
+ "inLanguage": "fr-MA",
+ "isAccessibleForFree": true,
+ "educationalLevel": "2ᵉ année collège",
+ "learningResourceType": "Cours",
+ "about": {
+  "@type": "Thing",
+  "name": "Tension et courant alternatifs"
+ },
+ "teaches": [
+  "Distinguer courant continu et alternatif",
+  "Connaître les valeurs du secteur",
+  "Lire un oscillogramme"
+ ],
+ "educationalAlignment": {
+  "@type": "AlignmentObject",
+  "alignmentType": "educationalSubject",
+  "targetName": "Physique-Chimie"
+ },
+ "publisher": {
+  "@type": "EducationalOrganization",
+  "name": "NeoMaths",
+  "url": "https://neomaths.ma"
+ }
+}
+</script>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Accueil",
+   "item": "https://neomaths.ma/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "2APIC — collège",
+   "item": "https://neomaths.ma/2apic.html"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "Physique-Chimie",
+   "item": "https://neomaths.ma/2apic/physique-chimie.html"
+  },
+  {
+   "@type": "ListItem",
+   "position": 4,
+   "name": "Tension et courant alternatifs",
+   "item": "https://neomaths.ma/2apic/physique-chimie/tension-courant-alternatifs.html"
+  }
+ ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Pourquoi le secteur est-il en courant alternatif ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Parce qu'un alternateur produit naturellement du courant alternatif, et qu'il est bien plus simple d'élever la tension pour le transport puis de l'abaisser, ce qui limite les pertes en ligne."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Que valent les 220 V du secteur ?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Ce sont 220 V en valeur efficace. La tension instantanée oscille autour de zéro et atteint une valeur maximale supérieure, voisine de 311 V."
+   }
+  }
+ ]
+}
+</script>
+
+</head>
+<body class="">
+<a class="skip-link" href="#main">Aller au contenu</a>
+
+
+<div class="progress-bar" aria-hidden="true"><i></i></div>
+
+<header class="site-header" id="top">
+  <div class="container header-inner">
+    <a href="/" class="brand-link" aria-label="NeoMaths — Accueil">
+      
+<span class="brand ">
+  <img class="brand__mark" src="/assets/img/logo-emblem.svg" alt="" width="50" height="50" aria-hidden="true">
+  <span class="brand__text">
+    <span class="brand__name">Neo<em>Maths</em></span>
+    <span class="brand__tag">Comprendre · Apprendre · Réussir</span>
+  </span>
+</span>
+
+    </a>
+
+    <nav class="nav" aria-label="Navigation principale">
+      
+        <a href="/" >Accueil</a>
+      
+        <a href="/mathematiques.html" >Mathématiques</a>
+      
+        <a href="/physique.html" aria-current="page">Physique</a>
+      
+        <a href="/exercices.html" >Exercices &amp; examens</a>
+      
+        <a href="/quiz.html" >Quiz</a>
+      
+        <a href="/tarifs.html" >Tarifs</a>
+      
+        <a href="/a-propos.html" >À propos</a>
+      
+        <a href="/contact.html" >Contact</a>
+      
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" type="button" data-open-search aria-label="Rechercher (Ctrl + K)" title="Rechercher (Ctrl + K)">
+        <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.6"/><path d="M15.8 15.8 21 21"/></svg>
+      </button>
+      <a class="btn btn--gold btn--sm" href="/contact.html#reserver">
+        Réserver un cours
+        <svg class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <button class="icon-btn menu-btn" type="button" data-open-menu aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 7.2h16M4 12h16M4 16.8h11"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <div class="container mobile-menu__top">
+    <a href="/" class="brand-link" aria-label="NeoMaths — Accueil" tabindex="-1">
+      
+<span class="brand brand--light">
+  <img class="brand__mark" src="/assets/img/logo-emblem.svg" alt="" width="50" height="50" aria-hidden="true">
+  <span class="brand__text">
+    <span class="brand__name">Neo<em>Maths</em></span>
+    
+  </span>
+</span>
+
+    </a>
+    <button class="icon-btn" type="button" data-close-menu aria-label="Fermer le menu">
+      <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+  </div>
+  <div class="container" style="flex:1;display:flex;flex-direction:column;justify-content:center">
+    <nav aria-label="Navigation mobile">
+      
+        <a href="/"  tabindex="-1">
+          <span>Accueil</span><span class="idx">01</span>
+        </a>
+      
+        <a href="/mathematiques.html"  tabindex="-1">
+          <span>Mathématiques</span><span class="idx">02</span>
+        </a>
+      
+        <a href="/physique.html" aria-current="page" tabindex="-1">
+          <span>Physique</span><span class="idx">03</span>
+        </a>
+      
+        <a href="/exercices.html"  tabindex="-1">
+          <span>Exercices &amp; examens</span><span class="idx">04</span>
+        </a>
+      
+        <a href="/quiz.html"  tabindex="-1">
+          <span>Quiz</span><span class="idx">05</span>
+        </a>
+      
+        <a href="/tarifs.html"  tabindex="-1">
+          <span>Tarifs</span><span class="idx">06</span>
+        </a>
+      
+        <a href="/a-propos.html"  tabindex="-1">
+          <span>À propos</span><span class="idx">07</span>
+        </a>
+      
+        <a href="/contact.html"  tabindex="-1">
+          <span>Contact</span><span class="idx">08</span>
+        </a>
+      
+    </nav>
+    <div class="mobile-menu__foot">
+      <a class="btn btn--gold btn--lg" href="/contact.html#reserver" tabindex="-1">Réserver un cours <svg class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <div class="mobile-menu__meta">
+        <a href="https://wa.me/212602735075" target="_blank" rel="noopener" tabindex="-1">WhatsApp</a>
+        <a href="mailto:elghizlanyyou03@gmail.com" tabindex="-1">elghizlanyyou03@gmail.com</a>
+        <a href="tel:+212602735075" tabindex="-1">+212 602 735 075</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<dialog class="search-dialog" id="search-dialog" aria-label="Recherche dans les ressources NeoMaths">
+  <div class="search-panel">
+    <form class="search-box" role="search" data-search-form action="/exercices.html" method="get">
+      <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="10.8" cy="10.8" r="6.6"/><path d="M15.8 15.8 21 21"/></svg>
+      <label class="sr-only" for="search-input">Rechercher un cours, un exercice, un examen</label>
+      <input id="search-input" name="q" type="search" placeholder="Rechercher un chapitre, une fiche, un examen…" autocomplete="off" spellcheck="false">
+      <span class="search-kbd">Échap</span>
+    </form>
+    <div class="search-results" data-search-results role="listbox" aria-label="Suggestions"></div>
+    <div class="search-foot">
+      <span>16 fiches · 64 chapitres indexés</span>
+      <a href="/exercices.html">Ouvrir la bibliothèque <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</dialog>
+
+
+<main id="main" data-chapter-page>
+
+  <!-- ============================================================ HERO -->
+  <section class="page-hero page-hero--compact">
+    <div class="page-hero__bg bg-dots" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Fil d'Ariane">
+        <a href="/">Accueil</a><span class="sep">◆</span>
+        <a href="">2APIC — Collège</a><span class="sep">◆</span>
+        <a href="">Physique-Chimie</a><span class="sep">◆</span>
+        <span aria-current="page">Tension et courant alternatifs</span>
+      </nav>
+
+      <div class="page-hero__grid">
+        <div>
+          <span class="eyebrow">2APIC · Physique-Chimie · Collège Maroc</span>
+          <h1 style="margin-top:1.1rem">Tension et courant alternatifs</h1>
+          
+            <p class="lead" style="margin-top:.9rem">Le secteur domestique</p>
+          
+        </div>
+        <div class="chapter-actions">
+          <a class="btn btn--gold btn--lg" href="/exercices.html?subject=physique&amp;level=2APIC">Exercices corrigés <svg class="icon arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--ghost btn--lg" href="/quiz.html?subject=physique&level=2APIC&count=5&start=1">Se tester en 5 questions</a>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================== CONTENU PRINCIPAL -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="chapter-layout">
+
+        <div class="chapter-main">
+
+          <!-- Ce que l'élève doit savoir faire -->
+          <div class="panel-soft">
+            <h2 class="chapter-h2">Ce que l'élève doit savoir faire</h2>
+            <ul class="checklist" role="list">
+              
+                <li><span class="tick"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 12.5 9.5 17.5 19.5 6.5"/></svg></span> Distinguer courant continu et alternatif</li>
+              
+                <li><span class="tick"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 12.5 9.5 17.5 19.5 6.5"/></svg></span> Connaître les valeurs du secteur</li>
+              
+                <li><span class="tick"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 12.5 9.5 17.5 19.5 6.5"/></svg></span> Lire un oscillogramme</li>
+              
+            </ul>
+          </div>
+
+          <!-- Notions essentielles : le vrai contenu indexable -->
+          <h2 class="chapter-h2">Les notions essentielles</h2>
+          <p class="lead-sm">Le secteur ne fournit pas un courant continu mais alternatif. Le chapitre explique cette différence et ses conséquences pratiques.</p>
+
+          <div class="notion-grid">
+            
+              <article class="notion">
+                <h3>Continu et alternatif</h3>
+                <p>Un courant continu garde toujours le même sens ; un courant alternatif change de sens périodiquement. Une pile fournit du continu, le secteur de l&#39;alternatif.</p>
+              </article>
+            
+              <article class="notion">
+                <h3>Fréquence et période</h3>
+                <p>Le secteur marocain a une fréquence de 50 Hz, soit une période de 20 ms. Cela signifie que le courant change de sens 100 fois par seconde.</p>
+              </article>
+            
+              <article class="notion">
+                <h3>Valeur efficace</h3>
+                <p>La tension du secteur est de 220 V en valeur efficace : c&#39;est la valeur qui produit le même effet thermique qu&#39;une tension continue de 220 V. La valeur maximale est plus élevée.</p>
+              </article>
+            
+          </div>
+
+          <!-- Méthode -->
+          <h2 class="chapter-h2">La méthode, étape par étape</h2>
+          <ol class="steps">
+            
+              <li><span class="steps__n">01</span><div><b>Lire l&#39;oscillogramme</b><p>On repère la période horizontale et l&#39;amplitude verticale.</p></div></li>
+            
+              <li><span class="steps__n">02</span><div><b>Déterminer la fréquence</b><p>f = 1/T, avec T exprimée en secondes.</p></div></li>
+            
+              <li><span class="steps__n">03</span><div><b>Comparer au secteur</b><p>Une fréquence de 50 Hz et une tension efficace de 220 V caractérisent le réseau marocain.</p></div></li>
+            
+          </ol>
+
+          <!-- Erreurs fréquentes -->
+          <div class="pitfalls">
+            <h2 class="chapter-h2">Les erreurs qui coûtent des points</h2>
+            <ul role="list">
+              
+                <li><span class="pitfalls__x" aria-hidden="true">✕</span><span>Confondre valeur maximale et valeur efficace</span></li>
+              
+                <li><span class="pitfalls__x" aria-hidden="true">✕</span><span>Oublier de convertir la période en secondes</span></li>
+              
+                <li><span class="pitfalls__x" aria-hidden="true">✕</span><span>Croire que le secteur fournit du courant continu</span></li>
+              
+            </ul>
+          </div>
+
+          <!-- Questions fréquentes : éligible aux résultats enrichis -->
+          <h2 class="chapter-h2">Questions fréquentes</h2>
+          <div class="faq">
+            
+              <details class="faq__i" open>
+                <summary>Pourquoi le secteur est-il en courant alternatif ?</summary>
+                <div class="faq__a"><p>Parce qu&#39;un alternateur produit naturellement du courant alternatif, et qu&#39;il est bien plus simple d&#39;élever la tension pour le transport puis de l&#39;abaisser, ce qui limite les pertes en ligne.</p></div>
+              </details>
+            
+              <details class="faq__i">
+                <summary>Que valent les 220 V du secteur ?</summary>
+                <div class="faq__a"><p>Ce sont 220 V en valeur efficace. La tension instantanée oscille autour de zéro et atteint une valeur maximale supérieure, voisine de 311 V.</p></div>
+              </details>
+            
+          </div>
+
+        </div>
+
+        <!-- ==================================================== COLONNE -->
+        <aside class="chapter-aside">
+
+          <!-- Maillage interne : chapitres voisins -->
+          <div class="panel-soft panel-soft--tight">
+            <h2 class="aside-h">Chapitres du même niveau</h2>
+            <ul class="aside-links" role="list">
+              
+                <li><a href="/2apic/physique-chimie/air-qui-nous-entoure.html">L’air qui nous entoure</a></li>
+              
+                <li><a href="/2apic/physique-chimie/atomes-molecules-ions.html">Atomes, molécules et ions</a></li>
+              
+                <li><a href="/2apic/physique-chimie/combustions.html">Les combustions</a></li>
+              
+                <li><a href="/2apic/physique-chimie/reaction-chimique.html">La réaction chimique</a></li>
+              
+                <li><a href="/2apic/physique-chimie/lumiere-sources-recepteurs.html">La lumière : sources et récepteurs</a></li>
+              
+                <li><a href="/2apic/physique-chimie/dispersion-couleurs.html">Dispersion et couleurs</a></li>
+              
+                <li><a href="/2apic/physique-chimie/lentilles-minces.html">Les lentilles minces</a></li>
+              
+                <li><a href="/2apic/physique-chimie/montage-electrique-domestique.html">Le montage électrique domestique</a></li>
+              
+                <li><a href="/2apic/physique-chimie/materiaux-recyclage.html">Matériaux et recyclage</a></li>
+              
+            </ul>
+            <a class="link-arrow" href="">Tout le programme <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+
+          <!-- Maillage interne : même chapitre, autre matière / autre niveau -->
+          
+
+          <!-- CTA révision -->
+          <div class="aside-cta">
+            <span class="eyebrow">Passer à la pratique</span>
+            <h2>Un chapitre ne se retient pas en le lisant.</h2>
+            <p>Faites 5 questions corrigées sur <strong>tension et courant alternatifs</strong> et repérez ce qui n'est pas encore su.</p>
+            <a class="btn btn--gold btn--block" href="/quiz.html?subject=physique&level=2APIC&count=5&start=1">Lancer le quiz</a>
+          </div>
+
+        </aside>
+
+      </div>
+
+      <!-- ================================================ LIENS ÉDITORIAUX -->
+      <div class="nextstep">
+        <div>
+          <span class="eyebrow">Continuer</span>
+          <h2>Après ce chapitre</h2>
+        </div>
+        <div class="nextstep__acts">
+          <a class="btn btn--dark" href="/exercices.html?subject=physique&amp;level=2APIC">Exercices et corrigés — Tension et courant alternatifs</a>
+          <a class="btn btn--outline" href="">Le programme 2APIC complet</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer on-dark">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        
+<span class="brand brand--light">
+  <img class="brand__mark" src="/assets/img/logo-emblem.svg" alt="" width="50" height="50" aria-hidden="true">
+  <span class="brand__text">
+    <span class="brand__name">Neo<em>Maths</em></span>
+    <span class="brand__tag">Comprendre · Apprendre · Réussir</span>
+  </span>
+</span>
+
+        <p>NeoMaths accompagne les collégiens marocains en mathématiques et en physique-chimie, avec des cours structurés, des fiches rigoureuses et un suivi humain.</p>
+        <div class="social-row">
+          <a class="social-btn" href="https://www.facebook.com/neomaths" target="_blank" rel="noopener"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.8 21v-7.4h2.6l.5-3.2h-3.1V8.3c0-.9.3-1.6 1.7-1.6h1.6V3.9c-.4-.1-1.5-.2-2.6-.2-2.6 0-4.3 1.5-4.3 4.3v2.4H8.5v3.2h2.7V21"/></svg> Facebook</a>
+          <a class="social-btn" href="https://www.instagram.com/neomaths" target="_blank" rel="noopener"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3.6" y="3.6" width="16.8" height="16.8" rx="4.6"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg> Instagram</a>
+          <a class="social-btn" href="https://www.youtube.com/@neomaths" target="_blank" rel="noopener"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.6" y="6" width="18.8" height="12" rx="3.6"/><path d="m10.4 9.4 4.6 2.6-4.6 2.6Z" fill="currentColor" stroke="none"/></svg> YouTube</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Apprendre</h4>
+        <ul role="list">
+          <li><a href="/mathematiques.html">Mathématiques</a></li>
+          <li><a href="/physique.html">Physique-chimie</a></li>
+          <li><a href="/exercices.html">Exercices &amp; examens</a></li>
+          <li><a href="/exercices.html#corrections">Corrections détaillées</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Niveaux</h4>
+        <ul role="list">
+          <li><a href="/mathematiques.html#niveau-1apic">1APIC — 1ʳᵉ année</a></li>
+          <li><a href="/mathematiques.html#niveau-2apic">2APIC — 2ᵉ année</a></li>
+          <li><a href="/mathematiques.html#niveau-3apic">3APIC — 3ᵉ année</a></li>
+          <li><a href="/exercices.html?level=3APIC&type=examen-regional">Examens régionaux</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>NeoMaths</h4>
+        <ul role="list">
+          <li><a href="/a-propos.html">Notre approche</a></li>
+          <li><a href="/tarifs.html">Tarifs &amp; formules</a></li>
+          <li><a href="/contact.html">Nous contacter</a></li>
+          <li><a href="/contact.html#reserver">Réserver un cours</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-current-year>2026</span> NeoMaths — Comprendre, apprendre et réussir. Tous droits réservés.</span>
+      <div class="footer-bottom__legal">
+        <a href="/mentions-legales.html">Mentions légales</a>
+        <a href="/mentions-legales.html#confidentialite">Confidentialité</a>
+        <a href="/mentions-legales.html#cookies">Cookies</a>
+      </div>
+      <span class="footer-seal"><svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.8 14.6 5l3.3-.3 1 3.2 2.6 2-1.6 2.9.8 3.2-3.2.9-2.1 2.6-3.4-1.1-3.4 1.1-2.1-2.6-3.2-.9.8-3.2L2.1 9.9l2.6-2 1-3.2L9 5Z"/><path d="m8.8 11.8 2.4 2.4 4.2-4.4"/></svg> Contenus relus par des enseignants</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/212602735075?text=Bonjour%20NeoMaths%2C%20je%20souhaite%20des%20informations%20sur%20les%20cours." target="_blank" rel="noopener" aria-label="Contacter NeoMaths sur WhatsApp">
+  <svg class="icon " viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20.4 11.6a8.4 8.4 0 0 1-12.4 7.4L3.6 20.4l1.4-4.3A8.4 8.4 0 1 1 20.4 11.6Z"/><path d="M9 8.2c-.5 0-1 .4-1 1.2 0 2 2.7 5.2 4.9 5.4 1 .1 1.5-.5 1.5-1.1 0-.3-.2-.6-.5-.8l-1.3-.6c-.3-.1-.6 0-.8.3l-.3.4a5 5 0 0 1-2.2-2.2l.4-.3c.3-.2.4-.5.3-.8L9.6 8.6c-.2-.3-.3-.4-.6-.4Z" fill="currentColor" stroke="none"/></svg>
+</a>
+
+<script src="/assets/js/data.js" defer></script>
+<script src="/assets/js/icons.data.js" defer></script>
+<script src="/assets/js/site.js" defer></script>
+
+</body>
+</html>
+

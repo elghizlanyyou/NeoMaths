@@ -1,0 +1,11 @@
+node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+
+# build artefacts that can be regenerated
+/tools/content/sheets.json
+/tools/content/pdf-meta.json
+/tools/content/figs/
+/build/icons.cjs
+/assets/js/data.js

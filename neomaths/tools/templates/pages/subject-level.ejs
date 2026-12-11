@@ -1,0 +1,91 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+
+<main id="main">
+
+  <!-- ============================================================ HERO -->
+  <section class="page-hero page-hero--compact">
+    <div class="page-hero__bg bg-dots" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Fil d'Ariane">
+        <a href="/">Accueil</a><span class="sep">◆</span>
+        <a href="/<%= level.toLowerCase() %>.html"><%= level %></a><span class="sep">◆</span>
+        <span aria-current="page"><%= subjectLabel %></span>
+      </nav>
+
+      <div class="page-hero__grid">
+        <div>
+          <span class="eyebrow"><%= level %> · <%= levelYear %> année · <%= subjectLabel %></span>
+          <h1 style="margin-top:1.1rem"><%= subjectLabel %><br><span class="accent"><%= level %></span>.</h1>
+          <p class="lead" style="margin-top:1rem"><%= pitch %></p>
+        </div>
+        <div class="chapter-actions">
+          <a class="btn btn--gold btn--lg" href="/exercices.html?subject=<%= subject %>&level=<%= level %>">Exercices corrigés <%- icon('arrow-right', 'arrow') %></a>
+          <a class="btn btn--ghost btn--lg" href="/quiz.html?subject=<%= subject %>&level=<%= level %>&count=5&start=1">Se tester en 5 questions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================ SOMMAIRE -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="chapter-layout">
+        <div class="chapter-main">
+          <h2 class="chapter-h2">Les <%= chapters.length %> chapitres au programme</h2>
+
+          <ol class="chapter-index chapter-index--full">
+            <% chapters.forEach(function (c, i) { %>
+              <li class="chapter-index__i">
+                <span class="chapter-index__n"><%= String(i + 1).padStart(2, '0') %></span>
+                <div>
+                  <a href="<%= c.path %>"><%= c.title %></a>
+                  <% if (c.sub) { %><span><%= c.sub %></span><% } %>
+                </div>
+                <a class="chapter-index__go" href="<%= c.path %>" aria-label="Ouvrir le chapitre <%= c.title %>"><%- icon('arrow-right') %></a>
+              </li>
+            <% }) %>
+          </ol>
+
+          <div class="panel-soft" style="margin-top:2rem">
+            <h2 class="chapter-h2" style="margin-top:0">Comment travailler ce programme</h2>
+            <ul class="checklist" role="list">
+              <% advice.forEach(function (a) { %>
+                <li><span class="tick"><%- icon('check') %></span> <%= a %></li>
+              <% }) %>
+            </ul>
+          </div>
+        </div>
+
+        <aside class="chapter-aside">
+          <div class="panel-soft panel-soft--tight">
+            <h2 class="aside-h">Autres niveaux</h2>
+            <ul class="aside-links" role="list">
+              <% LEVELS.filter(function (l) { return l !== level; }).forEach(function (l) { %>
+                <li><a href="/<%= l.toLowerCase() %>/<%= subject === 'maths' ? 'mathematiques' : 'physique-chimie' %>.html"><span class="aside-badge"><%= l %></span> <%= subjectLabel %> <%= l %></span></a></li>
+              <% }) %>
+            </ul>
+          </div>
+
+          <div class="panel-soft panel-soft--tight">
+            <h2 class="aside-h">Sur le même niveau</h2>
+            <ul class="aside-links" role="list">
+              <li><a href="/<%= level.toLowerCase() %>.html">Tout le programme <%= level %></a></li>
+              <li><a href="/<%= level.toLowerCase() %>/<%= subject === 'maths' ? 'physique-chimie' : 'mathematiques' %>.html"><%= subject === 'maths' ? 'Physique-Chimie' : 'Mathématiques' %> <%= level %></a></li>
+            </ul>
+          </div>
+
+          <div class="aside-cta">
+            <span class="eyebrow">Passer à la pratique</span>
+            <h2>Les exercices corrigés <%= level %>.</h2>
+            <p>Toute la bibliothèque filtrée sur ce niveau : énoncés, corrigés et annales.</p>
+            <a class="btn btn--gold btn--block" href="/exercices.html?subject=<%= subject %>&level=<%= level %>">Voir les exercices</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<%- include('../partials/footer') %>

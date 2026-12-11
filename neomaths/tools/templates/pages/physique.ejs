@@ -1,0 +1,171 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+
+<main id="main">
+
+  <section class="page-hero">
+    <div class="page-hero__bg bg-dots" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Fil d'Ariane">
+        <a href="/">Accueil</a><span class="sep">◆</span><span aria-current="page">Physique-Chimie</span>
+      </nav>
+      <div class="page-hero__grid">
+        <div>
+          <span class="eyebrow" style="color:var(--jade-800)">Matière · Programme marocain</span>
+          <h1 style="margin-top:1.1rem">Physique &amp;<br><span style="font-style:italic;font-weight:340;color:var(--jade-800)">Chimie</span> au collège.</h1>
+        </div>
+        <p class="lead">
+          De l'eau à l'électricité, des atomes à la lumière : comprendre le monde qui nous entoure
+          par l'expérience, la mesure et le raisonnement. Leçons, applications, tests et examens.
+        </p>
+      </div>
+      <div class="hero__levels" style="margin-top:2rem">
+        <% levels.forEach(function(l){ %>
+          <a class="level-chip" href="#niveau-<%= l.key.toLowerCase() %>" style="text-transform:none;letter-spacing:.02em"><%= l.key %></a>
+        <% }); %>
+        <a class="level-chip" href="/exercices.html?subject=physique" style="text-transform:none;letter-spacing:.02em">Toutes les fiches</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- why physics, visually -->
+  <section class="section" style="padding-top:0;padding-bottom:clamp(2rem,4vw,3rem)">
+    <div class="container">
+      <div class="subject-intro">
+        <div>
+          <span class="eyebrow" style="color:var(--jade-800)">La démarche scientifique</span>
+          <h2 class="reveal" style="margin-top:1rem;max-width:20ch">Observer, mesurer, <span style="font-style:italic;color:var(--jade-800);font-weight:340">expliquer</span>.</h2>
+          <p class="lead reveal" data-delay="1" style="margin-top:1.2rem">
+            La physique-chimie n'est pas une liste de formules à retenir : c'est une méthode.
+            Chaque leçon de NeoMaths part d'une observation ou d'une expérience, en tire une loi,
+            puis la met à l'épreuve par des exercices — exactement comme en classe et à l'examen.
+          </p>
+          <div class="type-filter reveal" data-delay="2">
+            <span class="chip">Leçons</span>
+            <span class="chip">Applications</span>
+            <span class="chip">Corrigés</span>
+            <span class="chip">Tests &amp; examens</span>
+          </div>
+        </div>
+        <div class="panel-soft reveal" data-delay="2">
+          <h3>Ce que tu trouveras dans chaque fiche</h3>
+          <ul class="checklist" role="list">
+            <li><span class="tick"><%- icon('check') %></span> Le protocole expérimental décrit pas à pas</li>
+            <li><span class="tick"><%- icon('check') %></span> Les schémas et légendes attendus au contrôle</li>
+            <li><span class="tick"><%- icon('check') %></span> Les grandeurs, unités et conversions à connaître</li>
+            <li><span class="tick"><%- icon('check') %></span> Les exercices type, avec leur corrigé rédigé</li>
+            <li><span class="tick"><%- icon('check') %></span> Les erreurs fréquentes et les consignes de sécurité</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <% levels.slice().reverse().forEach(function(l, li){ %>
+        <% var phyRes = resources.filter(function(r){ return r.subject==='physique' && r.level===l.key; }); %>
+        <section class="level-band" id="niveau-<%= l.key.toLowerCase() %>" aria-labelledby="pband-<%= l.key %>">
+          <div class="level-band__head reveal">
+            <div class="level-band__id">
+              <span class="level-band__num" style="color:var(--jade-700)"><%= l.short.replace('APIC','') %></span>
+              <div class="level-band__t">
+                <span><%= l.label %></span>
+                <h2 id="pband-<%= l.key %>">Physique-Chimie · <%= l.short %></h2>
+              </div>
+            </div>
+            <div class="level-band__meta">
+              <span><b><%= l.physique.length %></b> leçons</span>
+              <span><b><%= phyRes.length %></b> fiches disponibles</span>
+              <span class="level-band__acts">
+                <a class="link-arrow" href="/exercices.html?subject=physique&level=<%= l.key %>">Filtrer <%- icon('arrow-right') %></a>
+                <a class="link-arrow" href="/quiz.html?subject=physique&level=<%= l.key %>&count=5&start=1">Se tester <%- icon('target') %></a>
+              </span>
+            </div>
+          </div>
+
+          <div class="chapter-grid">
+            <% l.physique.forEach(function(ch, i){ %>
+              <a class="chapter-card reveal" data-delay="<%= (i%4)+1 %>" href="/exercices.html?subject=physique&level=<%= l.key %>&q=<%= encodeURIComponent(ch.title) %>">
+                <em style="color:var(--jade-800)">Leçon <%= ch.n %></em>
+                <b><%= ch.title %></b>
+                <span><%= ch.sub %></span>
+              </a>
+            <% }); %>
+          </div>
+
+          <% if (phyRes.length) { %>
+            <div class="panel-soft reveal" style="margin-top:1.2rem;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:1.2rem;align-items:center;border-color:rgba(14,116,102,.25)">
+              <div>
+                <h3 style="font-family:var(--font-serif);font-weight:460;font-size:1.15rem;margin-bottom:.3rem">Fiches <%= l.key %> disponibles</h3>
+                <div style="display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.55rem">
+                  <% phyRes.forEach(function(r){ %>
+                    <a class="mini-btn mini-btn--gold" href="<%= r.pdf %>" download><%- icon('download') %> <%= r.typeShort %></a>
+                  <% }); %>
+                </div>
+              </div>
+              <a class="btn btn--jade btn--sm" href="/exercices.html?subject=physique&level=<%= l.key %>">Voir les fiches <%- icon('arrow-right') %></a>
+            </div>
+          <% } %>
+        </section>
+        <% if (li < levels.length-1) { %><hr class="rule rule--ornament" style="margin-top:2.4rem"><% } %>
+      <% }); %>
+    </div>
+  </section>
+
+  <!-- resources -->
+  <section class="section band-sand">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <span class="eyebrow" style="color:var(--jade-800)">Fiches de physique-chimie</span>
+          <h2 class="reveal">Des leçons qui <span style="font-style:italic;color:var(--jade-800);font-weight:340">s'expérimentent</span>.</h2>
+        </div>
+        <div class="reveal" data-delay="1">
+          <a class="btn btn--ghost" href="/exercices.html?subject=physique">Toute la bibliothèque physique <%- icon('arrow-right', 'arrow') %></a>
+        </div>
+      </div>
+      <div class="res-grid">
+        <% resources.filter(function(r){ return r.subject==='physique'; }).forEach(function(r, i){ %>
+          <article class="res-card res-card--physique reveal" data-delay="<%= (i%3)+1 %>">
+            <div class="res-card__top">
+              <span class="badge badge--level"><%= r.level %></span>
+              <span class="badge badge--type"><%= r.typeShort %></span>
+              <span class="res-card__type"><%= r.pages %> p.</span>
+            </div>
+            <h3 class="res-card__title"><a href="<%= r.pdf %>" download><%= r.title %></a></h3>
+            <p class="res-card__desc"><%= r.desc %></p>
+            <div class="res-card__meta"><span><%- icon('flask') %> <%= r.chapter %></span></div>
+            <div class="res-card__foot">
+              <div class="res-card__actions">
+                <a class="mini-btn mini-btn--gold" href="<%= r.pdf %>" download><%- icon('download') %> PDF</a>
+                <a class="mini-btn mini-btn--view" href="<%= r.pdf %>" target="_blank" rel="noopener">Aperçu</a>
+              </div>
+            </div>
+          </article>
+        <% }); %>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="cta-band">
+        <div class="cta-band__laurel" aria-hidden="true"><img src="/assets/img/logo-emblem-line.svg" alt="" width="420" height="420" style="width:100%;height:auto"></div>
+        <div>
+          <span class="eyebrow">Préparer le régional</span>
+          <h2 style="margin-top:1rem">La physique aussi, <em>ça se travaille</em>.</h2>
+          <p>Séances de révision ciblées sur l'électricité, la mécanique et la chimie — avec les annales du régional corrigées.</p>
+        </div>
+        <div class="cta-band__stick">
+          <div class="cta-band__actions">
+            <a class="btn btn--gold btn--lg" href="/contact.html#reserver">Réserver une séance <%- icon('arrow-right', 'arrow') %></a>
+          </div>
+          <span>En ligne partout au Maroc · Présentiel à <%= site.city %></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<%- include('../partials/footer') %>

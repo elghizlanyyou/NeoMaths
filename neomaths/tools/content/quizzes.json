@@ -1,0 +1,1910 @@
+{
+  "_comment": "Banque de questions NeoMaths — source de vérité des quiz. Chaque chapitre est vérifié contre curriculum.json au build (tools/validate_quiz.py).",
+  "version": 1,
+  "questions": [
+    {
+      "id": "1apic-math-001",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "Les opérations sur les nombres",
+      "difficulty": 1,
+      "q": "Quel est le résultat de 3 + 2 × 4 ?",
+      "options": [
+        "11",
+        "14",
+        "24",
+        "20"
+      ],
+      "answer": 0,
+      "explain": "La multiplication est prioritaire sur l’addition : 2 × 4 = 8, puis 3 + 8 = 11. Sans cette règle, on obtiendrait (3 + 2) × 4 = 20, qui est faux."
+    },
+    {
+      "id": "1apic-math-002",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "Les opérations sur les nombres",
+      "difficulty": 1,
+      "q": "Dans le calcul 12 − 4 × 2 + 6, quel résultat obtient-on ?",
+      "options": [
+        "16",
+        "10",
+        "6",
+        "22"
+      ],
+      "answer": 1,
+      "explain": "On commence par 4 × 2 = 8, puis on effectue les additions et soustractions de gauche à droite : 12 − 8 = 4, et 4 + 6 = 10."
+    },
+    {
+      "id": "1apic-math-003",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "Les nombres en écriture fractionnaire",
+      "difficulty": 1,
+      "q": "Combien vaut 2/3 + 1/6 ?",
+      "options": [
+        "1/2",
+        "3/9",
+        "5/6",
+        "3/6"
+      ],
+      "answer": 2,
+      "explain": "On réduit au même dénominateur (6) : 2/3 = 4/6, donc 4/6 + 1/6 = 5/6. On additionne les numérateurs, jamais les dénominateurs."
+    },
+    {
+      "id": "1apic-math-004",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "Les nombres en écriture fractionnaire",
+      "difficulty": 2,
+      "q": "Quelle fraction est égale à 3/4 ?",
+      "options": [
+        "6/8",
+        "9/16",
+        "7/8",
+        "4/5"
+      ],
+      "answer": 0,
+      "explain": "Une fraction ne change pas quand on multiplie numérateur et dénominateur par le même nombre : 3/4 = (3×2)/(4×2) = 6/8."
+    },
+    {
+      "id": "1apic-math-005",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "Les nombres relatifs",
+      "difficulty": 1,
+      "q": "Quel est le résultat de (−7) + (+3) ?",
+      "options": [
+        "−10",
+        "−4",
+        "4",
+        "10"
+      ],
+      "answer": 1,
+      "explain": "Les deux nombres sont de signes contraires : on soustrait les distances à zéro (7 − 3 = 4) et on garde le signe du plus éloigné de zéro, ici le négatif. D’où −4."
+    },
+    {
+      "id": "1apic-math-006",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "Les nombres relatifs",
+      "difficulty": 2,
+      "q": "Quelle est la distance à zéro du nombre −6 ?",
+      "options": [
+        "12",
+        "0,6",
+        "6",
+        "−6"
+      ],
+      "answer": 2,
+      "explain": "La distance à zéro est toujours positive : c’est la valeur absolue. |−6| = 6, car −6 est à 6 unités de zéro sur la droite graduée."
+    },
+    {
+      "id": "1apic-math-007",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "La proportionnalité",
+      "difficulty": 1,
+      "q": "3 stylos coûtent 12 DH. Combien coûtent 7 stylos au même prix unitaire ?",
+      "options": [
+        "28 DH",
+        "24 DH",
+        "32 DH",
+        "21 DH"
+      ],
+      "answer": 0,
+      "explain": "On calcule d’abord le prix d’un stylo : 12 ÷ 3 = 4 DH. Puis 7 × 4 = 28 DH. C’est le passage à l’unité."
+    },
+    {
+      "id": "1apic-math-008",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "La proportionnalité",
+      "difficulty": 2,
+      "q": "Un robinet remplit 15 L en 3 minutes. Combien de litres en 8 minutes ?",
+      "options": [
+        "32 L",
+        "24 L",
+        "40 L",
+        "45 L"
+      ],
+      "answer": 2,
+      "explain": "Débit = 15 ÷ 3 = 5 L par minute. En 8 minutes : 8 × 5 = 40 L."
+    },
+    {
+      "id": "1apic-math-009",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "Droites, segments et cercles",
+      "difficulty": 1,
+      "q": "Que désigne la médiatrice d’un segment [AB] ?",
+      "options": [
+        "Le cercle de diamètre [AB]",
+        "La droite qui passe par A et B",
+        "Le segment qui joint le milieu de [AB] à un point extérieur",
+        "La droite perpendiculaire à [AB] qui passe par son milieu"
+      ],
+      "answer": 3,
+      "explain": "La médiatrice est perpendiculaire au segment et le coupe en son milieu. Tout point de cette droite est à égale distance de A et de B."
+    },
+    {
+      "id": "1apic-math-010",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "Angles et symétrie axiale",
+      "difficulty": 1,
+      "q": "Deux angles sont complémentaires lorsque leur somme vaut…",
+      "options": [
+        "45°",
+        "90°",
+        "360°",
+        "180°"
+      ],
+      "answer": 1,
+      "explain": "Complémentaires : somme de 90°. Ne pas confondre avec supplémentaires, dont la somme vaut 180°."
+    },
+    {
+      "id": "1apic-math-011",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "Développement et factorisation",
+      "difficulty": 1,
+      "q": "Développer 3(x + 2) donne…",
+      "options": [
+        "3x + 2",
+        "x + 6",
+        "3x + 6",
+        "3x + 5"
+      ],
+      "answer": 2,
+      "explain": "On distribue le 3 sur chaque terme de la parenthèse : 3 × x + 3 × 2 = 3x + 6. Oublier de multiplier le 2 est l’erreur la plus fréquente."
+    },
+    {
+      "id": "1apic-math-012",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "Développement et factorisation",
+      "difficulty": 2,
+      "q": "Factoriser 5x + 15 donne…",
+      "options": [
+        "5x(1 + 3)",
+        "5(x + 15)",
+        "x(5 + 15)",
+        "5(x + 3)"
+      ],
+      "answer": 3,
+      "explain": "5 est le facteur commun : 5x + 15 = 5 × x + 5 × 3 = 5(x + 3). On vérifie en redéveloppant."
+    },
+    {
+      "id": "1apic-math-013",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "Les équations",
+      "difficulty": 1,
+      "q": "Résoudre l’équation x + 5 = 12.",
+      "options": [
+        "x = 17",
+        "x = 7",
+        "x = −7",
+        "x = 60"
+      ],
+      "answer": 1,
+      "explain": "On ajoute −5 aux deux membres pour isoler x : x + 5 − 5 = 12 − 5, donc x = 7."
+    },
+    {
+      "id": "1apic-math-014",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "Aires, périmètres et volumes",
+      "difficulty": 1,
+      "q": "Quelle est l’aire d’un rectangle de 6 cm de longueur et 4 cm de largeur ?",
+      "options": [
+        "10 cm²",
+        "48 cm²",
+        "24 cm²",
+        "20 cm²"
+      ],
+      "answer": 2,
+      "explain": "Aire du rectangle = longueur × largeur = 6 × 4 = 24 cm². Attention : 20 cm correspondrait au périmètre, qui vaut 2 × (6 + 4)."
+    },
+    {
+      "id": "1apic-math-015",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "Statistiques",
+      "difficulty": 2,
+      "q": "Quelle est la moyenne des notes 8 ; 12 ; 10 ; 14 ?",
+      "options": [
+        "11",
+        "10",
+        "12",
+        "12,5"
+      ],
+      "answer": 0,
+      "explain": "On additionne puis on divise par l’effectif : (8 + 12 + 10 + 14) ÷ 4 = 44 ÷ 4 = 11."
+    },
+    {
+      "id": "1apic-phy-016",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "L’eau dans notre environnement",
+      "difficulty": 1,
+      "q": "L’eau salée est un mélange…",
+      "options": [
+        "corps pur",
+        "hétérogène, car on voit le sel",
+        "homogène, car on ne distingue qu’une seule phase à l’œil nu",
+        "qui ne contient qu’un seul constituant"
+      ],
+      "answer": 2,
+      "explain": "Dans l’eau salée, le sel est dissous : on ne distingue qu’une seule phase, le mélange est donc homogène. C’est pourtant bien un mélange de deux constituants."
+    },
+    {
+      "id": "1apic-phy-017",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "Les états physiques de la matière",
+      "difficulty": 1,
+      "q": "Comment nomme-t-on le passage de l’état solide à l’état liquide ?",
+      "options": [
+        "La vaporisation",
+        "La solidification",
+        "La condensation",
+        "La fusion"
+      ],
+      "answer": 3,
+      "explain": "Fusion : solide → liquide. Le passage inverse, liquide → solide, s’appelle la solidification."
+    },
+    {
+      "id": "1apic-phy-018",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "Masse et volume",
+      "difficulty": 1,
+      "q": "À quoi correspond un volume de 1 litre ?",
+      "options": [
+        "1 dm³",
+        "1 cm³",
+        "10 dm³",
+        "1 m³"
+      ],
+      "answer": 0,
+      "explain": "1 L = 1 dm³ = 1000 cm³. Cette équivalence évite les erreurs de conversion dans les calculs de masse volumique."
+    },
+    {
+      "id": "1apic-phy-019",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "La masse volumique",
+      "difficulty": 2,
+      "q": "Un liquide de masse 200 g occupe 250 mL. Quelle est sa masse volumique ?",
+      "options": [
+        "1,25 g/mL",
+        "50 g/mL",
+        "0,8 g/mL",
+        "0,4 g/mL"
+      ],
+      "answer": 2,
+      "explain": "ρ = m ÷ V = 200 ÷ 250 = 0,8 g/mL. La masse volumique compare une masse à un volume, elle s’exprime en g/mL (ou g/cm³)."
+    },
+    {
+      "id": "1apic-phy-020",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "La pression atmosphérique",
+      "difficulty": 1,
+      "q": "Avec quel instrument mesure-t-on la pression atmosphérique ?",
+      "options": [
+        "Un thermomètre",
+        "Un manomètre",
+        "Un dynamomètre",
+        "Un baromètre"
+      ],
+      "answer": 3,
+      "explain": "Le baromètre mesure la pression de l’air. Le manomètre, lui, mesure la pression d’un gaz enfermé dans un récipient."
+    },
+    {
+      "id": "1apic-phy-021",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "La chaleur et les changements d’état",
+      "difficulty": 1,
+      "q": "À pression atmosphérique normale, l’eau pure bout à…",
+      "options": [
+        "100 °C",
+        "212 °C",
+        "0 °C",
+        "90 °C"
+      ],
+      "answer": 0,
+      "explain": "L’ébullition de l’eau pure se produit à 100 °C sous pression normale. L’eau gèle à 0 °C : ce sont les deux repères de l’échelle Celsius."
+    },
+    {
+      "id": "1apic-phy-022",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "Les mélanges et la dissolution",
+      "difficulty": 1,
+      "q": "Dans l’eau sucrée, le sucre joue le rôle de…",
+      "options": [
+        "solvant, car il est en plus grande quantité",
+        "filtre",
+        "solide insoluble",
+        "soluté, car il est dissous dans le solvant"
+      ],
+      "answer": 3,
+      "explain": "Le corps dissous est le soluté ; le liquide qui dissout est le solvant. Ici : soluté = sucre, solvant = eau."
+    },
+    {
+      "id": "1apic-phy-023",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "Le circuit électrique",
+      "difficulty": 1,
+      "q": "Dans un circuit en série, si une lampe grille, que se passe-t-il ?",
+      "options": [
+        "Tout le circuit s’éteint, car le courant ne peut plus circuler",
+        "Les autres lampes brillent plus fort",
+        "Rien ne change",
+        "Les autres lampes continuent de briller normalement"
+      ],
+      "answer": 0,
+      "explain": "En série, il n’y a qu’un seul chemin pour le courant. Si un élément est coupé, la boucle est ouverte et plus rien ne fonctionne."
+    },
+    {
+      "id": "1apic-phy-024",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "Loi des nœuds et tensions",
+      "difficulty": 2,
+      "q": "Une lampe est traversée par 0,5 A et une autre par 0,3 A. Quelle est l’intensité dans la branche principale ?",
+      "options": [
+        "0,2 A",
+        "0,8 A",
+        "0,15 A",
+        "1,5 A"
+      ],
+      "answer": 1,
+      "explain": "Loi des nœuds : l’intensité qui entre dans un nœud est égale à la somme des intensités qui en sortent. I = 0,5 + 0,3 = 0,8 A."
+    },
+    {
+      "id": "1apic-phy-025",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "Loi des nœuds et tensions",
+      "difficulty": 2,
+      "q": "Trois piles de 1,5 V sont branchées en série. Quelle est la tension totale ?",
+      "options": [
+        "0,5 V",
+        "3 V",
+        "1,5 V",
+        "4,5 V"
+      ],
+      "answer": 3,
+      "explain": "Additivité des tensions en série : 1,5 + 1,5 + 1,5 = 4,5 V. En dérivation, la tension resterait égale à 1,5 V."
+    },
+    {
+      "id": "1apic-phy-026",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "La résistance et la sécurité",
+      "difficulty": 1,
+      "q": "Quelle est l’unité de la résistance électrique ?",
+      "options": [
+        "L’ohm (Ω)",
+        "L’ampère (A)",
+        "Le watt (W)",
+        "Le volt (V)"
+      ],
+      "answer": 0,
+      "explain": "La résistance se mesure en ohms (Ω). Le volt mesure la tension, l’ampère l’intensité, le watt la puissance."
+    },
+    {
+      "id": "1apic-phy-027",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "La résistance et la sécurité",
+      "difficulty": 1,
+      "q": "Pourquoi ne faut-il jamais toucher un appareil électrique avec les mains mouillées ?",
+      "options": [
+        "Parce que l’eau abîme les interrupteurs",
+        "Parce que l’eau salée du corps conduit le courant et favorise l’électrisation",
+        "Parce que l’eau augmente la résistance du corps",
+        "Parce que l’eau fait baisser la tension"
+      ],
+      "answer": 1,
+      "explain": "L’eau, surtout salée, rend le corps conducteur. Le courant peut alors traverser le corps : c’est le risque d’électrisation."
+    },
+    {
+      "id": "2apic-math-028",
+      "subject": "maths",
+      "level": "2APIC",
+      "chapter": "Calcul littéral",
+      "difficulty": 1,
+      "q": "Développer 2x(3x − 1) donne…",
+      "options": [
+        "5x − 2x",
+        "6x² − 1",
+        "6x − 2x",
+        "6x² − 2x"
+      ],
+      "answer": 3,
+      "explain": "On distribue 2x sur les deux termes : 2x × 3x = 6x², puis 2x × (−1) = −2x. Résultat : 6x² − 2x."
+    },
+    {
+      "id": "2apic-math-029",
+      "subject": "maths",
+      "level": "2APIC",
+      "chapter": "Calcul littéral",
+      "difficulty": 2,
+      "q": "Réduire l’expression 5x + 3 − 2x + 7.",
+      "options": [
+        "–3x + 10",
+        "3x + 10",
+        "7x + 10",
+        "3x + 4"
+      ],
+      "answer": 1,
+      "explain": "On regroupe les termes en x : 5x − 2x = 3x ; puis les constantes : 3 + 7 = 10. On obtient 3x + 10."
+    },
+    {
+      "id": "2apic-math-030",
+      "subject": "maths",
+      "level": "2APIC",
+      "chapter": "Théorème de Pythagore",
+      "difficulty": 1,
+      "q": "Un triangle rectangle a des côtés de l’angle droit de 3 cm et 4 cm. Quelle est la longueur de l’hypoténuse ?",
+      "options": [
+        "6 cm",
+        "12 cm",
+        "5 cm",
+        "7 cm"
+      ],
+      "answer": 2,
+      "explain": "Théorème de Pythagore : h² = 3² + 4² = 9 + 16 = 25, donc h = √25 = 5 cm."
+    },
+    {
+      "id": "2apic-math-031",
+      "subject": "maths",
+      "level": "2APIC",
+      "chapter": "Théorème de Pythagore",
+      "difficulty": 2,
+      "q": "Un triangle a pour côtés 6 cm, 8 cm et 10 cm. Est-il rectangle ?",
+      "options": [
+        "Oui, d’après la réciproque du théorème de Pythagore",
+        "Non, il est seulement isocèle",
+        "Oui, mais seulement s’il est aussi équilatéral",
+        "On ne peut pas savoir sans mesurer les angles"
+      ],
+      "answer": 0,
+      "explain": "10² = 100 et 6² + 8² = 36 + 64 = 100. L’égalité est vraie : le triangle est rectangle, d’après la réciproque du théorème de Pythagore."
+    },
+    {
+      "id": "2apic-math-032",
+      "subject": "maths",
+      "level": "2APIC",
+      "chapter": "Triangle rectangle et cosinus",
+      "difficulty": 2,
+      "q": "Dans un triangle rectangle, l’hypoténuse mesure 10 cm et un angle aigu mesure 60°. Quelle est la longueur du côté adjacent à cet angle ?",
+      "options": [
+        "20 cm",
+        "5 cm",
+        "10 cm",
+        "8,66 cm"
+      ],
+      "answer": 1,
+      "explain": "cos(60°) = adjacent ÷ hypoténuse, donc adjacent = 10 × cos(60°) = 10 × 0,5 = 5 cm."
+    },
+    {
+      "id": "2apic-math-033",
+      "subject": "maths",
+      "level": "2APIC",
+      "chapter": "Les équations",
+      "difficulty": 1,
+      "q": "Résoudre 2x − 7 = 9.",
+      "options": [
+        "x = 16",
+        "x = −8",
+        "x = 8",
+        "x = 1"
+      ],
+      "answer": 2,
+      "explain": "On ajoute 7 aux deux membres : 2x = 16, puis on divise par 2 : x = 8. On vérifie : 2 × 8 − 7 = 9."
+    },
+    {
+      "id": "2apic-math-034",
+      "subject": "maths",
+      "level": "2APIC",
+      "chapter": "Vecteurs et translation",
+      "difficulty": 1,
+      "q": "Une translation transforme une figure. Qu’est-ce qui est conservé ?",
+      "options": [
+        "Les longueurs, les angles et l’alignement",
+        "Seulement les longueurs",
+        "Rien du tout, tout change",
+        "Uniquement les aires"
+      ],
+      "answer": 0,
+      "explain": "La translation est un déplacement sans rotation ni déformation : longueurs, angles, aires et alignements sont conservés. Seule la position change."
+    },
+    {
+      "id": "2apic-math-035",
+      "subject": "maths",
+      "level": "2APIC",
+      "chapter": "Ordre et opérations",
+      "difficulty": 1,
+      "q": "Si a < b, alors a + c … b + c.",
+      "options": [
+        "est toujours égal à",
+        "est toujours inférieur à",
+        "est toujours supérieur à",
+        "peut être supérieur ou inférieur"
+      ],
+      "answer": 1,
+      "explain": "Ajouter le même nombre aux deux membres d’une inégalité ne change pas son sens : c’est la compatibilité de l’ordre avec l’addition."
+    },
+    {
+      "id": "2apic-math-036",
+      "subject": "maths",
+      "level": "2APIC",
+      "chapter": "Proportionnalité",
+      "difficulty": 1,
+      "q": "Une voiture parcourt 150 km en 2 heures. Quelle est sa vitesse moyenne ?",
+      "options": [
+        "50 km/h",
+        "150 km/h",
+        "300 km/h",
+        "75 km/h"
+      ],
+      "answer": 3,
+      "explain": "v = d ÷ t = 150 ÷ 2 = 75 km/h. La vitesse moyenne compare la distance parcourue à la durée du trajet."
+    },
+    {
+      "id": "2apic-math-037",
+      "subject": "maths",
+      "level": "2APIC",
+      "chapter": "Statistiques",
+      "difficulty": 2,
+      "q": "Quelle est l’étendue de la série 4 ; 9 ; 7 ; 15 ?",
+      "options": [
+        "15",
+        "11",
+        "4",
+        "8,75"
+      ],
+      "answer": 1,
+      "explain": "L’étendue est la différence entre la plus grande et la plus petite valeur : 15 − 4 = 11. Ce n’est pas la moyenne (8,75)."
+    },
+    {
+      "id": "2apic-math-038",
+      "subject": "maths",
+      "level": "2APIC",
+      "chapter": "Prisme, pyramide et cône",
+      "difficulty": 2,
+      "q": "Quelle est la formule du volume d’un prisme droit ?",
+      "options": [
+        "V = (aire de la base × hauteur) ÷ 3",
+        "V = périmètre de la base × hauteur",
+        "V = aire de la base × hauteur",
+        "V = 2 × aire de la base"
+      ],
+      "answer": 2,
+      "explain": "Le prisme a une section constante : V = aire de la base × hauteur. La division par 3 concerne la pyramide et le cône, pas le prisme."
+    },
+    {
+      "id": "2apic-math-039",
+      "subject": "maths",
+      "level": "2APIC",
+      "chapter": "Théorème de Thalès",
+      "difficulty": 2,
+      "q": "Dans une configuration de Thalès, deux droites parallèles coupent deux droites sécantes. Que peut-on affirmer ?",
+      "options": [
+        "Les longueurs correspondantes sont égales deux à deux",
+        "Les angles correspondants sont supplémentaires",
+        "Les triangles ont la même aire",
+        "Les rapports de longueurs correspondants sont égaux"
+      ],
+      "answer": 3,
+      "explain": "Le théorème de Thalès donne l’égalité des rapports : les longueurs sont proportionnelles, elles ne sont pas forcément égales."
+    },
+    {
+      "id": "2apic-phy-040",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "L’air qui nous entoure",
+      "difficulty": 1,
+      "q": "Quels sont les deux gaz principaux de l’air ?",
+      "options": [
+        "Le dioxyde de carbone et la vapeur d’eau uniquement",
+        "Le diazote (≈ 78 %) et le dioxygène (≈ 21 %)",
+        "Le dioxygène (≈ 78 %) et le dioxyde de carbone (≈ 21 %)",
+        "Le diazote (≈ 50 %) et l’hydrogène (≈ 50 %)"
+      ],
+      "answer": 1,
+      "explain": "L’air est un mélange : environ 78 % de diazote, 21 % de dioxygène et 1 % d’autres gaz (argon, CO₂, vapeur d’eau…)."
+    },
+    {
+      "id": "2apic-phy-041",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "Atomes, molécules et ions",
+      "difficulty": 1,
+      "q": "Quelle est la formule chimique de l’eau ?",
+      "options": [
+        "H₂O₂",
+        "OH",
+        "H₂O",
+        "HO₂"
+      ],
+      "answer": 2,
+      "explain": "Une molécule d’eau contient 2 atomes d’hydrogène et 1 atome d’oxygène : H₂O. H₂O₂ est l’eau oxygénée, un autre corps."
+    },
+    {
+      "id": "2apic-phy-042",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "Les combustions",
+      "difficulty": 1,
+      "q": "La combustion complète du carbone produit principalement…",
+      "options": [
+        "de l’eau seulement",
+        "du dioxygène",
+        "du diazote",
+        "du dioxyde de carbone"
+      ],
+      "answer": 3,
+      "explain": "Carbone + dioxygène → dioxyde de carbone. Le test à l’eau de chaux se trouble en présence de CO₂ : c’est la preuve de sa formation."
+    },
+    {
+      "id": "2apic-phy-043",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "La réaction chimique",
+      "difficulty": 2,
+      "q": "Dans une réaction chimique, que devient la matière ?",
+      "options": [
+        "Les molécules ne changent jamais",
+        "De nouveaux atomes sont créés",
+        "Les atomes se réorganisent : leur nombre total est conservé",
+        "Les atomes disparaissent en partie"
+      ],
+      "answer": 2,
+      "explain": "Lors d’une transformation chimique, les réactifs disparaissent et des produits apparaissent, mais les atomes se conservent : c’est pourquoi on équilibre les équations."
+    },
+    {
+      "id": "2apic-phy-044",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "La lumière : sources et récepteurs",
+      "difficulty": 1,
+      "q": "Le Soleil est une source de lumière…",
+      "options": [
+        "secondaire, car il réfléchit la lumière",
+        "artificielle",
+        "qui n’éclaire que la Terre",
+        "primaire, car il produit lui-même la lumière qu’il émet"
+      ],
+      "answer": 3,
+      "explain": "Une source primaire produit sa propre lumière (Soleil, lampe, bougie). Une source secondaire la diffuse : la Lune, un mur blanc, un miroir."
+    },
+    {
+      "id": "2apic-phy-045",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "Dispersion et couleurs",
+      "difficulty": 1,
+      "q": "Que fait un prisme lorsqu’il reçoit un faisceau de lumière blanche ?",
+      "options": [
+        "Il décompose la lumière blanche en lumières colorées",
+        "Il éteint la lumière",
+        "Il réfléchit toute la lumière sans la modifier",
+        "Il transforme la lumière en chaleur uniquement"
+      ],
+      "answer": 0,
+      "explain": "C’est la dispersion : la lumière blanche est un mélange de lumières colorées que le prisme sépare (spectre de l’arc-en-ciel)."
+    },
+    {
+      "id": "2apic-phy-046",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "Les lentilles minces",
+      "difficulty": 1,
+      "q": "Comment reconnaît-on une lentille convergente ?",
+      "options": [
+        "Elle est toujours ronde",
+        "Elle est plus mince au centre qu’aux bords",
+        "Elle est plus épaisse au centre qu’aux bords",
+        "Elle est toujours teintée"
+      ],
+      "answer": 2,
+      "explain": "Une lentille convergente est bombée, plus épaisse au centre : elle fait converger un faisceau parallèle vers son foyer."
+    },
+    {
+      "id": "2apic-phy-047",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "Tension et courant alternatifs",
+      "difficulty": 1,
+      "q": "Quelles sont les caractéristiques du courant du secteur au Maroc ?",
+      "options": [
+        "Une tension alternative de 12 V et 50 Hz",
+        "Une tension continue de 220 V",
+        "Une tension continue de 12 V",
+        "Une tension alternative d’environ 220 V et 50 Hz"
+      ],
+      "answer": 3,
+      "explain": "Le réseau domestique délivre une tension alternative sinusoïdale d’environ 220 V, de fréquence 50 Hz."
+    },
+    {
+      "id": "2apic-phy-048",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "Le montage électrique domestique",
+      "difficulty": 2,
+      "q": "Pourquoi les appareils d’une installation domestique sont-ils branchés en dérivation ?",
+      "options": [
+        "Pour qu’ils fonctionnent indépendamment et reçoivent tous la même tension",
+        "Pour consommer moins de courant au total",
+        "Pour éviter d’utiliser un disjoncteur",
+        "Pour que l’extinction d’un appareil éteigne tous les autres"
+      ],
+      "answer": 0,
+      "explain": "En dérivation, chaque appareil est alimenté sous la tension du secteur et peut fonctionner seul. En série, tous s’éteindraient ensemble."
+    },
+    {
+      "id": "2apic-phy-049",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "Matériaux et recyclage",
+      "difficulty": 1,
+      "q": "Lequel de ces matériaux est un matériau organique ?",
+      "options": [
+        "L’acier",
+        "Le verre",
+        "Le plastique",
+        "Le cuivre"
+      ],
+      "answer": 2,
+      "explain": "Les plastiques sont des matériaux organiques, issus du pétrole. Verre, acier et cuivre sont des matériaux minéraux ou métalliques."
+    },
+    {
+      "id": "2apic-phy-050",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "La lumière : sources et récepteurs",
+      "difficulty": 1,
+      "q": "Dans quel milieu la lumière se propage-t-elle en ligne droite ?",
+      "options": [
+        "Dans un milieu transparent et homogène",
+        "Uniquement dans le vide",
+        "Dans tous les milieux, toujours",
+        "Dans les milieux opaques"
+      ],
+      "answer": 0,
+      "explain": "Dans un milieu transparent et homogène (air, eau claire, vide), la lumière se propage en ligne droite : c’est le principe de la propagation rectiligne."
+    },
+    {
+      "id": "2apic-phy-051",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "Les combustions",
+      "difficulty": 2,
+      "q": "Que se passe-t-il lors d’une combustion incomplète ?",
+      "options": [
+        "Il ne se passe aucune réaction",
+        "Il se forme du monoxyde de carbone et du carbone (suie), tous deux dangereux",
+        "La combustion produit plus de chaleur et rien d’autre",
+        "Il ne se forme que du dioxyde de carbone"
+      ],
+      "answer": 1,
+      "explain": "Manque de dioxygène → combustion incomplète → monoxyde de carbone (CO), gaz inodore et très toxique, et dépôt de suie."
+    },
+    {
+      "id": "3apic-math-052",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Racines carrées",
+      "difficulty": 1,
+      "q": "Quelle est l’écriture simplifiée de √50 ?",
+      "options": [
+        "2√5",
+        "10√5",
+        "25√2",
+        "5√2"
+      ],
+      "answer": 3,
+      "explain": "√50 = √(25 × 2) = √25 × √2 = 5√2. On extrait le carré parfait (25) pour simplifier la racine."
+    },
+    {
+      "id": "3apic-math-053",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Racines carrées",
+      "difficulty": 2,
+      "q": "Que vaut √9 + √16 ?",
+      "options": [
+        "7",
+        "12,04",
+        "5",
+        "25"
+      ],
+      "answer": 0,
+      "explain": "On calcule chaque racine séparément : √9 = 3 et √16 = 4, donc 3 + 4 = 7. Attention : √9 + √16 n’est pas √25."
+    },
+    {
+      "id": "3apic-math-054",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Identités remarquables et puissances",
+      "difficulty": 1,
+      "q": "Développer (a + b)².",
+      "options": [
+        "a² + b²",
+        "a² + 2ab + b²",
+        "a² − 2ab + b²",
+        "2a + 2b"
+      ],
+      "answer": 1,
+      "explain": "C’est la première identité remarquable : (a + b)² = a² + 2ab + b². Oublier le double produit 2ab est l’erreur classique."
+    },
+    {
+      "id": "3apic-math-055",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Identités remarquables et puissances",
+      "difficulty": 1,
+      "q": "À quoi est égal (a − b)(a + b) ?",
+      "options": [
+        "a² + 2ab + b²",
+        "a² − 2ab + b²",
+        "a² + b²",
+        "a² − b²"
+      ],
+      "answer": 3,
+      "explain": "Les doubles produits s’annulent : (a − b)(a + b) = a² − b². C’est la troisième identité remarquable, très utile pour factoriser."
+    },
+    {
+      "id": "3apic-math-056",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Identités remarquables et puissances",
+      "difficulty": 2,
+      "q": "Que vaut 2³ × 2⁴ ?",
+      "options": [
+        "2⁷",
+        "2¹²",
+        "2¹",
+        "4⁷"
+      ],
+      "answer": 0,
+      "explain": "Pour multiplier des puissances de même base, on additionne les exposants : 2³ × 2⁴ = 2^(3+4) = 2⁷. On ne multiplie pas les exposants."
+    },
+    {
+      "id": "3apic-math-057",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Ordre et opérations",
+      "difficulty": 2,
+      "q": "Résoudre l’inéquation 3x ≤ 12.",
+      "options": [
+        "x ≤ 36",
+        "x ≥ 36",
+        "x ≤ 4",
+        "x ≥ 4"
+      ],
+      "answer": 2,
+      "explain": "On divise les deux membres par 3, qui est positif : le sens de l’inégalité ne change pas. x ≤ 4."
+    },
+    {
+      "id": "3apic-math-058",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Ordre et opérations",
+      "difficulty": 2,
+      "q": "On sait que −2x > 6. Que peut-on en déduire ?",
+      "options": [
+        "x < −3",
+        "x < 3",
+        "x > −3",
+        "x > 3"
+      ],
+      "answer": 0,
+      "explain": "Diviser par un nombre négatif inverse le sens de l’inégalité : x < 6 ÷ (−2), soit x < −3. C’est le piège principal des inéquations."
+    },
+    {
+      "id": "3apic-math-059",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Théorème de Thalès",
+      "difficulty": 2,
+      "q": "Le théorème de Thalès permet de calculer des longueurs lorsque…",
+      "options": [
+        "un quadrilatère a quatre côtés égaux",
+        "deux droites parallèles coupent deux droites sécantes",
+        "deux cercles ont le même centre",
+        "un triangle est rectangle"
+      ],
+      "answer": 1,
+      "explain": "La condition indispensable est le parallélisme. On écrit ensuite l’égalité des rapports des côtés correspondants."
+    },
+    {
+      "id": "3apic-math-060",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Triangle rectangle et trigonométrie",
+      "difficulty": 1,
+      "q": "Dans un triangle rectangle, comment calcule-t-on tan(Â) ?",
+      "options": [
+        "hypoténuse ÷ côté opposé",
+        "côté adjacent ÷ hypoténuse",
+        "côté opposé ÷ côté adjacent",
+        "côté opposé ÷ hypoténuse"
+      ],
+      "answer": 2,
+      "explain": "Moyen mnémotechnique : CAH-SOH-TOA. TOA = Tangente = Opposé / Adjacent. Le cosinus, lui, vaut Adjacent / Hypoténuse."
+    },
+    {
+      "id": "3apic-math-061",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Triangle rectangle et trigonométrie",
+      "difficulty": 2,
+      "q": "Que vaut tan(45°) ?",
+      "options": [
+        "1",
+        "0",
+        "√3",
+        "0,5"
+      ],
+      "answer": 0,
+      "explain": "Dans un triangle rectangle isocèle, les deux côtés de l’angle droit sont égaux : opposé ÷ adjacent = 1."
+    },
+    {
+      "id": "3apic-math-062",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Angles inscrits et angles au centre",
+      "difficulty": 2,
+      "q": "Un angle au centre et un angle inscrit interceptent le même arc. Quel est le rapport entre leurs mesures ?",
+      "options": [
+        "Ils ont la même mesure",
+        "L’angle au centre est le double de l’angle inscrit",
+        "Leur somme vaut toujours 90°",
+        "L’angle inscrit est le double de l’angle au centre"
+      ],
+      "answer": 1,
+      "explain": "Théorème de l’angle inscrit : la mesure de l’angle au centre est égale au double de celle de l’angle inscrit qui intercepte le même arc."
+    },
+    {
+      "id": "3apic-math-063",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Triangles isométriques et semblables",
+      "difficulty": 2,
+      "q": "Deux triangles semblables ont des côtés homologues de rapports 2. Que peut-on dire de leurs aires ?",
+      "options": [
+        "Les aires sont divisées par 2",
+        "Les aires sont multipliées par 2",
+        "Les aires sont multipliées par 4",
+        "Les aires sont égales"
+      ],
+      "answer": 2,
+      "explain": "Pour des figures semblables de rapport k, les aires sont multipliées par k². Ici k = 2, donc les aires sont multipliées par 4."
+    },
+    {
+      "id": "3apic-math-064",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Équations et inéquations",
+      "difficulty": 2,
+      "q": "Résoudre l’équation (x − 3)(x + 5) = 0.",
+      "options": [
+        "x = −3 ou x = 5",
+        "x = 3 ou x = −5",
+        "x = 0 seulement",
+        "x = 3 seulement"
+      ],
+      "answer": 1,
+      "explain": "Un produit est nul si et seulement si l’un de ses facteurs est nul : x − 3 = 0 donne x = 3, et x + 5 = 0 donne x = −5. Les deux solutions sont donc 3 et −5."
+    },
+    {
+      "id": "3apic-math-065",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Vecteurs : translation et produit",
+      "difficulty": 1,
+      "q": "Que donne la relation de Chasles AB + BC ?",
+      "options": [
+        "2·AB",
+        "BA",
+        "AC",
+        "CA"
+      ],
+      "answer": 2,
+      "explain": "On enchaîne les déplacements : aller de A vers B puis de B vers C revient à aller de A vers C. Donc AB + BC = AC."
+    },
+    {
+      "id": "3apic-math-066",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Géométrie analytique",
+      "difficulty": 2,
+      "q": "Quelle est la distance entre les points A(0 ; 0) et B(3 ; 4) ?",
+      "options": [
+        "7",
+        "√7",
+        "12",
+        "5"
+      ],
+      "answer": 3,
+      "explain": "AB = √((3−0)² + (4−0)²) = √(9 + 16) = √25 = 5. C’est Pythagore appliqué dans le repère."
+    },
+    {
+      "id": "3apic-math-067",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Systèmes d’équations",
+      "difficulty": 2,
+      "q": "Résoudre le système : x + y = 10 et x − y = 4.",
+      "options": [
+        "x = 3 et y = 7",
+        "x = 7 et y = 3",
+        "x = 6 et y = 4",
+        "x = 14 et y = −4"
+      ],
+      "answer": 1,
+      "explain": "En additionnant les deux équations : 2x = 14, donc x = 7. Puis 7 + y = 10 donne y = 3. On vérifie : 7 − 3 = 4."
+    },
+    {
+      "id": "3apic-math-068",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Fonctions linéaires et affines",
+      "difficulty": 1,
+      "q": "Soit f(x) = 2x − 1. Que vaut f(3) ?",
+      "options": [
+        "2",
+        "6",
+        "5",
+        "4"
+      ],
+      "answer": 2,
+      "explain": "On remplace x par 3 : f(3) = 2 × 3 − 1 = 6 − 1 = 5. Une fonction affine s’écrit f(x) = ax + b."
+    },
+    {
+      "id": "3apic-math-069",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Statistiques et probabilités",
+      "difficulty": 1,
+      "q": "On lance un dé équilibré à six faces. Quelle est la probabilité d’obtenir un 6 ?",
+      "options": [
+        "6/1",
+        "1/3",
+        "1/2",
+        "1/6"
+      ],
+      "answer": 3,
+      "explain": "Il y a 6 issues possibles et équiprobables, dont une seule favorable : P = 1/6 ≈ 0,167."
+    },
+    {
+      "id": "3apic-math-070",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Géométrie dans l’espace",
+      "difficulty": 2,
+      "q": "Quelle est la formule du volume d’une sphère de rayon r ?",
+      "options": [
+        "π × r² × h",
+        "4/3 × π × r³",
+        "1/3 × π × r² × h",
+        "4 × π × r²"
+      ],
+      "answer": 1,
+      "explain": "V = (4/3)πr³. Ne pas confondre avec l’aire de la sphère, qui vaut 4πr²."
+    },
+    {
+      "id": "3apic-phy-071",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "Matériaux et électricité",
+      "difficulty": 1,
+      "q": "Une solution est conductrice d’électricité lorsqu’elle contient…",
+      "options": [
+        "beaucoup d’air",
+        "uniquement des molécules d’eau",
+        "des grains de sable",
+        "des ions en quantité suffisante"
+      ],
+      "answer": 3,
+      "explain": "La conduction ionique est assurée par le déplacement d’ions dans la solution. L’eau pure, presque dépourvue d’ions, conduit très mal."
+    },
+    {
+      "id": "3apic-phy-072",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "Oxydation et réactions avec l’air",
+      "difficulty": 1,
+      "q": "De quoi le fer a-t-il besoin pour rouiller ?",
+      "options": [
+        "D’eau et de dioxygène",
+        "De dioxyde de carbone seulement",
+        "De lumière seulement",
+        "De diazote seulement"
+      ],
+      "answer": 0,
+      "explain": "La rouille résulte de l’oxydation du fer en présence simultanée d’eau et de dioxygène. Supprimer l’un des deux protège le métal."
+    },
+    {
+      "id": "3apic-phy-073",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "Réactions avec les solutions",
+      "difficulty": 1,
+      "q": "Une solution dont le pH est inférieur à 7 est…",
+      "options": [
+        "basique",
+        "toujours dangereuse",
+        "acide",
+        "neutre"
+      ],
+      "answer": 2,
+      "explain": "Sur l’échelle de pH : pH < 7 = acide, pH = 7 = neutre, pH > 7 = basique. Plus le pH est petit, plus la solution est acide."
+    },
+    {
+      "id": "3apic-phy-074",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "La loi d’Ohm",
+      "difficulty": 1,
+      "q": "Un conducteur ohmique de résistance 30 Ω est traversé par un courant de 0,2 A. Quelle est la tension à ses bornes ?",
+      "options": [
+        "0,006 V",
+        "32 V",
+        "150 V",
+        "6 V"
+      ],
+      "answer": 3,
+      "explain": "Loi d’Ohm : U = R × I = 30 × 0,2 = 6 V. Attention aux unités : R en ohms, I en ampères, U en volts."
+    },
+    {
+      "id": "3apic-phy-075",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "La loi d’Ohm",
+      "difficulty": 2,
+      "q": "Sous une tension de 12 V, un conducteur est traversé par 0,4 A. Quelle est sa résistance ?",
+      "options": [
+        "30 Ω",
+        "0,033 Ω",
+        "4,8 Ω",
+        "12,4 Ω"
+      ],
+      "answer": 0,
+      "explain": "R = U ÷ I = 12 ÷ 0,4 = 30 Ω. La résistance est le quotient de la tension par l’intensité."
+    },
+    {
+      "id": "3apic-phy-076",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "La puissance électrique",
+      "difficulty": 2,
+      "q": "Un appareil branché sur 220 V est traversé par 0,5 A. Quelle est sa puissance ?",
+      "options": [
+        "220,5 W",
+        "440 W",
+        "110 W",
+        "0,002 W"
+      ],
+      "answer": 2,
+      "explain": "P = U × I = 220 × 0,5 = 110 W. La puissance s’exprime en watts ; c’est l’énergie consommée chaque seconde."
+    },
+    {
+      "id": "3apic-phy-077",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "La puissance électrique",
+      "difficulty": 2,
+      "q": "Un radiateur de 2 000 W fonctionne 3 heures. Quelle énergie consomme-t-il ?",
+      "options": [
+        "2 kWh",
+        "6 000 kWh",
+        "0,66 kWh",
+        "6 kWh"
+      ],
+      "answer": 3,
+      "explain": "E = P × t = 2 kW × 3 h = 6 kWh. Il faut convertir les watts en kilowatts pour obtenir des kilowattheures."
+    },
+    {
+      "id": "3apic-phy-078",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "Dangers du courant et sécurité",
+      "difficulty": 1,
+      "q": "Quel dispositif coupe automatiquement le circuit en cas de surintensité ?",
+      "options": [
+        "Le fusible et l’ampèremètre",
+        "Le disjoncteur",
+        "L’interrupteur",
+        "Le voltmètre"
+      ],
+      "answer": 1,
+      "explain": "Le disjoncteur ouvre le circuit dès qu’il détecte une surintensité ou une fuite de courant. Il protège les personnes et l’installation."
+    },
+    {
+      "id": "3apic-phy-079",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "Mouvement et vitesse",
+      "difficulty": 1,
+      "q": "Un coureur parcourt 100 m en 10 s. Quelle est sa vitesse moyenne ?",
+      "options": [
+        "0,1 m/s",
+        "100 m/s",
+        "1 m/s",
+        "10 m/s"
+      ],
+      "answer": 3,
+      "explain": "v = d ÷ t = 100 ÷ 10 = 10 m/s, soit 36 km/h. On multiplie par 3,6 pour passer des m/s aux km/h."
+    },
+    {
+      "id": "3apic-phy-080",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "Forces et équilibre",
+      "difficulty": 2,
+      "q": "Calcule le poids d’un objet de masse 5 kg (g = 10 N/kg).",
+      "options": [
+        "50 N",
+        "0,5 N",
+        "500 N",
+        "5 N"
+      ],
+      "answer": 0,
+      "explain": "P = m × g = 5 × 10 = 50 N. Le poids est une force (en newtons), la masse est une quantité de matière (en kilogrammes)."
+    },
+    {
+      "id": "3apic-phy-081",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "Forces et équilibre",
+      "difficulty": 1,
+      "q": "Un objet est posé sur une table et ne bouge pas. Que peut-on dire des forces qui s’exercent sur lui ?",
+      "options": [
+        "Seule la réaction de la table existe",
+        "Elles se compensent : leur somme vectorielle est nulle",
+        "Il n’y a aucune force",
+        "Le poids est plus grand que la réaction de la table"
+      ],
+      "answer": 1,
+      "explain": "L’immobilité n’implique pas l’absence de forces, mais leur équilibre : le poids et la réaction de la table ont même valeur, même direction et des sens opposés."
+    },
+    {
+      "id": "3apic-phy-082",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "Travail et énergie",
+      "difficulty": 1,
+      "q": "Une force de 50 N déplace un objet sur 4 m dans sa direction. Quel est le travail fourni ?",
+      "options": [
+        "50 J",
+        "54 J",
+        "12,5 J",
+        "200 J"
+      ],
+      "answer": 3,
+      "explain": "W = F × d = 50 × 4 = 200 J. Le travail s’exprime en joules et dépend de la force et du déplacement."
+    },
+    {
+      "id": "3apic-phy-083",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "Dangers des matériaux",
+      "difficulty": 1,
+      "q": "Pourquoi le plomb est-il progressivement interdit dans certaines utilisations ?",
+      "options": [
+        "Parce qu’il est toxique pour l’organisme et l’environnement",
+        "Parce qu’il est transparent",
+        "Parce qu’il ne conduit pas l’électricité",
+        "Parce qu’il est trop léger"
+      ],
+      "answer": 0,
+      "explain": "Le plomb est un métal lourd et toxique, qui s’accumule dans l’organisme. Sa toxicité justifie le remplacement dans les canalisations et les peintures."
+    },
+    {
+      "id": "1apic-math-084",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "Les opérations sur les nombres",
+      "difficulty": 3,
+      "q": "Un commerçant achète 3 cartons de 24 bouteilles à 4 DH la bouteille. Il revend le tout à 5,50 DH la bouteille. Quel est son bénéfice ?",
+      "options": [
+        "72 DH",
+        "108 DH",
+        "36 DH",
+        "252 DH"
+      ],
+      "answer": 1,
+      "explain": "Il y a 3 × 24 = 72 bouteilles. L’achat coûte 72 × 4 = 288 DH et la vente rapporte 72 × 5,50 = 396 DH. Le bénéfice est la différence : 396 − 288 = 108 DH."
+    },
+    {
+      "id": "1apic-math-085",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "Les nombres en écriture fractionnaire",
+      "difficulty": 3,
+      "q": "Sami dépense les 2/5 de son argent, puis les 3/10 de ce qui reste. Il lui reste 210 DH. Combien avait-il au départ ?",
+      "options": [
+        "500 DH",
+        "700 DH",
+        "350 DH",
+        "420 DH"
+      ],
+      "answer": 0,
+      "explain": "Après la première dépense, il reste 3/5 de la somme. Il retire ensuite 3/10 de ce reste, soit 9/50 du total : il reste donc 3/5 − 9/50 = 21/50. On a 21/50 × x = 210, d’où x = 210 × 50 ÷ 21 = 500 DH."
+    },
+    {
+      "id": "1apic-math-086",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "Les équations",
+      "difficulty": 3,
+      "q": "Le périmètre d’un rectangle est 46 cm et sa longueur dépasse sa largeur de 5 cm. Quelle est sa largeur ?",
+      "options": [
+        "11 cm",
+        "9 cm",
+        "14 cm",
+        "18 cm"
+      ],
+      "answer": 1,
+      "explain": "Notons l la largeur : la longueur vaut l + 5 et le périmètre 2(l + l + 5) = 46. Donc 2l + 5 = 23, soit 2l = 18 et l = 9 cm. La longueur mesure 14 cm, et l’on vérifie 2 × (9 + 14) = 46."
+    },
+    {
+      "id": "1apic-phy-087",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "La masse volumique",
+      "difficulty": 3,
+      "q": "Un bloc de métal a une masse de 540 g pour un volume de 200 cm³. Quelle est sa masse volumique ?",
+      "options": [
+        "27 g/cm³",
+        "0,37 g/cm³",
+        "2,7 g/cm³",
+        "3,7 g/cm³"
+      ],
+      "answer": 2,
+      "explain": "La masse volumique vaut ρ = m ÷ V = 540 ÷ 200 = 2,7 g/cm³. Cette valeur est celle de l’aluminium : la masse volumique sert justement à identifier un métal."
+    },
+    {
+      "id": "1apic-phy-088",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "Loi des nœuds et tensions",
+      "difficulty": 3,
+      "q": "Dans un circuit en série, une pile de 4,5 V alimente deux lampes. La tension aux bornes de la première vaut 1,8 V. Quelle est la tension aux bornes de la seconde ?",
+      "options": [
+        "2,7 V",
+        "4,5 V",
+        "1,8 V",
+        "6,3 V"
+      ],
+      "answer": 0,
+      "explain": "Dans un circuit en série, la tension de la pile se partage entre les récepteurs : U = U₁ + U₂. Donc U₂ = 4,5 − 1,8 = 2,7 V. L’intensité, elle, reste la même partout."
+    },
+    {
+      "id": "1apic-phy-089",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "La chaleur et les changements d’état",
+      "difficulty": 3,
+      "q": "Pendant l’ébullition de l’eau pure, la température reste à 100 °C même si l’on chauffe plus fort. Pourquoi ?",
+      "options": [
+        "L’eau ne reçoit plus de chaleur une fois à 100 °C",
+        "La chaleur reçue sert à faire passer l’eau de l’état liquide à l’état gazeux",
+        "La vapeur refroidit l’eau autant qu’on la chauffe",
+        "Le thermomètre devient imprécis au-delà de 100 °C"
+      ],
+      "answer": 1,
+      "explain": "Pendant un changement d’état, l’énergie reçue sert à rompre les liaisons entre les molécules d’eau, et non à élever la température. C’est pourquoi le palier à 100 °C se maintient jusqu’à évaporation complète."
+    },
+    {
+      "id": "2apic-math-090",
+      "subject": "maths",
+      "level": "2APIC",
+      "chapter": "Théorème de Pythagore",
+      "difficulty": 3,
+      "q": "Un triangle a pour côtés 9 cm, 12 cm et 15 cm. Quelle est sa nature ?",
+      "options": [
+        "Rectangle, l’angle droit étant opposé au côté de 9 cm",
+        "Il n’est pas rectangle",
+        "Rectangle, l’angle droit étant opposé au côté de 15 cm",
+        "Isocèle, le sommet principal étant opposé au côté de 12 cm"
+      ],
+      "answer": 2,
+      "explain": "On compare : 9² + 12² = 81 + 144 = 225 et 15² = 225. Comme ces valeurs sont égales, la réciproque du théorème de Pythagore s’applique : le triangle est rectangle, et l’hypoténuse de 15 cm est opposée à l’angle droit."
+    },
+    {
+      "id": "2apic-math-091",
+      "subject": "maths",
+      "level": "2APIC",
+      "chapter": "Théorème de Thalès",
+      "difficulty": 3,
+      "q": "Dans un triangle ABC, M appartient à [AB] avec AM = 3 cm et AB = 7,5 cm. La droite (MN) est parallèle à (BC) et MN = 4 cm. Combien vaut BC ?",
+      "options": [
+        "10 cm",
+        "12 cm",
+        "8 cm",
+        "6 cm"
+      ],
+      "answer": 0,
+      "explain": "La configuration de Thalès donne AM/AB = MN/BC, soit 3/7,5 = 4/BC. Le produit en croix donne 3 × BC = 7,5 × 4 = 30, donc BC = 10 cm."
+    },
+    {
+      "id": "2apic-math-092",
+      "subject": "maths",
+      "level": "2APIC",
+      "chapter": "Calcul littéral",
+      "difficulty": 3,
+      "q": "Développe et réduis l’expression (2x − 3)(x + 5).",
+      "options": [
+        "2x² − 7x − 15",
+        "2x² + 7x + 15",
+        "2x² + 7x − 15",
+        "2x² + 13x − 15"
+      ],
+      "answer": 2,
+      "explain": "On distribue chaque terme : (2x)(x) + (2x)(5) + (−3)(x) + (−3)(5) = 2x² + 10x − 3x − 15. On réduit enfin les termes en x : 10x − 3x = 7x, d’où 2x² + 7x − 15."
+    },
+    {
+      "id": "2apic-phy-093",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "Les combustions",
+      "difficulty": 3,
+      "q": "Pour brûler complètement 2 L de méthane, quel volume de dioxygène faut-il (CH₄ + 2 O₂ → CO₂ + 2 H₂O) ?",
+      "options": [
+        "1 L",
+        "2 L",
+        "8 L",
+        "4 L"
+      ],
+      "answer": 3,
+      "explain": "L’équation indique qu’une molécule de méthane consomme deux molécules de dioxygène. Pour des gaz, les volumes sont proportionnels aux quantités : il faut donc 2 × 2 = 4 L de dioxygène."
+    },
+    {
+      "id": "2apic-phy-094",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "Atomes, molécules et ions",
+      "difficulty": 3,
+      "q": "Combien d’atomes d’hydrogène contient 3 molécules de glucose, de formule C₆H₁₂O₆ ?",
+      "options": [
+        "24",
+        "36",
+        "12",
+        "18"
+      ],
+      "answer": 1,
+      "explain": "Une molécule de glucose renferme 12 atomes d’hydrogène, indiqués par l’indice de H₁₂. Pour 3 molécules, cela fait 3 × 12 = 36 atomes d’hydrogène, sans oublier les 18 atomes de carbone et les 18 d’oxygène."
+    },
+    {
+      "id": "2apic-phy-095",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "Les lentilles minces",
+      "difficulty": 3,
+      "q": "Un objet est placé à 30 cm d’une lentille convergente de distance focale 10 cm. Quelle est la nature de l’image observée sur un écran ?",
+      "options": [
+        "Réelle, droite et plus grande que l’objet",
+        "Virtuelle, droite et plus grande que l’objet",
+        "Réelle, renversée et plus petite que l’objet",
+        "Aucune image ne se forme sur l’écran"
+      ],
+      "answer": 2,
+      "explain": "L’objet se trouve au-delà du double de la distance focale (2f = 20 cm). L’image est alors réelle, renversée et plus petite : c’est exactement le réglage de l’œil qui regarde un objet éloigné, ou celui d’un appareil photo."
+    },
+    {
+      "id": "3apic-math-096",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Racines carrées",
+      "difficulty": 3,
+      "q": "Simplifie puis réduis √50 + √18 − √8.",
+      "options": [
+        "√60",
+        "6√6",
+        "4√2",
+        "6√2"
+      ],
+      "answer": 3,
+      "explain": "On fait apparaître les carrés parfaits : √50 = √(25 × 2) = 5√2, √18 = 3√2 et √8 = 2√2. Les racines sont alors semblables, on peut additionner : 5√2 + 3√2 − 2√2 = 6√2."
+    },
+    {
+      "id": "3apic-math-097",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Systèmes d’équations",
+      "difficulty": 3,
+      "q": "Résous le système : 2x + y = 11 et x − y = 1.",
+      "options": [
+        "x = 6 et y = −1",
+        "x = 4 et y = 3",
+        "x = 5 et y = 1",
+        "x = 3 et y = 4"
+      ],
+      "answer": 1,
+      "explain": "En additionnant membres à membres, les y s’éliminent : 3x = 12, donc x = 4. On reporte dans x − y = 1 : 4 − y = 1, soit y = 3. Vérification : 2 × 4 + 3 = 11."
+    },
+    {
+      "id": "3apic-math-098",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Fonctions linéaires et affines",
+      "difficulty": 3,
+      "q": "La droite d’équation y = −3x + 4 coupe l’axe des abscisses au point d’abscisse…",
+      "options": [
+        "4",
+        "−4",
+        "4/3",
+        "−4/3"
+      ],
+      "answer": 2,
+      "explain": "Un point de l’axe des abscisses a une ordonnée nulle. On résout donc −3x + 4 = 0, soit −3x = −4 et x = 4/3. La droite coupe l’axe en (4/3 ; 0) et l’axe des ordonnées en (0 ; 4)."
+    },
+    {
+      "id": "3apic-phy-099",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "La loi d’Ohm",
+      "difficulty": 3,
+      "q": "Une lampe de résistance 60 Ω est branchée sous une tension de 12 V. Quelle est l’intensité du courant qui la traverse ?",
+      "options": [
+        "0,2 A",
+        "5 A",
+        "0,5 A",
+        "720 A"
+      ],
+      "answer": 0,
+      "explain": "La loi d’Ohm s’écrit U = R × I, donc I = U ÷ R = 12 ÷ 60 = 0,2 A. L’intensité est faible : c’est cette valeur qu’un ampèremètre en série doit afficher."
+    },
+    {
+      "id": "3apic-phy-100",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "La puissance électrique",
+      "difficulty": 3,
+      "q": "Un appareil de 1 200 W fonctionne 4 h par jour. Quelle énergie consomme-t-il en une journée ?",
+      "options": [
+        "48 kWh",
+        "0,3 kWh",
+        "4,8 kWh",
+        "300 kWh"
+      ],
+      "answer": 2,
+      "explain": "On convertit d’abord la puissance en kilowatts : 1 200 W = 1,2 kW. L’énergie vaut alors E = P × t = 1,2 × 4 = 4,8 kWh, soit environ 5,76 DH si le kWh est facturé 1,20 DH."
+    },
+    {
+      "id": "3apic-phy-101",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "Travail et énergie",
+      "difficulty": 3,
+      "q": "Une grue soulève une charge de 200 kg sur une hauteur de 10 m. Quel travail fournit-elle (g = 10 N/kg) ?",
+      "options": [
+        "2 000 J",
+        "200 J",
+        "200 000 J",
+        "20 000 J"
+      ],
+      "answer": 3,
+      "explain": "Le poids de la charge vaut P = m × g = 200 × 10 = 2 000 N. Le travail du poids pendant la montée est W = P × h = 2 000 × 10 = 20 000 J, c’est-à-dire 20 kJ."
+    },
+    {
+      "id": "1apic-math-102",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "Statistiques",
+      "difficulty": 3,
+      "q": "Karim a obtenu les notes 12, 15, 9, 14 et 10. Quelle est sa moyenne ?",
+      "options": [
+        "12",
+        "11",
+        "12,5",
+        "13"
+      ],
+      "answer": 0,
+      "explain": "On additionne les cinq notes : 12 + 15 + 9 + 14 + 10 = 60. La moyenne vaut la somme divisée par l’effectif : 60 ÷ 5 = 12. La moyenne n’est pas forcément une note obtenue."
+    },
+    {
+      "id": "1apic-math-103",
+      "subject": "maths",
+      "level": "1APIC",
+      "chapter": "Aires, périmètres et volumes",
+      "difficulty": 3,
+      "q": "Un cylindre a un rayon de 3 cm et une hauteur de 10 cm. Quel est son volume, avec π ≈ 3,14 ?",
+      "options": [
+        "565,2 cm³",
+        "942 cm³",
+        "282,6 cm³",
+        "94,2 cm³"
+      ],
+      "answer": 2,
+      "explain": "Le volume d’un cylindre vaut V = π × r² × h. On calcule d’abord r² = 9, puis V = 3,14 × 9 × 10 = 282,6 cm³. L’erreur classique consiste à oublier le carré du rayon."
+    },
+    {
+      "id": "1apic-phy-104",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "Les mélanges et la dissolution",
+      "difficulty": 3,
+      "q": "On dissout 25 g de sel dans 200 mL d’eau. Quelle est la concentration massique de la solution ?",
+      "options": [
+        "8 g/L",
+        "0,125 g/L",
+        "12,5 g/L",
+        "125 g/L"
+      ],
+      "answer": 3,
+      "explain": "La concentration massique vaut t = m ÷ V. Il faut d’abord convertir le volume en litres : 200 mL = 0,200 L. Donc t = 25 ÷ 0,200 = 125 g/L."
+    },
+    {
+      "id": "1apic-phy-105",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "La pression atmosphérique",
+      "difficulty": 3,
+      "q": "Un plongeur descend à 20 m de profondeur. La pression augmente d’environ 1 bar tous les 10 m. Quelle est la pression totale à cette profondeur, sachant qu’elle vaut 1 bar à la surface ?",
+      "options": [
+        "3 bar",
+        "20 bar",
+        "21 bar",
+        "2 bar"
+      ],
+      "answer": 0,
+      "explain": "À 20 m, la pression due à l’eau a augmenté de 20 ÷ 10 = 2 bar. Il faut y ajouter la pression atmosphérique de surface, soit 1 bar : la pression totale vaut 3 bar. Oublier la pression atmosphérique est l’erreur la plus fréquente."
+    },
+    {
+      "id": "2apic-math-106",
+      "subject": "maths",
+      "level": "2APIC",
+      "chapter": "Vecteurs et translation",
+      "difficulty": 3,
+      "q": "Dans un repère, on donne A(1 ; 2) et B(4 ; 6). Quelles sont les coordonnées du vecteur AB ?",
+      "options": [
+        "(−3 ; −4)",
+        "(5 ; 8)",
+        "(4 ; 3)",
+        "(3 ; 4)"
+      ],
+      "answer": 3,
+      "explain": "Les coordonnées d’un vecteur se calculent en soustrayant les coordonnées de l’origine à celles de l’extrémité : x = 4 − 1 = 3 et y = 6 − 2 = 4. Le vecteur AB s’écrit donc (3 ; 4), et non la somme des coordonnées des points."
+    },
+    {
+      "id": "2apic-math-107",
+      "subject": "maths",
+      "level": "2APIC",
+      "chapter": "Ordre et opérations",
+      "difficulty": 3,
+      "q": "Sachant que −3 ≤ x ≤ 2, quel encadrement obtient-on pour 2x + 1 ?",
+      "options": [
+        "−5 ≤ 2x + 1 ≤ 5",
+        "−2 ≤ 2x + 1 ≤ 3",
+        "−3 ≤ 2x + 1 ≤ 2",
+        "−6 ≤ 2x + 1 ≤ 4"
+      ],
+      "answer": 0,
+      "explain": "On multiplie l’encadrement par 2, un nombre positif, donc l’ordre est conservé : −6 ≤ 2x ≤ 4. On ajoute ensuite 1 à chaque membre : −5 ≤ 2x + 1 ≤ 5."
+    },
+    {
+      "id": "2apic-phy-108",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "Tension et courant alternatifs",
+      "difficulty": 3,
+      "q": "Une lampe branchée sur le secteur (220 V) est traversée par un courant de 0,5 A. Quelle est sa puissance ?",
+      "options": [
+        "440 W",
+        "110 W",
+        "220 W",
+        "55 W"
+      ],
+      "answer": 1,
+      "explain": "La puissance électrique se calcule par P = U × I, soit 220 × 0,5 = 110 W. L’intensité est faible mais la tension élevée : c’est la tension du secteur qui fournit l’essentiel de la puissance."
+    },
+    {
+      "id": "2apic-phy-109",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "Matériaux et recyclage",
+      "difficulty": 3,
+      "q": "Pourquoi recycle-t-on massivement l’aluminium plutôt que de l’extraire à nouveau du minerai ?",
+      "options": [
+        "Parce que l’aluminium n’existe pas dans la nature",
+        "Parce que l’aluminium recyclé est plus résistant que l’aluminium neuf",
+        "Parce que le minerai d’aluminium est radioactif",
+        "Parce que le recyclage consomme bien moins d’énergie que l’extraction"
+      ],
+      "answer": 3,
+      "explain": "Extraire l’aluminium de la bauxite exige énormément d’électricité par électrolyse. Le recyclage, lui, ne demande qu’une faible fraction de cette énergie : c’est un enjeu économique autant qu’écologique."
+    },
+    {
+      "id": "3apic-math-110",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Géométrie analytique",
+      "difficulty": 3,
+      "q": "Dans un repère orthonormé, quelle est la distance entre les points A(1 ; 2) et B(4 ; 6) ?",
+      "options": [
+        "5",
+        "25",
+        "3",
+        "√7"
+      ],
+      "answer": 0,
+      "explain": "On applique la formule de la distance : AB² = (4 − 1)² + (6 − 2)² = 9 + 16 = 25, donc AB = √25 = 5. Prendre la racine carrée à la fin est indispensable : 25 est le carré de la distance, pas la distance."
+    },
+    {
+      "id": "3apic-math-111",
+      "subject": "maths",
+      "level": "3APIC",
+      "chapter": "Triangles isométriques et semblables",
+      "difficulty": 3,
+      "q": "Deux triangles sont semblables avec un rapport de similitude k = 3. Le premier a une aire de 8 cm². Quelle est l’aire du second ?",
+      "options": [
+        "24 cm²",
+        "72 cm²",
+        "8/3 cm²",
+        "216 cm²"
+      ],
+      "answer": 1,
+      "explain": "Quand les longueurs sont multipliées par k, les aires le sont par k². Ici k² = 9, donc l’aire passe de 8 à 8 × 9 = 72 cm². Multiplier l’aire par k seul est l’erreur à éviter."
+    },
+    {
+      "id": "3apic-phy-112",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "Mouvement et vitesse",
+      "difficulty": 3,
+      "q": "Un cycliste parcourt 45 km en 1 h 30 min. Quelle est sa vitesse moyenne en km/h ?",
+      "options": [
+        "67,5 km/h",
+        "22,5 km/h",
+        "45 km/h",
+        "30 km/h"
+      ],
+      "answer": 3,
+      "explain": "Il faut d’abord exprimer la durée en heures décimales : 1 h 30 min = 1,5 h. La vitesse vaut alors v = d ÷ t = 45 ÷ 1,5 = 30 km/h. Diviser par 1,30 au lieu de 1,5 fausse complètement le résultat."
+    },
+    {
+      "id": "3apic-phy-113",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "Réactions avec les solutions",
+      "difficulty": 3,
+      "q": "On ajoute de la soude dans une solution de sulfate de cuivre. Qu’observe-t-on ?",
+      "options": [
+        "Un dégagement de dioxyde de carbone",
+        "Un précipité bleu qui se forme",
+        "Aucune transformation visible",
+        "Un précipité blanc qui se forme"
+      ],
+      "answer": 1,
+      "explain": "Les ions hydroxyde de la soude réagissent avec les ions cuivre(II) pour former de l’hydroxyde de cuivre, un solide bleu qui précipite. La couleur du précipité permet d’identifier l’ion métallique présent."
+    },
+    {
+      "id": "1apic-phy-114",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "Les états physiques de la matière",
+      "difficulty": 2,
+      "q": "Que se passe-t-il au niveau des molécules quand l’eau liquide se solidifie en glace ?",
+      "options": [
+        "Elles disparaissent peu à peu",
+        "Elles se déplacent de plus en plus vite",
+        "Elles s’immobilisent et s’organisent en un réseau régulier",
+        "Elles se transforment en atomes d’hydrogène"
+      ],
+      "answer": 2,
+      "explain": "En se refroidissant, les molécules d’eau perdent de l’agitation et se bloquent en position, en formant un réseau ordonné : c’est l’état solide. Elles ne disparaissent pas, elles deviennent seulement quasi immobiles."
+    },
+    {
+      "id": "1apic-phy-115",
+      "subject": "physique",
+      "level": "1APIC",
+      "chapter": "Le circuit électrique",
+      "difficulty": 2,
+      "q": "Pourquoi un interrupteur ouvert empêche-t-il la lampe de s’allumer ?",
+      "options": [
+        "Le circuit est ouvert : le courant ne peut pas circuler",
+        "La pile se décharge instantanément",
+        "Le courant devient trop fort",
+        "La lampe n’a plus de résistance"
+      ],
+      "answer": 0,
+      "explain": "Un circuit doit être fermé pour que le courant circule, car le métal du fil doit assurer une chaîne continue. Un interrupteur ouvert coupe cette chaîne : plus aucune charge ne traverse la lampe, qui reste éteinte."
+    },
+    {
+      "id": "2apic-phy-116",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "L’air qui nous entoure",
+      "difficulty": 2,
+      "q": "L’air est-il un corps pur ?",
+      "options": [
+        "Oui, car il est invisible et homogène",
+        "Non, c’est un mélange de plusieurs gaz, dont le diazote et le dioxygène",
+        "Non, car il contient de la poussière uniquement",
+        "Oui, car il a une masse volumique constante"
+      ],
+      "answer": 1,
+      "explain": "Un corps pur ne contient qu’une seule espèce chimique. L’air renferme environ 78 % de diazote, 21 % de dioxygène et 1 % d’autres gaz : c’est donc un mélange homogène, même s’il paraît uniforme à l’œil."
+    },
+    {
+      "id": "2apic-phy-117",
+      "subject": "physique",
+      "level": "2APIC",
+      "chapter": "Dispersion et couleurs",
+      "difficulty": 2,
+      "q": "Comment un prisme décompose-t-il la lumière blanche ?",
+      "options": [
+        "Il réfléchit la lumière blanche sans la modifier",
+        "Il colore la lumière en la traversant",
+        "Il dévie chaque couleur différemment : c’est la dispersion",
+        "Il absorbe les couleurs sombres"
+      ],
+      "answer": 2,
+      "explain": "Chaque radiation colorée subit une réfraction différente en entrant puis en sortant du prisme. Le violet est le plus dévié, le rouge le moins : ces déviations inégales étalent la lumière blanche en spectre."
+    },
+    {
+      "id": "3apic-phy-118",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "Oxydation et réactions avec l’air",
+      "difficulty": 2,
+      "q": "Pourquoi un objet en fer exposé à l’air humide finit-il par rouiller ?",
+      "options": [
+        "Le fer réagit avec le dioxygène de l’air en présence d’eau",
+        "Le fer réagit avec le diazote de l’air",
+        "L’humidité dissout le fer",
+        "Le fer fond à température ambiante"
+      ],
+      "answer": 0,
+      "explain": "La rouille résulte d’une oxydation : le fer se combine avec le dioxygène de l’air, et l’humidité accélère fortement la réaction. C’est pourquoi une simple couche de peinture, qui isole le métal de l’air, protège de la corrosion."
+    },
+    {
+      "id": "3apic-phy-119",
+      "subject": "physique",
+      "level": "3APIC",
+      "chapter": "Dangers du courant et sécurité",
+      "difficulty": 2,
+      "q": "Quel est le rôle du disjoncteur dans une installation électrique ?",
+      "options": [
+        "Transformer le courant alternatif en continu",
+        "Couper le circuit quand l’intensité dépasse la valeur de sécurité",
+        "Refroidir les fils pour éviter qu’ils chauffent",
+        "Augmenter la tension pour les appareils puissants"
+      ],
+      "answer": 1,
+      "explain": "Le disjoncteur surveille l’intensité : si elle dépasse la limite (16 A ou 32 A selon le circuit), il ouvre automatiquement le circuit. Il protège ainsi les fils d’une surchauffe et évite l’incendie."
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+
+<main id="main">
+  <section class="section bg-paper-dots" style="min-height:62vh;display:grid;place-items:center;text-align:center;position:relative">
+    <div class="container" style="max-width:640px">
+      <img src="/assets/img/logo-emblem.svg" alt="Emblème NeoMaths" width="92" height="92" style="margin:0 auto 1.6rem">
+      <span class="eyebrow eyebrow--center">Erreur 404</span>
+      <h1 style="margin-top:1rem;font-size:clamp(2.8rem,6vw,4.4rem)">Cette page<br><span class="accent">n'existe pas</span>.</h1>
+      <p class="lead" style="margin:1.4rem auto 0">
+        Peut-être une faute de frappe, ou un lien devenu obsolète. L'essentiel est ailleurs —
+        et il est bien plus intéressant.
+      </p>
+      <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:2.2rem">
+        <a class="btn btn--gold btn--lg" href="/">Retour à l'accueil <%- icon('arrow-right', 'arrow') %></a>
+        <a class="btn btn--ghost btn--lg" href="/exercices.html">Ouvrir la bibliothèque</a>
+      </div>
+      <div style="margin-top:3rem;display:flex;gap:1.2rem;justify-content:center;flex-wrap:wrap;font-size:.82rem;font-weight:650;color:var(--ink-3)">
+        <a href="/mathematiques.html" style="color:var(--navy-800)">Mathématiques</a>
+        <a href="/physique.html" style="color:var(--navy-800)">Physique-Chimie</a>
+        <a href="/tarifs.html" style="color:var(--navy-800)">Tarifs</a>
+        <a href="/contact.html" style="color:var(--navy-800)">Contact</a>
+      </div>
+    </div>
+  </section>
+</main>
+<%- include('../partials/footer') %>

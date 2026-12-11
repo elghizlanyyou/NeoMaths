@@ -1,0 +1,116 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+
+<main id="main">
+  <section class="page-hero" style="padding-bottom:1.6rem">
+    <div class="page-hero__bg bg-dots" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Fil d'Ariane">
+        <a href="/">Accueil</a><span class="sep">◆</span><span aria-current="page">Mentions légales</span>
+      </nav>
+      <h1 style="margin-top:1rem;font-size:clamp(2.2rem,4vw,3.2rem)">Mentions <span class="accent">légales</span></h1>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:1rem">
+    <div class="container" style="display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:clamp(2rem,5vw,4rem);align-items:start">
+      <div class="prose">
+        <h2 id="editeur" style="border-top:0;padding-top:0;margin-top:0">Éditeur du site</h2>
+        <p>
+          <strong>NeoMaths</strong> — soutien scolaire en mathématiques et physique-chimie.<br>
+          Responsable de la publication : <strong><%= site.founder %></strong>, <%= site.founderRole %>.<br>
+          Contact : <a href="mailto:<%= site.email %>"><%= site.email %></a> ·
+          <a href="tel:+<%= site.phoneE164 %>"><%= site.phoneDisplay %></a> ·
+          <a href="https://wa.me/<%= site.whatsappE164 %>" target="_blank" rel="noopener">WhatsApp</a><br>
+          Adresse : <%= site.locationDisplay %>.
+        </p>
+        <p>
+          Les informations d'immatriculation légale (raison sociale exacte, numéro d'identification
+          fiscale, registre de commerce) doivent être complétées au moment de la mise en ligne commerciale
+          du site. NeoMaths s'engage à les publier de manière visible dès que l'activité y est assujettie.
+        </p>
+
+        <h2 id="propriete">Propriété intellectuelle</h2>
+        <p>
+          L'ensemble des contenus du site — textes, fiches de cours, exercices, corrigés, examens,
+          illustrations, logo et identité visuelle — est protégé par le droit d'auteur.
+          Les fiches PDF sont <strong>libres de téléchargement et de reproduction pour un usage
+          pédagogique non commercial</strong> (classe, famille). Toute reproduction commerciale,
+          revente ou republication en ligne est interdite sans autorisation écrite.
+        </p>
+
+        <h2 id="confidentialite">Politique de confidentialité</h2>
+        <p>
+          NeoMaths respecte la loi marocaine n° 09-08 relative à la protection des personnes physiques
+          à l'égard du traitement des données à caractère personnel, ainsi que les principes du RGPD
+          pour les visiteurs situés dans l'Union européenne.
+        </p>
+        <h3>Quelles données sont collectées ?</h3>
+        <ul>
+          <li><strong>Formulaire de contact :</strong> nom, e-mail, téléphone (facultatif), niveau, objet et message.
+          Ces données ne sont utilisées que pour répondre à votre demande.</li>
+          <li><strong>Mesure d'audience :</strong> aucune. Ce site n'utilise actuellement aucun cookie de
+          suivi publicitaire ni outil d'analyse tiers.</li>
+          <li><strong>Ressources téléchargées :</strong> les PDF sont servis directement, sans identification
+          ni profilage du visiteur.</li>
+        </ul>
+        <h3>Combien de temps sont-elles conservées ?</h3>
+        <p>
+          Les demandes de contact sont conservées 24 mois au maximum, puis supprimées. Vous pouvez
+          demander leur suppression à tout moment en écrivant à
+          <a href="mailto:<%= site.email %>"><%= site.email %></a>.
+        </p>
+        <h3>Vos droits</h3>
+        <p>
+          Vous disposez d'un droit d'accès, de rectification, d'opposition et de suppression de vos
+          données. Pour l'exercer, écrivez à <a href="mailto:<%= site.email %>"><%= site.email %></a>.
+          Une réponse vous sera apportée sous 30 jours.
+        </p>
+
+        <h2 id="cookies">Cookies</h2>
+        <p>
+          Ce site ne dépose <strong>aucun cookie publicitaire ni traceur tiers</strong>. Seule une préférence
+          locale (mémorisation des filtres de la bibliothèque) peut être enregistrée dans votre navigateur
+          afin d'améliorer votre expérience. Vous pouvez la supprimer à tout moment via les paramètres
+          de votre navigateur.
+        </p>
+
+        <h2 id="hebergement">Hébergement</h2>
+        <p>
+          Le site est un site statique, conçu pour être hébergé sur une infrastructure statique
+          (Netlify, Vercel, Cloudflare Pages ou tout serveur HTTP classique). L'hébergeur définitif
+          doit être renseigné ici au moment du déploiement.
+        </p>
+
+        <h2 id="responsabilite">Limitation de responsabilité</h2>
+        <p>
+          Les contenus pédagogiques sont rédigés avec le plus grand soin et relus par des enseignants.
+          Ils ne sauraient toutefois se substituer au cours de l'enseignant de la classe ni garantir un
+          résultat individuel : la réussite dépend aussi du travail personnel de l'élève. NeoMaths ne
+          peut être tenu responsable de l'usage fait des ressources téléchargées.
+        </p>
+
+        <h2 id="contact-legal">Contact</h2>
+        <p>
+          Pour toute question relative aux présentes mentions :
+          <a href="mailto:<%= site.email %>"><%= site.email %></a>.
+        </p>
+        <p style="font-size:.8rem;color:var(--ink-3);margin-top:2rem">
+          Dernière mise à jour : novembre 2026.
+        </p>
+      </div>
+
+      <aside class="toc-card" aria-label="Sommaire">
+        <b>Sur cette page</b>
+        <a href="#editeur">Éditeur du site</a>
+        <a href="#propriete">Propriété intellectuelle</a>
+        <a href="#confidentialite">Confidentialité</a>
+        <a href="#cookies">Cookies</a>
+        <a href="#hebergement">Hébergement</a>
+        <a href="#responsabilite">Responsabilité</a>
+        <a href="#contact-legal">Contact</a>
+      </aside>
+    </div>
+  </section>
+</main>
+<%- include('../partials/footer') %>

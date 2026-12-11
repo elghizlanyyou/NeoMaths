@@ -1,0 +1,164 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+
+<main id="main">
+
+  <!-- ============================================================ HERO -->
+  <section class="page-hero">
+    <div class="page-hero__bg bg-dots" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Fil d'Ariane">
+        <a href="/">Accueil</a><span class="sep">◆</span>
+        <span aria-current="page"><%= level %> — Collège</span>
+      </nav>
+
+      <div class="page-hero__grid">
+        <div>
+          <span class="eyebrow"><%= level %> · <%= levelYear %> année · Programme marocain</span>
+          <h1 style="margin-top:1.1rem">Cours de <span class="accent"><%= level %></span>.</h1>
+          <p class="lead" style="margin-top:1rem"><%= copy.intro %></p>
+        </div>
+        <div class="level-hero__stats">
+          <div class="stat">
+            <b><%= chapterCount %></b>
+            <span>chapitres couverts</span>
+          </div>
+          <div class="stat">
+            <b><%= bySubject.maths.length %></b>
+            <span>en mathématiques</span>
+          </div>
+          <div class="stat">
+            <b><%= bySubject.physique.length %></b>
+            <span>en physique-chimie</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================================================== POINT CLÉ -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="panel-soft panel-soft--wide">
+        <span class="eyebrow">L'enjeu de l'année</span>
+        <p class="lead-sm"><%= copy.focus %></p>
+        <% if (level === '3APIC') { %>
+          <p class="lead-sm" style="margin-top:.8rem"><strong><%= copy.exam %></strong></p>
+        <% } %>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ LES DEUX MATIÈRES -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <h2 class="chapter-h2">Le programme <%= level %>, matière par matière</h2>
+
+      <div class="subject-cards">
+        <% [['maths', bySubject.maths, copy.mathsPitch], ['physique', bySubject.physique, copy.physiquePitch]].forEach(function (row) {
+             const subj = row[0], list = row[1], pitch = row[2];
+             const label = subj === 'maths' ? 'Mathématiques' : 'Physique-Chimie';
+        %>
+        <article class="subject-card">
+          <div class="subject-card__head">
+            <span class="subject-card__tag"><%= list.length %> chapitres</span>
+            <h2><%= label %> · <%= level %></h2>
+          </div>
+          <p><%= pitch %></p>
+          <ol class="subject-card__list">
+            <% list.slice(0, 6).forEach(function (c) { %>
+              <li><a href="<%= c.path %>"><%= c.title %></a></li>
+            <% }) %>
+          </ol>
+          <% if (list.length > 6) { %>
+            <p class="subject-card__more">et <%= list.length - 6 %> autres chapitres…</p>
+          <% } %>
+          <a class="btn btn--outline btn--block" href="<%= subjectLevelPath(level, subj) %>">
+            Tout le programme <%= label.toLowerCase() %> <%- icon('arrow-right', 'arrow') %>
+          </a>
+        </article>
+        <% }) %>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================== TOUS LES CHAPITRES -->
+  <section class="section band-sand">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Le programme complet</span>
+        <h2>Tous les chapitres de <%= level %></h2>
+        <p class="lead">Chaque chapitre dispose de sa fiche : notions essentielles, méthode, erreurs fréquentes et exercices corrigés.</p>
+      </div>
+
+      <% ['maths', 'physique'].forEach(function (subj) {
+           const list = bySubject[subj];
+           const label = subj === 'maths' ? 'Mathématiques' : 'Physique-Chimie';
+      %>
+        <h3 class="chapter-subhead"><%= label %></h3>
+        <ol class="chapter-index">
+          <% list.forEach(function (c, i) { %>
+            <li class="chapter-index__i">
+              <span class="chapter-index__n"><%= String(i + 1).padStart(2, '0') %></span>
+              <div>
+                <a href="<%= c.path %>"><%= c.title %></a>
+                <% if (c.sub) { %><span><%= c.sub %></span><% } %>
+              </div>
+            </li>
+          <% }) %>
+        </ol>
+      <% }) %>
+    </div>
+  </section>
+
+  <!-- ==================================================== MÉTHODE -->
+  <section class="section">
+    <div class="container">
+      <div class="grid-2" style="align-items:start">
+        <div>
+          <span class="eyebrow">Conseils de travail</span>
+          <h2 class="reveal" style="margin-top:1rem">Trois habitudes qui changent une année de <%= level %>.</h2>
+        </div>
+        <ol class="steps">
+          <% copy.advice.forEach(function (a, i) { %>
+            <li><span class="steps__n"><%= String(i + 1).padStart(2, '0') %></span><div><p><%= a %></p></div></li>
+          <% }) %>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====================================================== CTA -->
+  <section class="section band-dark on-dark section--tight">
+    <div class="container" style="text-align:center">
+      <span class="eyebrow" style="color:var(--gold-300)">Auto-évaluation</span>
+      <h2 style="margin-top:.8rem">Où en êtes-vous en <%= level %> ?</h2>
+      <p class="lead" style="max-width:56ch;margin:1rem auto 0">
+        Un quiz de 5 questions, corrigé instantanément, pour repérer les chapitres à retravailler en priorité.
+      </p>
+      <div style="display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.6rem">
+        <a class="btn btn--gold btn--lg" href="/quiz.html?level=<%= level %>&count=5&start=1">Tester mon niveau</a>
+        <a class="btn btn--ghost btn--lg" href="/exercices.html?level=<%= level %>" style="color:#fff;border-color:rgba(255,255,255,.34)">Exercices &amp; examens</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================================================ AUTRES NIVEAUX -->
+  <section class="section section--tight">
+    <div class="container">
+      <h2 class="chapter-h2">Les autres niveaux</h2>
+      <div class="level-switch">
+        <% LEVELS.filter(function (l) { return l !== level; }).forEach(function (l) { %>
+          <a class="level-switch__i" href="/<%= l.toLowerCase() %>.html">
+            <b><%= l %></b>
+            <span><%= LEVEL_LABEL[l] %></span>
+            <%- icon('arrow-right') %>
+          </a>
+        <% }) %>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<%- include('../partials/footer') %>

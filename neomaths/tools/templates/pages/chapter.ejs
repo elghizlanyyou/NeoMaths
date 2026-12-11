@@ -1,0 +1,152 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+
+<main id="main" data-chapter-page>
+
+  <!-- ============================================================ HERO -->
+  <section class="page-hero page-hero--compact">
+    <div class="page-hero__bg bg-dots" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Fil d'Ariane">
+        <a href="/">Accueil</a><span class="sep">◆</span>
+        <a href="<%= page.crumbLevelPath %>"><%= chapter.level %> — Collège</a><span class="sep">◆</span>
+        <a href="<%= page.crumbSubjectPath %>"><%= subjectLabel %></a><span class="sep">◆</span>
+        <span aria-current="page"><%= chapter.title %></span>
+      </nav>
+
+      <div class="page-hero__grid">
+        <div>
+          <span class="eyebrow"><%= chapter.level %> · <%= subjectLabel %> · Collège Maroc</span>
+          <h1 style="margin-top:1.1rem"><%= chapter.title %></h1>
+          <% if (chapter.sub) { %>
+            <p class="lead" style="margin-top:.9rem"><%= chapter.sub %></p>
+          <% } %>
+        </div>
+        <div class="chapter-actions">
+          <a class="btn btn--gold btn--lg" href="<%= exerciseLink %>">Exercices corrigés <%- icon('arrow-right', 'arrow') %></a>
+          <a class="btn btn--ghost btn--lg" href="/quiz.html?subject=<%= chapter.subject %>&level=<%= chapter.level %>&count=5&start=1">Se tester en 5 questions</a>
+          <% if (pdfCount) { %>
+            <p class="chapter-actions__note"><strong><%= pdfCount %> fiche<% if (pdfCount > 1) { %>s<% } %> PDF</strong> prêtes à imprimer pour ce chapitre.</p>
+          <% } %>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================== CONTENU PRINCIPAL -->
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="chapter-layout">
+
+        <div class="chapter-main">
+
+          <!-- Ce que l'élève doit savoir faire -->
+          <div class="panel-soft">
+            <h2 class="chapter-h2">Ce que l'élève doit savoir faire</h2>
+            <ul class="checklist" role="list">
+              <% objectives.forEach(function (o) { %>
+                <li><span class="tick"><%- icon('check') %></span> <%= o %></li>
+              <% }) %>
+            </ul>
+          </div>
+
+          <!-- Notions essentielles : le vrai contenu indexable -->
+          <h2 class="chapter-h2">Les notions essentielles</h2>
+          <p class="lead-sm"><%= intro %></p>
+
+          <div class="notion-grid">
+            <% notions.forEach(function (n) { %>
+              <article class="notion">
+                <h3><%= n.title %></h3>
+                <p><%= n.body %></p>
+              </article>
+            <% }) %>
+          </div>
+
+          <!-- Méthode -->
+          <h2 class="chapter-h2">La méthode, étape par étape</h2>
+          <ol class="steps">
+            <% steps.forEach(function (s) { %>
+              <li><span class="steps__n"><%= String(s.n).padStart(2, '0') %></span><div><b><%= s.title %></b><p><%= s.body %></p></div></li>
+            <% }) %>
+          </ol>
+
+          <!-- Erreurs fréquentes -->
+          <div class="pitfalls">
+            <h2 class="chapter-h2">Les erreurs qui coûtent des points</h2>
+            <ul role="list">
+              <% pitfalls.forEach(function (p) { %>
+                <li><span class="pitfalls__x" aria-hidden="true">✕</span><span><%= p %></span></li>
+              <% }) %>
+            </ul>
+          </div>
+
+          <!-- Questions fréquentes : éligible aux résultats enrichis -->
+          <h2 class="chapter-h2">Questions fréquentes</h2>
+          <div class="faq">
+            <% faq.forEach(function (q, i) { %>
+              <details class="faq__i"<%= i === 0 ? ' open' : '' %>>
+                <summary><%= q.q %></summary>
+                <div class="faq__a"><p><%= q.a %></p></div>
+              </details>
+            <% }) %>
+          </div>
+
+        </div>
+
+        <!-- ==================================================== COLONNE -->
+        <aside class="chapter-aside">
+
+          <!-- Maillage interne : chapitres voisins -->
+          <div class="panel-soft panel-soft--tight">
+            <h2 class="aside-h">Chapitres du même niveau</h2>
+            <ul class="aside-links" role="list">
+              <% siblings.forEach(function (s) { %>
+                <li><a href="<%= s.path %>"><%= s.title %></a></li>
+              <% }) %>
+            </ul>
+            <a class="link-arrow" href="<%= page.crumbSubjectPath %>">Tout le programme <%- icon('arrow-right') %></a>
+          </div>
+
+          <!-- Maillage interne : même chapitre, autre matière / autre niveau -->
+          <% if (sameTopic.length) { %>
+          <div class="panel-soft panel-soft--tight">
+            <h2 class="aside-h">Sur le même thème</h2>
+            <ul class="aside-links" role="list">
+              <% sameTopic.forEach(function (s) { %>
+                <li><a href="<%= s.path %>"><span class="aside-badge"><%= s.level %></span> <%= s.title %></a></li>
+              <% }) %>
+            </ul>
+          </div>
+          <% } %>
+
+          <!-- CTA révision -->
+          <div class="aside-cta">
+            <span class="eyebrow">Passer à la pratique</span>
+            <h2>Un chapitre ne se retient pas en le lisant.</h2>
+            <p>Faites 5 questions corrigées sur <strong><%= chapter.title.toLowerCase() %></strong> et repérez ce qui n'est pas encore su.</p>
+            <a class="btn btn--gold btn--block" href="/quiz.html?subject=<%= chapter.subject %>&level=<%= chapter.level %>&count=5&start=1">Lancer le quiz</a>
+          </div>
+
+        </aside>
+
+      </div>
+
+      <!-- ================================================ LIENS ÉDITORIAUX -->
+      <div class="nextstep">
+        <div>
+          <span class="eyebrow">Continuer</span>
+          <h2>Après ce chapitre</h2>
+        </div>
+        <div class="nextstep__acts">
+          <a class="btn btn--dark" href="<%= exerciseLink %>">Exercices et corrigés — <%= chapter.title %></a>
+          <a class="btn btn--outline" href="<%= page.crumbSubjectPath %>">Le programme <%= chapter.level %> complet</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<%- include('../partials/footer') %>

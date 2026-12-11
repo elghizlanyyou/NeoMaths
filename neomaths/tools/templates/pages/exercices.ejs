@@ -1,0 +1,115 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+
+<main id="main">
+
+  <section class="page-hero" style="padding-bottom:clamp(1.6rem,3vw,2.4rem)">
+    <div class="page-hero__bg bg-dots" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Fil d'Ariane">
+        <a href="/">Accueil</a><span class="sep">◆</span><span aria-current="page">Exercices &amp; examens</span>
+      </nav>
+      <div class="page-hero__grid">
+        <div>
+          <span class="eyebrow">Bibliothèque interactive</span>
+          <h1 style="margin-top:1.1rem">Exercices <span class="accent">&amp; examens</span>.</h1>
+        </div>
+        <p class="lead">
+          Cherchez par chapitre, filtrez par matière, niveau et type, prévisualisez puis téléchargez.
+          Toutes nos fiches sont des PDF prêts à imprimer — corrections incluses quand la fiche en comporte.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+
+      <!-- toolbar -->
+      <div class="library-toolbar" role="search">
+        <div class="library-search">
+          <%- icon('search', 'lens') %>
+          <label class="sr-only" for="lib-q">Rechercher une fiche</label>
+          <input id="lib-q" type="search" placeholder="Rechercher un chapitre, un thème, un examen…" autocomplete="off" spellcheck="false">
+          <button class="clear-btn" type="button" data-clear aria-label="Effacer la recherche"><%- icon('x') %></button>
+        </div>
+
+        <div class="filter-row">
+          <span class="chip chip--all" role="button" tabindex="0" data-subject="all" aria-pressed="true">Toutes les matières <span class="count" data-count-subject="all"></span></span>
+          <span class="chip" role="button" tabindex="0" data-subject="maths" aria-pressed="false">Mathématiques <span class="count" data-count-subject="maths"></span></span>
+          <span class="chip" role="button" tabindex="0" data-subject="physique" aria-pressed="false">Physique-Chimie <span class="count" data-count-subject="physique"></span></span>
+          <span class="filter-divider" aria-hidden="true"></span>
+          <span class="chip" role="button" tabindex="0" data-level="all" aria-pressed="true">Tous niveaux</span>
+          <span class="chip" role="button" tabindex="0" data-level="1APIC" aria-pressed="false">1APIC</span>
+          <span class="chip" role="button" tabindex="0" data-level="2APIC" aria-pressed="false">2APIC</span>
+          <span class="chip" role="button" tabindex="0" data-level="3APIC" aria-pressed="false">3APIC</span>
+          <span class="filter-divider" aria-hidden="true"></span>
+          <label class="sr-only" for="lib-type">Filtrer par type</label>
+          <select id="lib-type" class="filter-select" data-type>
+            <option value="all">Tous les types</option>
+            <% curriculum.resourceTypes.forEach(function(t){ %>
+              <option value="<%= t.key %>"><%= t.label %></option>
+            <% }); %>
+          </select>
+          <label class="sr-only" for="lib-sort">Trier</label>
+          <select id="lib-sort" class="filter-select" data-sort>
+            <option value="recent">Les plus récents</option>
+            <option value="az">Titre A → Z</option>
+            <option value="level">Par niveau</option>
+          </select>
+        </div>
+
+        <div class="library-head" style="margin:0">
+          <span class="filter-summary" data-summary aria-live="polite">Chargement…</span>
+          <div class="active-filters" data-active-filters></div>
+        </div>
+      </div>
+
+      <div class="res-grid" data-results></div>
+
+      <p class="load-note">
+        Les fiches marquées <strong>PDF</strong> sont libres au téléchargement. Vous cherchez une fiche
+        qui n'existe pas encore ? <a href="/contact.html">Demandez-la</a> — nous produisons chaque semaine de nouveaux chapitres.
+      </p>
+
+      <div class="lib-quiz-promo">
+        <div>
+          <span class="eyebrow">Avant de réviser</span>
+          <h3>Vous ne savez pas quoi réviser&nbsp;?</h3>
+          <p>
+            Le quiz NeoMaths évalue votre niveau en <strong><%= quizTotal %> questions</strong> corrigées
+            instantanément, puis désigne les chapitres à retravailler — avec le lien vers la fiche correspondante.
+          </p>
+        </div>
+        <a class="btn btn--gold btn--lg" href="/quiz.html">Faire le quiz <%- icon('arrow-right', 'arrow') %></a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section band-sand section--tight">
+    <div class="container">
+      <div class="grid-2" style="align-items:center">
+        <div>
+          <span class="eyebrow">Bon à savoir</span>
+          <h2 class="reveal" style="margin-top:1rem">Une bibliothèque <span class="accent">qui grandit chaque semaine</span>.</h2>
+          <p class="lead" style="margin-top:1rem">
+            Chaque fiche est rédigée par un enseignant, relue par un second, puis testée en classe
+            avant publication. Le rythme : un nouveau chapitre toutes les semaines, par niveau.
+          </p>
+        </div>
+        <div class="panel-soft">
+          <ul class="checklist" role="list">
+            <li><span class="tick"><%- icon('check') %></span> Cours détaillés conformes au programme officiel</li>
+            <li><span class="tick"><%- icon('check') %></span> Corrigés rédigés pas à pas, pas des réponses sèches</li>
+            <li><span class="tick"><%- icon('check') %></span> Devoirs et examens au format et au barème réels</li>
+            <li><span class="tick"><%- icon('check') %></span> PDF optimisés pour l'impression A4</li>
+            <li><span class="tick"><%- icon('check') %></span> Quiz d'auto-évaluation corrigé, chapitre par chapitre</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+<%- include('../partials/footer') %>

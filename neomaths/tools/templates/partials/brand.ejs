@@ -1,0 +1,12 @@
+<%
+/* Reusable brand lockup. locals: brandSize (optional), tagline (default true) */
+const _tag = (typeof tagline !== 'undefined') ? tagline : true;
+const _cls = (typeof brandClass !== 'undefined') ? brandClass : '';
+%>
+<span class="brand <%= _cls %>">
+  <img class="brand__mark" src="/assets/img/logo-emblem.svg" alt="" width="50" height="50" aria-hidden="true">
+  <span class="brand__text">
+    <span class="brand__name">Neo<em>Maths</em></span>
+    <% if (_tag) { %><span class="brand__tag">Comprendre · Apprendre · Réussir</span><% } %>
+  </span>
+</span>

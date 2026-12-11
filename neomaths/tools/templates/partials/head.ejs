@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title><%= meta.title %></title>
+<meta name="description" content="<%= meta.description %>">
+<link rel="canonical" href="<%= site.url %><%= page.path %>">
+
+<!-- Signaux linguistiques. Chaque page se déclare auto-référente en fr-MA,
+     et x-default désigne la version française.
+     Seule l'accueil a un équivalent arabe réel (/ar.html) : annoncer un
+     hreflang ar-MA depuis les 82 autres pages serait faux et enverrait
+     Google vers une page qui ne correspond pas. -->
+<link rel="alternate" hreflang="fr-MA" href="<%= site.url %><%= page.path %>">
+<% if (page.path === "/") { %>
+<link rel="alternate" hreflang="ar-MA" href="<%= site.url %>/ar.html">
+<% } %>
+<link rel="alternate" hreflang="x-default" href="<%= site.url %><%= page.path %>">
+<meta name="robots" content="<%= meta.robots || 'index,follow' %>">
+<meta name="theme-color" content="#0B2347">
+<meta name="author" content="NeoMaths">
+<meta name="keywords" content="<%= meta.keywords || 'soutien scolaire maths Maroc, cours mathématiques collège, 1APIC, 2APIC, 3APIC, physique chimie collège, examens régionaux, exercices corrigés' %>">
+
+<!-- Open Graph / Twitter -->
+<meta property="og:type" content="<%= meta.ogType || 'website' %>">
+<meta property="og:locale" content="fr_MA">
+<meta property="og:site_name" content="NeoMaths">
+<meta property="og:title" content="<%= meta.ogTitle || meta.title %>">
+<meta property="og:description" content="<%= meta.description %>">
+<meta property="og:url" content="<%= site.url %><%= page.path %>">
+<meta property="og:image" content="<%= site.url %>/assets/img/og-neomaths.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="<%= page.ogImageAlt || "NeoMaths — Comprendre, apprendre et réussir." %>">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="<%= meta.title %>">
+<meta name="twitter:description" content="<%= meta.description %>">
+<meta name="twitter:image" content="<%= site.url %>/assets/img/og-neomaths.png">
+
+<!-- Icons -->
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<!-- Fonts (self-hosted, variable) -->
+<link rel="preload" href="/assets/fonts/fraunces-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/manrope-var.woff2" as="font" type="font/woff2" crossorigin>
+
+<!-- Styles -->
+<link rel="stylesheet" href="/assets/css/main.css">
+<% (page.extraCss || []).forEach(function(href){ %>
+<link rel="stylesheet" href="<%= href %>">
+<% }); %>
+
+<!-- Structured data -->
+<%
+  var __blocks = [];
+  if (Array.isArray(page.schemas) && page.schemas.length) {
+    __blocks = page.schemas;
+  } else if (page.schema) {
+    __blocks = [page.schema];
+  } else {
+    __blocks = [{"@context":"https://schema.org","@type":"EducationalOrganization","name":"NeoMaths","slogan":"Comprendre, apprendre et réussir.","url":site.url,"logo":site.url+"/assets/img/logo-emblem.svg","email":site.email,"telephone":"+"+site.phoneE164,"address":{"@type":"PostalAddress","addressLocality":"Marrakech","addressCountry":"MA"},"sameAs":["https://www.facebook.com/neomaths","https://www.instagram.com/neomaths","https://www.youtube.com/@neomaths"],"areaServed":{"@type":"Country","name":"Maroc"}}];
+  }
+%>
+<% __blocks.forEach(function(block){ %>
+<script type="application/ld+json">
+<%- JSON.stringify(block, null, 1) %>
+</script>
+<% }); %>
+</head>
+<body class="<%= page.bodyClass || '' %>">
+<a class="skip-link" href="#main">Aller au contenu</a>

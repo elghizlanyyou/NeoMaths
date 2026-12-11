@@ -1,0 +1,64 @@
+<footer class="site-footer on-dark">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <%- include('brand', { tagline: true, brandClass: 'brand--light' }) %>
+        <p>NeoMaths accompagne les collégiens marocains en mathématiques et en physique-chimie, avec des cours structurés, des fiches rigoureuses et un suivi humain.</p>
+        <div class="social-row">
+          <a class="social-btn" href="https://www.facebook.com/neomaths" target="_blank" rel="noopener"><%- icon('facebook') %> Facebook</a>
+          <a class="social-btn" href="https://www.instagram.com/neomaths" target="_blank" rel="noopener"><%- icon('instagram') %> Instagram</a>
+          <a class="social-btn" href="https://www.youtube.com/@neomaths" target="_blank" rel="noopener"><%- icon('youtube') %> YouTube</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Apprendre</h4>
+        <ul role="list">
+          <li><a href="/mathematiques.html">Mathématiques</a></li>
+          <li><a href="/physique.html">Physique-chimie</a></li>
+          <li><a href="/exercices.html">Exercices &amp; examens</a></li>
+          <li><a href="/exercices.html#corrections">Corrections détaillées</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Niveaux</h4>
+        <ul role="list">
+          <li><a href="/mathematiques.html#niveau-1apic">1APIC — 1ʳᵉ année</a></li>
+          <li><a href="/mathematiques.html#niveau-2apic">2APIC — 2ᵉ année</a></li>
+          <li><a href="/mathematiques.html#niveau-3apic">3APIC — 3ᵉ année</a></li>
+          <li><a href="/exercices.html?level=3APIC&type=examen-regional">Examens régionaux</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>NeoMaths</h4>
+        <ul role="list">
+          <li><a href="/a-propos.html">Notre approche</a></li>
+          <li><a href="/tarifs.html">Tarifs &amp; formules</a></li>
+          <li><a href="/contact.html">Nous contacter</a></li>
+          <li><a href="/contact.html#reserver">Réserver un cours</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span data-current-year>2026</span> NeoMaths — Comprendre, apprendre et réussir. Tous droits réservés.</span>
+      <div class="footer-bottom__legal">
+        <a href="/mentions-legales.html">Mentions légales</a>
+        <a href="/mentions-legales.html#confidentialite">Confidentialité</a>
+        <a href="/mentions-legales.html#cookies">Cookies</a>
+      </div>
+      <span class="footer-seal"><%- icon('seal') %> Contenus relus par des enseignants</span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/<%= site.phoneE164 %>?text=<%= encodeURIComponent('Bonjour NeoMaths, je souhaite des informations sur les cours.') %>" target="_blank" rel="noopener" aria-label="Contacter NeoMaths sur WhatsApp">
+  <%- icon('whatsapp') %>
+</a>
+
+<script src="/assets/js/data.js" defer></script>
+<script src="/assets/js/icons.data.js" defer></script>
+<script src="/assets/js/site.js" defer></script>
+<% (page.extraJs || []).forEach(function(src){ %>
+<script src="<%= src %>" defer></script>
+<% }); %>
+</body>
+</html>

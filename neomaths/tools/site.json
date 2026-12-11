@@ -1,0 +1,72 @@
+{
+  "site": {
+    "name": "NeoMaths",
+    "legalName": "NeoMaths — Soutien scolaire en Mathématiques & Physique",
+    "slogan": "Comprendre, apprendre et réussir.",
+    "url": "https://neomaths.ma",
+    "locale": "fr_MA",
+    "email": "elghizlanyyou03@gmail.com",
+    "phoneDisplay": "+212 602 735 075",
+    "phoneE164": "212602735075",
+    "city": "Marrakech",
+    "country": "Maroc",
+    "levels": [
+      "1APIC",
+      "2APIC",
+      "3APIC"
+    ],
+    "hours": "Lun–Sam · 9h00 – 20h00 (GMT+1)",
+    "founder": "Youssef EL-GHIZLANY",
+    "founderRole": "Professeur de Mathématiques et de Physique",
+    "whatsappE164": "212602735075",
+    "whatsappDisplay": "+212 602 735 075",
+    "countryCode": "MA",
+    "addressLocality": "Marrakech",
+    "locationDisplay": "Marrakech, Maroc",
+    "streetAddress": "",
+    "postalCode": "",
+    "legalRegistration": ""
+  },
+  "nav": [
+    {
+      "label": "Accueil",
+      "href": "/",
+      "id": "home"
+    },
+    {
+      "label": "Mathématiques",
+      "href": "/mathematiques.html",
+      "id": "maths"
+    },
+    {
+      "label": "Physique",
+      "href": "/physique.html",
+      "id": "physique"
+    },
+    {
+      "label": "Exercices & examens",
+      "href": "/exercices.html",
+      "id": "exercices"
+    },
+    {
+      "label": "Quiz",
+      "href": "/quiz.html",
+      "id": "quiz"
+    },
+    {
+      "label": "Tarifs",
+      "href": "/tarifs.html",
+      "id": "tarifs"
+    },
+    {
+      "label": "À propos",
+      "href": "/a-propos.html",
+      "id": "apropos"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact.html",
+      "id": "contact"
+    }
+  ]
+}

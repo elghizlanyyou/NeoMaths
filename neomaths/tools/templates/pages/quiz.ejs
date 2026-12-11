@@ -1,0 +1,210 @@
+<%- include('../partials/head') %>
+<%- include('../partials/header') %>
+
+<main id="main" data-quiz-app>
+
+  <!-- ============================================================ HERO -->
+  <section class="page-hero" style="padding-bottom:clamp(1.4rem,3vw,2.2rem)">
+    <div class="page-hero__bg bg-dots" aria-hidden="true"></div>
+    <div class="container">
+      <nav class="breadcrumbs" aria-label="Fil d'Ariane">
+        <a href="/">Accueil</a><span class="sep">◆</span><span aria-current="page">Quiz</span>
+      </nav>
+      <div class="page-hero__grid">
+        <div>
+          <span class="eyebrow quiz-hero__eyebrow">Auto-évaluation · Correction immédiate</span>
+          <h1 style="margin-top:1.1rem">Testez-vous, <span class="accent">sans filet</span>.</h1>
+        </div>
+        <p class="lead quiz-hero__lead">
+          <%= quizTotal %> questions rédigées et vérifiées, réparties sur les <strong><%= counts.chapters %> chapitres</strong>
+          du programme marocain. Chaque réponse est corrigée à l'instant, expliquée, puis
+          <strong>classée par chapitre</strong> pour savoir exactement quoi retravailler.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+
+      <!-- ======================================================= SETUP -->
+      <div class="qz">
+        <div class="qz-screen is-active" data-screen-setup>
+          <div class="qz-setup">
+
+            <div class="qz-panel">
+              <span class="eyebrow">À vous de jouer · Composez votre quiz</span>
+              <h2 style="font-size:clamp(1.5rem,2.5vw,1.95rem);margin:.8rem 0 1.4rem">Quatre choix, et c'est parti.</h2>
+
+              <div class="qz-setup__form">
+
+                <!-- matière -->
+                <div class="qz-field">
+                  <span class="qz-field__label" id="lbl-subject">Matière</span>
+                  <div class="qz-seg" role="group" aria-labelledby="lbl-subject">
+                    <button class="qz-opt" type="button" data-pref-subject="all" aria-pressed="true">
+                      <%- icon('layers') %> Toutes
+                    </button>
+                    <button class="qz-opt" type="button" data-pref-subject="maths" aria-pressed="false">
+                      <%- icon('sigma') %> Mathématiques
+                    </button>
+                    <button class="qz-opt" type="button" data-pref-subject="physique" aria-pressed="false">
+                      <%- icon('flask') %> Physique-Chimie
+                    </button>
+                  </div>
+                </div>
+
+                <!-- niveau -->
+                <div class="qz-field">
+                  <span class="qz-field__label" id="lbl-level">Niveau scolaire</span>
+                  <div class="qz-seg" role="group" aria-labelledby="lbl-level">
+                    <button class="qz-opt" type="button" data-pref-level="all" aria-pressed="true">Tous les niveaux</button>
+                    <% levels.forEach(function(l){ %>
+                      <button class="qz-opt" type="button" data-pref-level="<%= l.key %>" aria-pressed="false">
+                        <%= l.key %> <span class="n"><%= l.label.replace(' année collège','') %></span>
+                      </button>
+                    <% }); %>
+                  </div>
+                </div>
+
+                <!-- difficulté -->
+                <div class="qz-field">
+                  <span class="qz-field__label" id="lbl-diff">Difficulté <span>Facultatif</span></span>
+                  <div class="qz-diff" role="group" aria-labelledby="lbl-diff">
+                    <button class="qz-diff__card" type="button" data-pref-diff="0" aria-pressed="true">
+                      <b>Toutes</b><span>Questions mélangées</span>
+                    </button>
+                    <button class="qz-diff__card" type="button" data-pref-diff="1" aria-pressed="false">
+                      <b>Découverte</b><span>Appliquer une règle</span>
+                      <span class="qz-dots" aria-hidden="true"><i class="on"></i><i></i><i></i></span>
+                    </button>
+                    <button class="qz-diff__card" type="button" data-pref-diff="2" aria-pressed="false">
+                      <b>Consolidation</b><span>Deux étapes de raisonnement</span>
+                      <span class="qz-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span>
+                    </button>
+                    <button class="qz-diff__card" type="button" data-pref-diff="3" aria-pressed="false">
+                      <b>Examen</b><span>Pièges et rédaction</span>
+                      <span class="qz-dots" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span>
+                    </button>
+                  </div>
+                </div>
+
+                <!-- longueur -->
+                <div class="qz-field">
+                  <span class="qz-field__label" id="lbl-count">Longueur du quiz</span>
+                  <div class="qz-seg" role="group" aria-labelledby="lbl-count">
+                    <button class="qz-opt" type="button" data-pref-count="5" aria-pressed="false">5 questions <span class="n">≈ 3 min</span></button>
+                    <button class="qz-opt" type="button" data-pref-count="10" aria-pressed="true">10 questions <span class="n">≈ 6 min</span></button>
+                    <button class="qz-opt" type="button" data-pref-count="20" aria-pressed="false">20 questions <span class="n">≈ 12 min</span></button>
+                    <button class="qz-opt" type="button" data-pref-count="40" aria-pressed="false">Tout <span class="n">≈ 25 min</span></button>
+                  </div>
+                </div>
+
+                <div style="display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin-top:.4rem">
+                  <button class="btn btn--gold btn--lg" type="button" data-start>
+                    Commencer le quiz <%- icon('arrow-right', 'arrow') %>
+                  </button>
+                  <button class="btn btn--ghost btn--sm" type="button" data-reset-prefs>Réinitialiser</button>
+                </div>
+                <p style="font-size:.76rem;color:var(--ink-4);margin:0">
+                  <span data-setup-note></span> · Les questions sont tirées au hasard dans la banque, en variant les chapitres.
+                </p>
+              </div>
+            </div>
+
+            <!-- summary rail -->
+            <aside class="qz-rail" aria-label="Résumé de votre sélection">
+              <div class="qz-rail__count">
+                <span data-count-badge>83</span>
+                <small>questions disponibles</small>
+              </div>
+              <div class="qz-rail__list" data-rail-list></div>
+              <div class="qz-rail__best" data-rail-best hidden></div>
+              <a class="btn btn--gold btn--sm" href="/exercices.html#quiz" style="display:none">Voir les fiches</a>
+              <div style="border-top:1px solid rgba(255,255,255,.12);padding-top:.9rem;display:grid;gap:.45rem">
+                <span style="font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.45)">Comment ça marche</span>
+                <p style="font-size:.78rem;line-height:1.55;color:rgba(255,255,255,.62);margin:0">
+                  Vous répondez, la correction s'affiche aussitôt avec l'explication.
+                  À la fin, un bilan chiffré indique les chapitres à revoir.
+                </p>
+              </div>
+            </aside>
+          </div>
+
+          <!-- history -->
+          <div class="qz-history" data-history hidden>
+            <div style="display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap">
+              <h2>Vos derniers quiz</h2>
+              <button class="qz-skip" type="button" data-clear-history>Effacer l'historique</button>
+            </div>
+            <div class="qz-history__list" data-history-list></div>
+            <p style="font-size:.72rem;color:var(--ink-4);margin-top:.7rem">
+              Historique stocké uniquement sur cet appareil, sans compte ni cookie de suivi.
+            </p>
+          </div>
+        </div>
+
+        <!-- ======================================================= PLAY -->
+        <div class="qz-screen" data-screen-play>
+          <div class="qz-play">
+            <div class="qz-hud">
+              <div class="qz-hud__bar" role="progressbar" aria-label="Progression du quiz" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <i data-hud-bar style="width:0%"></i>
+              </div>
+              <span class="qz-hud__count" data-hud-count>Question <b>1</b> / 10</span>
+              <span class="qz-hud__time"><%- icon('check') %> <span data-hud-score>0 bonne</span></span>
+              <button class="qz-quit" type="button" data-quit><%- icon('x') %> Quitter</button>
+            </div>
+
+            <article class="qz-card" data-quiz-card aria-live="polite">
+              <div class="qz-meta" data-q-meta></div>
+              <h2 class="qz-stem" data-q-stem></h2>
+              <div class="qz-answers" data-q-answers role="group" aria-label="Propositions de réponse"></div>
+              <div class="qz-explain" data-explain></div>
+              <div class="qz-actions">
+                <button class="qz-skip" type="button" data-skip>Passer cette question</button>
+                <span class="qz-kbdhint" data-kbd-hint><kbd>A</kbd>–<kbd>D</kbd> pour répondre · <kbd>Entrée</kbd> pour continuer</span>
+                <button class="btn btn--navy" type="button" data-next hidden>Question suivante <%- icon('arrow-right') %></button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- ======================================================= RESULTS -->
+        <div class="qz-screen" data-screen-results></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================ CTA -->
+  <section class="section band-sand">
+    <div class="container">
+      <div class="section-head section-head--split">
+        <div>
+          <span class="eyebrow">Après le quiz</span>
+          <h2 class="reveal">Un chapitre vous a <span class="accent">résisté</span> ?</h2>
+        </div>
+        <p class="lead reveal" data-delay="1">
+          Le bilan du quiz pointe exactement les notions fragiles. Deux options :
+          les fiches PDF pour réviser seul, ou une séance avec un professeur pour débloquer le point dur en 90 minutes.
+        </p>
+      </div>
+      <div class="grid-2" style="gap:clamp(1rem,2vw,1.4rem)">
+        <a class="contact-card" href="/exercices.html" style="padding:1.15rem 1.25rem">
+          <span class="contact-card__ic"><%- icon('file-text') %></span>
+          <span><small>Réviser seul</small><b>Bibliothèque de fiches PDF<br>Cours, exercices, corrigés, annales</b></span>
+          <span class="go"><%- icon('arrow-up-right') %></span>
+        </a>
+        <a class="contact-card contact-card--wa" href="/contact.html#reserver" style="padding:1.15rem 1.25rem">
+          <span class="contact-card__ic"><%- icon('graduation') %></span>
+          <span><small>Avec un professeur</small><b>Réserver une séance de 1 h 30<br>Séance découverte de 30 min offerte</b></span>
+          <span class="go"><%- icon('arrow-up-right') %></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<%- include('../partials/footer') %>
